@@ -1,0 +1,25 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: Apache-2.0
+#
+# Engine configuration the v8 / v8mixed Apertus features were measured with, as
+# LLM API arguments (usable as `trtllm-serve --config` / `extra_llm_api_options`).
+# Translated from ApertusBench 3a56c9438365:configs/stack_v8.yaml ("engine:" section,
+# mapped as apertus_bench/e2e.py:build_llm does). Model: swiss-ai/Apertus-v1.5-8B, TP1.
+#
+# Some routes only fire under this config: graph_batch_alias needs the default
+# padded CUDA-graph grid up to batch 128 (1, 2, 4, 8, 16, ..., 128); the v5/v6/v7
+# capture-only GEMM routes are keyed on those padded decode batch sizes; the
+# prefill routes assume max_num_tokens 8192 (up_xielu_lut covers 1024 <= M <= 8192).
+# Left at the stock defaults, as measured: chunked prefill off, and the KV cache
+# manager (V2, which blkoff_bounded patches).
+max_batch_size: 128
+max_num_tokens: 8192
+max_seq_len: 9216
+kv_cache_config:
+  free_gpu_memory_fraction: 0.90
+  enable_block_reuse: false
+cuda_graph_config:
+  enable_padding: true
+  max_batch_size: 128
+disable_overlap_scheduler: false
+attn_backend: TRTLLM

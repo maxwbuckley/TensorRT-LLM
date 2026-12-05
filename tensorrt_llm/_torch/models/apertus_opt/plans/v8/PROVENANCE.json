@@ -1,0 +1,3106 @@
+{
+ "inject/_v8_scatter.py": {
+  "modified": true,
+  "source_path": "agents/v7/scatter.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2679b21f2abcc91c76f012c08225088ad350b411e17da4551f7fef077cdaf4df",
+  "vendored_sha256": "0028ef21dd0bf5e4a4f4a32960e6b0d625774a4388b10064bbda871a80a18610",
+  "why": "SPDX header; kernel loader import (kbench.cuda -> _v8_common)"
+ },
+ "inject/blkoff_bounded.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/blkoff_bounded.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fe6505626499086321d4836e4c44fcef572993e96cdae575bdad7ff065e6d89a",
+  "vendored_sha256": "8b77501dbb905b9fcb3ee89b9d7f73d5642300911bb47153f3652d5fef49281f",
+  "why": "SPDX header; kernel path -> paths.py; kernel loader"
+ },
+ "inject/fa2_prefill.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/fa2_prefill.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ae5728020cea5e6dd310249a023ff65cd1d35d6c248d50c84d4d2e21137fae3a",
+  "vendored_sha256": "c4313a479f7f36ac8ecaebd07852711ab8c14e3cc8e839a6703088ab02a74451",
+  "why": "SPDX header; kernel path -> paths.py; kernel loader translates frozen absolute include paths"
+ },
+ "inject/fusion_source.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/fusion_source.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "775ba2e97a55c72e1d0fcc52e07e7676d860735dbcc181765a0cf5cb2c1e1842",
+  "vendored_sha256": "c719ac48102c5161f5824c27e8757f9642c78272a83e3c156b618ec72a57ab36",
+  "why": "SPDX header; kernel paths -> paths.py; require_trt_build (pinned /mnt/drive2/trtllm-build checkout) becomes a no-op: the TRT headers now come from this same checkout; kernel loader translates frozen absolute include paths"
+ },
+ "inject/gemm_dsk.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_dsk.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "c07292162452a76c1685a2d3c8ab323063e99da1f792192f0dbf749d2e337e0f",
+  "vendored_sha256": "6bb826349e2d88220147e9497e879cf2a7cdafb3da80eec1eca7967a7dc6f245",
+  "why": "SPDX header; kernel paths -> paths.py; kernel loader translates frozen absolute include paths"
+ },
+ "inject/gemm_dsk_mid.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_dsk_mid.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a7b0646f2d73eff7312c4e5dc7696bdba7d6c5bdb22061aae44b14eb2118ef71",
+  "vendored_sha256": "7d3ade5a446a523e487862f2643c6c24b928e0803f5ffa9ff0d8471571b7ac3d",
+  "why": "SPDX header; kernel paths -> paths.py; kernel loader translates frozen absolute include paths"
+ },
+ "inject/gemm_prefill_ws.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_prefill_ws.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "9880dbcc92267b6cfa091e48dcf0d9baed37f07aff2a228dfc619bc221d413f7",
+  "vendored_sha256": "fd80c814f84aa4cc4b09cec371f7325ca2af3774c9332a348644c7f075c6a06e",
+  "why": "SPDX header; kernel paths -> paths.py; kernel loader translates frozen absolute include paths"
+ },
+ "inject/gemm_stack_v5.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_stack_v5.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3ad91f48f749d9215af18a566940b30b58cbb3caa227593db5ced59d3023e573",
+  "vendored_sha256": "d42d207c1737335df54fffc0afcc9e6581dc867d80491bcfabdf1e3eedbdfff6",
+  "why": "SPDX header; kernel paths -> paths.py; kernel loader translates frozen absolute include paths"
+ },
+ "inject/gemm_stack_v6.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_stack_v6.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "13670dbec53f87b737ebce66ba600a517ac377adcded86c526253af58acde97d",
+  "vendored_sha256": "16c8458cb042e333ad87300d4b43879d3d2993c0eb065cb6ec90dd609760a248",
+  "why": "SPDX header; plan/kernel paths -> paths.py; runtime source pins checked through PROVENANCE.json; kernel loader translates frozen absolute include paths"
+ },
+ "inject/gemm_stack_v7.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_stack_v7.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "36085a0ce186d09610f09722e38c0f8bb1943f8f318b1292a3794c9b305a6234",
+  "vendored_sha256": "43c006f3e03a88642976004a2b804efa03f3e98cbc59548a432037ddfbd291e7",
+  "why": "SPDX header; plan/kernel paths -> paths.py; kernel loader translates frozen absolute include paths; prebuild compiles the plan's selected sources (scatter controls only with APERTUS_V7_SCATTER=1); cuBLASLt mismatch drops the lt route (falls back to v6) unless TRTLLM_APERTUS_OPT_STRICT=1"
+ },
+ "inject/gemm_table.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0586225a482709b596e3bd74fe39e687f776063f190764852d524c6dfc0e0ff9",
+  "vendored_sha256": "9381be92975d9d3d5f42b28738b3a9dea0aa5820f8747327a429e615faeb69a3",
+  "why": "SPDX header; paths -> paths.py; kernel loader translates frozen absolute include paths; cuBLASLt mismatch degrades (lt routes dropped) unless TRTLLM_APERTUS_OPT_STRICT=1"
+ },
+ "inject/graph_batch_alias.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/graph_batch_alias.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "16ad6ec21d1fb51a6bff7aa7055ea04399c398e051ebad7bcb9cf83f92314aae",
+  "vendored_sha256": "f784946857e5d70eb0426df77f202fbe536ae4937f6ca1b4f3ec72ec9d3435e0",
+  "why": "SPDX header; runner pin path -> this checkout's cuda_graph_runner.py (same pinned sha)"
+ },
+ "inject/lm_head_graph.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/lm_head_graph.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "bb4dd94db25826495cbdb0e363473592a8164d5ad371d98a0d4ff5ca98c7efea",
+  "vendored_sha256": "30d70276ba6508b000667f1d4662a97d353cbf780420e3c6b202e61a3dc5d40a",
+  "why": "SPDX header; kernel paths -> paths.py; kernel loader translates frozen absolute include paths"
+ },
+ "inject/mixed_short_native.py": {
+  "modified": true,
+  "source_path": "agents/task9/mixed_short_native.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "77892143c79b6079b68ed10ae6964320dcd58262ededf100fdd4fe32afd0b83e",
+  "vendored_sha256": "b1efe02ba4068c54b6af8a4a39be4cc7f19ece91435cab5ca9e48a1b9a52a278",
+  "why": "SPDX header; import paths (agents.task9 / apertus_bench.inject -> this package)"
+ },
+ "inject/qk_norm_packed.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/qk_norm_packed.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "aab8438aa7edc62b6bfd0e8bcedf0c23e96d1b488e3271756d5991b892489b55",
+  "vendored_sha256": "be8adc9ae0c6ad936b1a4e71157d7cf7cb7e4cc08e5d38e57c89a59aca2ef0ce",
+  "why": "SPDX header; unchanged apart from the header"
+ },
+ "inject/short_linear_native.py": {
+  "modified": true,
+  "source_path": "agents/task9/short_linear_native.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "01723c630ea88f6c3459307027b14c00a4b6dfe79843cc02a1c067185821249e",
+  "vendored_sha256": "62714890ddd1701b3eeba6f9d3df45446ad9f997568404b25fd4bdcc607b6e96",
+  "why": "SPDX header; import paths (apertus_bench.inject -> this package)"
+ },
+ "inject/short_prefill_native.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/short_prefill_native.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "c0721feb90dd427b4382ec2d0019b43fc24d99a31b7ab9553386c6a655dd9f75",
+  "vendored_sha256": "0fc850ca88718c877608de618bf715627bedee0a887912a7cda02c77c81a9377",
+  "why": "SPDX header; clear error when fa2_prefill is not installed first"
+ },
+ "inject/up_xielu_lut.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/up_xielu_lut.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "41b990bacfb1f62fb2941089e6bc9b7993a10ad42aa7056f75c26bbfc11c0451",
+  "vendored_sha256": "7ee0b9a9d982991c85024d0f729c0606155a93abbdf2ccb7a1eb9329dae35846",
+  "why": "SPDX header; unchanged apart from the header"
+ },
+ "inject/xqa_qkr.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/xqa_qkr.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f1a8df6bacd3c71ffe3f68a0a54b351957e8d67a643f065dac5ad7c2c988ee0",
+  "vendored_sha256": "fb8590a5eb9a75d1d9685e52caa56bc47f493f966818624ea219cb5dde0bdfcf",
+  "why": "SPDX header; kernel paths -> paths.py; kernel loader translates frozen absolute include paths (XQA_DIR -> this checkout's cpp/kernels/xqa); xqa_mb exclusivity check reads TRTLLM_APERTUS_INJECT"
+ },
+ "kernels/v8/attn_decode_small/xqa_pdl.py": {
+  "modified": false,
+  "source_path": "kbench/problems/attn_decode_small/xqa_pdl.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "8bc21931d6126a18b6ab0f3563cc00427239ce5457f8a02f2d09b045787ff753",
+  "vendored_sha256": "8bc21931d6126a18b6ab0f3563cc00427239ce5457f8a02f2d09b045787ff753",
+  "why": "byte-identical"
+ },
+ "kernels/v8/attn_prefill/var/ws_m128_n64_s2_b1_qs_inj.py": {
+  "modified": false,
+  "source_path": "kbench/problems/attn_prefill/var/ws_m128_n64_s2_b1_qs_inj.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7c4dc7d20e4e48c42e9a43020da6dd5567faa94de6dcc2ae0610f85fb091fb95",
+  "vendored_sha256": "7c4dc7d20e4e48c42e9a43020da6dd5567faa94de6dcc2ae0610f85fb091fb95",
+  "why": "byte-identical"
+ },
+ "kernels/v8/block_offsets/bounded.py": {
+  "modified": false,
+  "source_path": "kbench/problems/block_offsets/bounded.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0b4847717e906c8d1f99040722f4a3915a00ad4180fbcadbadd65af90300e491",
+  "vendored_sha256": "0b4847717e906c8d1f99040722f4a3915a00ad4180fbcadbadd65af90300e491",
+  "why": "byte-identical"
+ },
+ "kernels/v8/block_offsets/problem.py": {
+  "modified": false,
+  "source_path": "kbench/problems/block_offsets/problem.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "87583bd2ce83d3522aa0d137c12d059681339f4450ae9b4a6f2905093c3550f0",
+  "vendored_sha256": "87583bd2ce83d3522aa0d137c12d059681339f4450ae9b4a6f2905093c3550f0",
+  "why": "byte-identical"
+ },
+ "kernels/v8/block_offsets/production.py": {
+  "modified": false,
+  "source_path": "kbench/problems/block_offsets/production.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5d574d0ab45f3b353490079e575060d5237dbd1a015148fea7481755e5f291f8",
+  "vendored_sha256": "5d574d0ab45f3b353490079e575060d5237dbd1a015148fea7481755e5f291f8",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/best_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/best_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2c57a7081b215714035fe52b194bf1af94b3574f28fa20a0c6db13385d55a19b",
+  "vendored_sha256": "2c57a7081b215714035fe52b194bf1af94b3574f28fa20a0c6db13385d55a19b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/graph_decode_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/graph_decode_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/graph_decode_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/graph_decode_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/stack_v5_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/stack_v5_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+  "vendored_sha256": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/stream_mma8.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/stream_mma8.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+  "vendored_sha256": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode/task3_gemm_prefill_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode/task3_gemm_prefill_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "vendored_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode_big/dsk_frozen1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode_big/dsk_frozen1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "vendored_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode_mid/dsk_mid2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode_mid/dsk_mid2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+  "vendored_sha256": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_decode_mid/dsk_mid2p.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_decode_mid/dsk_mid2p.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+  "vendored_sha256": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_prefill_ws/ws_frozen.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_prefill_ws/ws_frozen.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+  "vendored_sha256": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/claude.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/claude.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fca94b0ee9738c720915b91400ed89f6d729d2222213a38ddee556a77c9e76fc",
+  "vendored_sha256": "fca94b0ee9738c720915b91400ed89f6d729d2222213a38ddee556a77c9e76fc",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/composition.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/composition.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "15b67bb87e3e1702f03b7b55c84a13b2bae5224578ccc8d943ac392c2539ada3",
+  "vendored_sha256": "15b67bb87e3e1702f03b7b55c84a13b2bae5224578ccc8d943ac392c2539ada3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/dsk_frozen1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/dsk_frozen1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "vendored_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/dsk_mid2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/dsk_mid2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+  "vendored_sha256": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/dsk_mid2p.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/dsk_mid2p.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+  "vendored_sha256": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/graph_decode_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/graph_decode_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/graph_decode_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/graph_decode_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/problem.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/problem.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d29dbf43f52a05e76a05d973fd42aef1f1a3a2eb04a26cbaefd86f8fff0b3a68",
+  "vendored_sha256": "d29dbf43f52a05e76a05d973fd42aef1f1a3a2eb04a26cbaefd86f8fff0b3a68",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/scatter.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/scatter.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2945f403ad944c88a57b26d888096f44ec0de5d581cf7a17475efd44bc3699fd",
+  "vendored_sha256": "2945f403ad944c88a57b26d888096f44ec0de5d581cf7a17475efd44bc3699fd",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/selected.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/selected.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3608955b525ace58f50d3de439bc47a72ff60fd01caa7759e907400aa72ba524",
+  "vendored_sha256": "3608955b525ace58f50d3de439bc47a72ff60fd01caa7759e907400aa72ba524",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/stack_v5_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/stack_v5_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+  "vendored_sha256": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/stream_mma8.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/stream_mma8.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+  "vendored_sha256": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/task3_gemm_prefill_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/task3_gemm_prefill_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "vendored_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/torch_linear.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/torch_linear.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+  "vendored_sha256": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/v5.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/v5.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "13a418ed277981ef20e888db0a91bd6f4dbaec79a543e6917cc8251cb5fa7c01",
+  "vendored_sha256": "13a418ed277981ef20e888db0a91bd6f4dbaec79a543e6917cc8251cb5fa7c01",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v6/ws_frozen.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v6/ws_frozen.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+  "vendored_sha256": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/composition.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/composition.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "67296aff191a7c2be00fda0ec4086d857e5afdf1ed19ff942220bc83f352797a",
+  "vendored_sha256": "67296aff191a7c2be00fda0ec4086d857e5afdf1ed19ff942220bc83f352797a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/cut4288.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/cut4288.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "792cd32f7215342d82efd4d75158fae6a59726c11444e7ef079606050b90984e",
+  "vendored_sha256": "792cd32f7215342d82efd4d75158fae6a59726c11444e7ef079606050b90984e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/manifest.json": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/manifest.json",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b83417245c010292e3d55536e8c9fdc6fd35a19294bb1c3ce7aa48cd04ccbef8",
+  "vendored_sha256": "b83417245c010292e3d55536e8c9fdc6fd35a19294bb1c3ce7aa48cd04ccbef8",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/problem.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/problem.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d39ae08a6c96f346a038d9f9dbe6d7c71d4bf1bbfa634100f75265c1e5f75977",
+  "vendored_sha256": "d39ae08a6c96f346a038d9f9dbe6d7c71d4bf1bbfa634100f75265c1e5f75977",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/s24d62f6d09f5.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/s24d62f6d09f5.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "161ba7df2c5ae23e1694b415645cb8fda6b2561d17f0f977c418d1ecc68e408c",
+  "vendored_sha256": "161ba7df2c5ae23e1694b415645cb8fda6b2561d17f0f977c418d1ecc68e408c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/s2c57a7081b21.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/s2c57a7081b21.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "01722e31a37ec5830c013e24ba3e872e686dee5f00076bba10bd105941edfd33",
+  "vendored_sha256": "01722e31a37ec5830c013e24ba3e872e686dee5f00076bba10bd105941edfd33",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/s41657c84722c.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/s41657c84722c.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "eeebb67f2f2a5250b8018e41aa10c22a997ff149374b4e4dd946b0e76fd240a0",
+  "vendored_sha256": "eeebb67f2f2a5250b8018e41aa10c22a997ff149374b4e4dd946b0e76fd240a0",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/s5b70b1248582.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/s5b70b1248582.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a1f745d0ce79a3f574fa5d84f93f30646535e175ebd9cf3fb1e33267aeec4854",
+  "vendored_sha256": "a1f745d0ce79a3f574fa5d84f93f30646535e175ebd9cf3fb1e33267aeec4854",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/s664c787baac2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/s664c787baac2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b46b6574d3d0b4c74c2e8e780f66b8f6408d795021e03396b951cf46859948d7",
+  "vendored_sha256": "b46b6574d3d0b4c74c2e8e780f66b8f6408d795021e03396b951cf46859948d7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/s75ac6172f28c.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/s75ac6172f28c.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "16b42e25245fe81581e6d60a320f8ee411901dfba91fbc27b914c661c4df9166",
+  "vendored_sha256": "16b42e25245fe81581e6d60a320f8ee411901dfba91fbc27b914c661c4df9166",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/s9adf482b321c.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/s9adf482b321c.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6a816ba834f9bd3a4b32eac5ec7a9f2952c3c74c6ae1bc861200b65198c3d21c",
+  "vendored_sha256": "6a816ba834f9bd3a4b32eac5ec7a9f2952c3c74c6ae1bc861200b65198c3d21c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sa69890f1c5da.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sa69890f1c5da.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "e3d55263390864762a79fdf9f81765be0118ab9e442d6e6fd41b9df58d223d4c",
+  "vendored_sha256": "e3d55263390864762a79fdf9f81765be0118ab9e442d6e6fd41b9df58d223d4c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sb4105f2f95f4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sb4105f2f95f4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7b075488accc20a7f46465f9fcb2119b702d37a2b4ef5348a734f30e6c33e114",
+  "vendored_sha256": "7b075488accc20a7f46465f9fcb2119b702d37a2b4ef5348a734f30e6c33e114",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sb945d3b18ffc.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sb945d3b18ffc.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d7bb71e9ee8650bcabf2df45ecb4208921847e98c7a1ebbc55af73d80e6f33f0",
+  "vendored_sha256": "d7bb71e9ee8650bcabf2df45ecb4208921847e98c7a1ebbc55af73d80e6f33f0",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sd3dc53a08bed.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sd3dc53a08bed.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "718f135ab2eed4d87f69eb57c3fa680d9cf17ef52131c8a595528f1e32d3bd6d",
+  "vendored_sha256": "718f135ab2eed4d87f69eb57c3fa680d9cf17ef52131c8a595528f1e32d3bd6d",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sda4b90fb57fc.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sda4b90fb57fc.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "83dc45e334ab011b6407d66907752c40c50ef234fd63dea121e43804f011eacf",
+  "vendored_sha256": "83dc45e334ab011b6407d66907752c40c50ef234fd63dea121e43804f011eacf",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/selected.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/selected.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "50591970694886630773925b3a146910c678597dc9f7b5738fdeb16915458612",
+  "vendored_sha256": "50591970694886630773925b3a146910c678597dc9f7b5738fdeb16915458612",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sf7bf281b97e5.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sf7bf281b97e5.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ce25004a49ca43e1b8886726efd9dd0d1706a629002e58740cb2ab37de3cd597",
+  "vendored_sha256": "ce25004a49ca43e1b8886726efd9dd0d1706a629002e58740cb2ab37de3cd597",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/README.md": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/README.md",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "786dc3e72cfd96dc21cdb501399a7866cd3f72203dcea077f7473fe5cb21f4c7",
+  "vendored_sha256": "786dc3e72cfd96dc21cdb501399a7866cd3f72203dcea077f7473fe5cb21f4c7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/best_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/best_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2c57a7081b215714035fe52b194bf1af94b3574f28fa20a0c6db13385d55a19b",
+  "vendored_sha256": "2c57a7081b215714035fe52b194bf1af94b3574f28fa20a0c6db13385d55a19b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "75f469508c82461abde9f4e752fece9a855ebe08102c3b9ab2f0cb138ef11620",
+  "vendored_sha256": "75f469508c82461abde9f4e752fece9a855ebe08102c3b9ab2f0cb138ef11620",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d867994676402a7b6561d6e67eea3ddfec0470f46ba1ff7fe5adef6ee1c45d45",
+  "vendored_sha256": "d867994676402a7b6561d6e67eea3ddfec0470f46ba1ff7fe5adef6ee1c45d45",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ebe3b0f4c71e1daf6ba4d5b37629f4ea2f600df81b060888e147da300892ed7c",
+  "vendored_sha256": "ebe3b0f4c71e1daf6ba4d5b37629f4ea2f600df81b060888e147da300892ed7c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d5eb61e745c2a9724e0b7dd6f10223c8950842e0732d1acc540f68d7f2f8803f",
+  "vendored_sha256": "d5eb61e745c2a9724e0b7dd6f10223c8950842e0732d1acc540f68d7f2f8803f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7f811fb650bdb93df97085ad89aa83536fc8d0abe16dd9662bb42fa1b3640b3c",
+  "vendored_sha256": "7f811fb650bdb93df97085ad89aa83536fc8d0abe16dd9662bb42fa1b3640b3c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank3_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_gemv_bandwidth_rank3_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5ed6e8544228f3f10c574bd02c144a202e02081d8264c7dbc6fb529a60eccb07",
+  "vendored_sha256": "5ed6e8544228f3f10c574bd02c144a202e02081d8264c7dbc6fb529a60eccb07",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "19890e51b32e7186fbc4dd203b61cf8664b024503b57312340999bece7249c9b",
+  "vendored_sha256": "19890e51b32e7186fbc4dd203b61cf8664b024503b57312340999bece7249c9b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "981100e3baf261880ce06efc392c8f4e94be7f82ac805594dedd1b964c22576f",
+  "vendored_sha256": "981100e3baf261880ce06efc392c8f4e94be7f82ac805594dedd1b964c22576f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a42bffcd87dcce60f7f0c97284f97b57acc71f2d9c2f0f94e50558be2355e419",
+  "vendored_sha256": "a42bffcd87dcce60f7f0c97284f97b57acc71f2d9c2f0f94e50558be2355e419",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4831999335044f205d1ed5b27bf78210138cb85474e510aac7d9dceaed78e659",
+  "vendored_sha256": "4831999335044f205d1ed5b27bf78210138cb85474e510aac7d9dceaed78e659",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_rank3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_rank3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "cb41974ab3e4ed38762ffe3216b1d8d7771e85d77dc337f1353ceebe40745bbe",
+  "vendored_sha256": "cb41974ab3e4ed38762ffe3216b1d8d7771e85d77dc337f1353ceebe40745bbe",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_rank3_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_rank3_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ef64b403732cb594b75f544a88fb60415965d802aea7525c0f76b79a4ad407c0",
+  "vendored_sha256": "ef64b403732cb594b75f544a88fb60415965d802aea7525c0f76b79a4ad407c0",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_small_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_small_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0e9a108b4189a9c4a797f8179ee236d93da5e79822d2a30f81f0a5552e05ce40",
+  "vendored_sha256": "0e9a108b4189a9c4a797f8179ee236d93da5e79822d2a30f81f0a5552e05ce40",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_small_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_small_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "9196533e2523b32fae201299cb41482ecff6e54cc609a87302b7297d83df18f1",
+  "vendored_sha256": "9196533e2523b32fae201299cb41482ecff6e54cc609a87302b7297d83df18f1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_small_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_small_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5d891ec2943d9245d3e9ceb1a6811f93638b43fc2ff57738c95363a886e73f31",
+  "vendored_sha256": "5d891ec2943d9245d3e9ceb1a6811f93638b43fc2ff57738c95363a886e73f31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_small_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_small_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "61a79352a798200769378ac03ddea4b6ba92cf38f774cf82d1bff332fdb7f846",
+  "vendored_sha256": "61a79352a798200769378ac03ddea4b6ba92cf38f774cf82d1bff332fdb7f846",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_small_rank3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_small_rank3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7c368a04adcef1063f0cb40f0378f0893051a7febf6d21764f3a37fb943d28d6",
+  "vendored_sha256": "7c368a04adcef1063f0cb40f0378f0893051a7febf6d21764f3a37fb943d28d6",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_small_rank3_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_small_rank3_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "87058d1a202d142e9d3881425bedf5cdc1759bb2913b0159c43bcc52b8f07544",
+  "vendored_sha256": "87058d1a202d142e9d3881425bedf5cdc1759bb2913b0159c43bcc52b8f07544",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1dfb08a530e16a9af8b38f190f9d2737d36ebe8d9df6c4c49c0dd5aa923d2f4a",
+  "vendored_sha256": "1dfb08a530e16a9af8b38f190f9d2737d36ebe8d9df6c4c49c0dd5aa923d2f4a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2f35638d790bf4162e4112a1fd98b5546738aef6b504deaf03b03ee4b80e285c",
+  "vendored_sha256": "2f35638d790bf4162e4112a1fd98b5546738aef6b504deaf03b03ee4b80e285c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a5cbc381e8dc97da17c2c99db6da0e0d0876a23d86cb372bad98f7bef9381f4e",
+  "vendored_sha256": "a5cbc381e8dc97da17c2c99db6da0e0d0876a23d86cb372bad98f7bef9381f4e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b07a717aa9e391d2f43aaf2fe16300f34dfa74c772d398105ee5715b119ea80e",
+  "vendored_sha256": "b07a717aa9e391d2f43aaf2fe16300f34dfa74c772d398105ee5715b119ea80e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d4d52aebad329e34b4b0570a4462ac63a7bbe1c10f6e1b8439d78f7cb6049bf1",
+  "vendored_sha256": "d4d52aebad329e34b4b0570a4462ac63a7bbe1c10f6e1b8439d78f7cb6049bf1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank3_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_mma_tight_rank3_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5283a73464c1bbf810007b3fb4cd7b9638af7be62565a67c7ccc7f23ce93e99a",
+  "vendored_sha256": "5283a73464c1bbf810007b3fb4cd7b9638af7be62565a67c7ccc7f23ce93e99a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_remaining_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_remaining_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "66297a9d60db458a819413952492991fbdf99d7eba53d9f2d1f9df4835532663",
+  "vendored_sha256": "66297a9d60db458a819413952492991fbdf99d7eba53d9f2d1f9df4835532663",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_remaining_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_remaining_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "00f02225e3140c97fefefda080a73aaa3204c9cd96892e2b838a721e957c7cbd",
+  "vendored_sha256": "00f02225e3140c97fefefda080a73aaa3204c9cd96892e2b838a721e957c7cbd",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_remaining_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_remaining_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a56522cca2600fb4981dee7e7732e6ddf798e71e96e8c8a7dccd01a6d4bd6de6",
+  "vendored_sha256": "a56522cca2600fb4981dee7e7732e6ddf798e71e96e8c8a7dccd01a6d4bd6de6",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_remaining_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_remaining_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "8999d0d16453a719ee22c4261bef88361fe40bb92088e15664a9488f2bd5b83e",
+  "vendored_sha256": "8999d0d16453a719ee22c4261bef88361fe40bb92088e15664a9488f2bd5b83e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_streamk_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_streamk_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "248b034139f9bc09de2ec5212af04bb760948cd186d8c7da6e71a1c05522b090",
+  "vendored_sha256": "248b034139f9bc09de2ec5212af04bb760948cd186d8c7da6e71a1c05522b090",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_streamk_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_streamk_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1a4db30424719c13b510a2c6abc83107e2e4e4845d071e04e722fe8bde51b16e",
+  "vendored_sha256": "1a4db30424719c13b510a2c6abc83107e2e4e4845d071e04e722fe8bde51b16e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_streamk_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_streamk_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "70693c2838cbf1ee414c6b8d7ee06d60d0c48dfd8e4ff257491db646f8689923",
+  "vendored_sha256": "70693c2838cbf1ee414c6b8d7ee06d60d0c48dfd8e4ff257491db646f8689923",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/decode_streamk_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/decode_streamk_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "39d9c536e792abe0ba58486dfa6eb365f97ec8d00a467555c64331f0610194fc",
+  "vendored_sha256": "39d9c536e792abe0ba58486dfa6eb365f97ec8d00a467555c64331f0610194fc",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/graph_decode_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/graph_decode_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ffa30e9c60460f8351cf96fc002fc0afd80a84e2fe16b0d82b3ec5053ef955b3",
+  "vendored_sha256": "ffa30e9c60460f8351cf96fc002fc0afd80a84e2fe16b0d82b3ec5053ef955b3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/graph_decode_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/graph_decode_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/graph_decode_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/graph_decode_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7754c33c62fbc30ece66249c54c87f2415843f25c3230a2acf66e8190fdcc7b3",
+  "vendored_sha256": "7754c33c62fbc30ece66249c54c87f2415843f25c3230a2acf66e8190fdcc7b3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/graph_decode_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/graph_decode_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/lt_table.tactics.json": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/lt_table.tactics.json",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ebae1ba9395a0d224ae8159eb309c68179c3d86f9f5ab26fa872194c68a6d5b9",
+  "vendored_sha256": "ebae1ba9395a0d224ae8159eb309c68179c3d86f9f5ab26fa872194c68a6d5b9",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/problem.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/problem.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "47bb0bf89e584aa3b2631b9acedc51c1f64995d7256a14568c00b1601f280aa7",
+  "vendored_sha256": "47bb0bf89e584aa3b2631b9acedc51c1f64995d7256a14568c00b1601f280aa7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/stack_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/stack_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "dd4f82d15c99f2efee19cba2c19056b49abbd7f26da658cd970aebcd0d1e8af3",
+  "vendored_sha256": "dd4f82d15c99f2efee19cba2c19056b49abbd7f26da658cd970aebcd0d1e8af3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/stack_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/stack_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+  "vendored_sha256": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_abi_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_abi_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4f8d9119da36480e376501dc279a1a36ca2531c29fef38f58ba1eef15365981d",
+  "vendored_sha256": "4f8d9119da36480e376501dc279a1a36ca2531c29fef38f58ba1eef15365981d",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_abi_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_abi_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ef61a46dca6e315614148ca3e3cac8b3c27b16d767adc2497415335f92feb9cd",
+  "vendored_sha256": "ef61a46dca6e315614148ca3e3cac8b3c27b16d767adc2497415335f92feb9cd",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_down6.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_down6.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3146266f3e41ddebd4bcd87127ba570dac5dcce1ac1458c9f1e937a47ebc7f11",
+  "vendored_sha256": "3146266f3e41ddebd4bcd87127ba570dac5dcce1ac1458c9f1e937a47ebc7f11",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_graph.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_graph.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7b17a9419888f0608d8139c5fd147124a285f7ed0ed95ffa81efafab1a9b8ecc",
+  "vendored_sha256": "7b17a9419888f0608d8139c5fd147124a285f7ed0ed95ffa81efafab1a9b8ecc",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_large.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_large.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0ae347a801f902ba8c446b708283ca6c621680e8b1ddecd79ce2a1e4e178f55c",
+  "vendored_sha256": "0ae347a801f902ba8c446b708283ca6c621680e8b1ddecd79ce2a1e4e178f55c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_remaining.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_remaining.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ba7b2a9501532f4183bd383da6dbff7cc3c9f1b91bebebbaea0e15bb61859cbd",
+  "vendored_sha256": "ba7b2a9501532f4183bd383da6dbff7cc3c9f1b91bebebbaea0e15bb61859cbd",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_small.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_small.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1bd4b6d58e013b887fa782c8d4e2bd81bfe68e4700aa44ef96ac77edb90cf927",
+  "vendored_sha256": "1bd4b6d58e013b887fa782c8d4e2bd81bfe68e4700aa44ef96ac77edb90cf927",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_smoke_bw.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_smoke_bw.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2444ed0d28fbac9ef4f121fb515d6373a121a99e60c28df3c953f7d5a6c98af9",
+  "vendored_sha256": "2444ed0d28fbac9ef4f121fb515d6373a121a99e60c28df3c953f7d5a6c98af9",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_smoke_mma.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_smoke_mma.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "157a8670fb1923aebed8b4ee716405546953bbb8a6f7a570559b20ec6bcfa3bc",
+  "vendored_sha256": "157a8670fb1923aebed8b4ee716405546953bbb8a6f7a570559b20ec6bcfa3bc",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_up6.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_up6.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d1311afa1f5d2d18e8f9dc9c93c0efb0c5b0757ec3454a908db3fa12f0a0fc97",
+  "vendored_sha256": "d1311afa1f5d2d18e8f9dc9c93c0efb0c5b0757ec3454a908db3fa12f0a0fc97",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/sweep_winners_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/sweep_winners_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b4105f2f95f49deeeca126044797dc865820bba2bab88ad3c2610f35e6e17244",
+  "vendored_sha256": "b4105f2f95f49deeeca126044797dc865820bba2bab88ad3c2610f35e6e17244",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task3_gemm_prefill_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task3_gemm_prefill_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "vendored_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_full_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_full_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d3dc53a08bedb2250b7fb3fb54dadbdf4dbc65f5ac9981ddd746d69abdf4df11",
+  "vendored_sha256": "d3dc53a08bedb2250b7fb3fb54dadbdf4dbc65f5ac9981ddd746d69abdf4df11",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_graph_confirmed_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_graph_confirmed_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1ed78f226d01cb4a3e01615f60fe1cb137697ab37c11c7f478764461a16868f5",
+  "vendored_sha256": "1ed78f226d01cb4a3e01615f60fe1cb137697ab37c11c7f478764461a16868f5",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_graph_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_graph_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "664c787baac25104cf7fbd8326664b84d4eca87f3196411244f9812082c39541",
+  "vendored_sha256": "664c787baac25104cf7fbd8326664b84d4eca87f3196411244f9812082c39541",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_missing_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_missing_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fbf6dd0dcaba64e66823c1b48600310ef0a1dbae54978351994acaca2b2dfe1c",
+  "vendored_sha256": "fbf6dd0dcaba64e66823c1b48600310ef0a1dbae54978351994acaca2b2dfe1c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern0_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern0_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+  "vendored_sha256": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern10_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern10_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "80f80c05f46753c04ae4694eb42793b4461fafdb92957df0133f979a9cde912f",
+  "vendored_sha256": "80f80c05f46753c04ae4694eb42793b4461fafdb92957df0133f979a9cde912f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern11_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern11_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d3e3d2c7b2503193cba3c34ff3e63deb98ac516106172cc0a63338bdb7f11635",
+  "vendored_sha256": "d3e3d2c7b2503193cba3c34ff3e63deb98ac516106172cc0a63338bdb7f11635",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern12_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern12_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7c08a76ace67827a6510fb327fcb6e73eb4d2ee1be202ca3f01e62ce40616f26",
+  "vendored_sha256": "7c08a76ace67827a6510fb327fcb6e73eb4d2ee1be202ca3f01e62ce40616f26",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern13_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern13_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+  "vendored_sha256": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern1_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern1_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a9990f2c6691efa461a8a8ee6b1d6a20c522cd7a3e3f4cb5b6c323a3d9b3ca11",
+  "vendored_sha256": "a9990f2c6691efa461a8a8ee6b1d6a20c522cd7a3e3f4cb5b6c323a3d9b3ca11",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "605e0589885b711794530f42d3e2dac2a7f84c4e511de259eff0ef1d2196c83c",
+  "vendored_sha256": "605e0589885b711794530f42d3e2dac2a7f84c4e511de259eff0ef1d2196c83c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern3_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern3_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5ac015858756655f3b96280c9ab39a71b78303fbe7f1b9c0205db979d88214f9",
+  "vendored_sha256": "5ac015858756655f3b96280c9ab39a71b78303fbe7f1b9c0205db979d88214f9",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern4_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern4_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3c859420bb29b7481bf88fb0b9fb50c0078297094e3f32cfd9ae83fe596e3869",
+  "vendored_sha256": "3c859420bb29b7481bf88fb0b9fb50c0078297094e3f32cfd9ae83fe596e3869",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern5_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern5_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "8afffa520743619ce0d50e9e93c722ebb3b42100fc5cf6ac2be58e9497dcc2a2",
+  "vendored_sha256": "8afffa520743619ce0d50e9e93c722ebb3b42100fc5cf6ac2be58e9497dcc2a2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern6_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern6_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0e93a1fb7e0f96acd9eafcc42c5d20eca492ae16e9317e85a42b72f8868486b0",
+  "vendored_sha256": "0e93a1fb7e0f96acd9eafcc42c5d20eca492ae16e9317e85a42b72f8868486b0",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern7_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern7_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1ed78f226d01cb4a3e01615f60fe1cb137697ab37c11c7f478764461a16868f5",
+  "vendored_sha256": "1ed78f226d01cb4a3e01615f60fe1cb137697ab37c11c7f478764461a16868f5",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern8_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern8_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "dd4f82d15c99f2efee19cba2c19056b49abbd7f26da658cd970aebcd0d1e8af3",
+  "vendored_sha256": "dd4f82d15c99f2efee19cba2c19056b49abbd7f26da658cd970aebcd0d1e8af3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_pattern9_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_pattern9_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d0e3640e875a864ba9ae3a5315c4ac8f7522a2e4363951f05dafa387b0ab206e",
+  "vendored_sha256": "d0e3640e875a864ba9ae3a5315c4ac8f7522a2e4363951f05dafa387b0ab206e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_selected_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_selected_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7f7ec8b506daf9e1c04be3bf00d939ab1a54f2d4f5b86864e89d7c58f3bb5420",
+  "vendored_sha256": "7f7ec8b506daf9e1c04be3bf00d939ab1a54f2d4f5b86864e89d7c58f3bb5420",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task4_selected_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task4_selected_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "905dd12d5c396e923744f06a5295a739b12be89307768005f700dd502f92cf77",
+  "vendored_sha256": "905dd12d5c396e923744f06a5295a739b12be89307768005f700dd502f92cf77",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_alternate_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_alternate_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1354295a6d9734dc18afda5dd16bc3ccf8a3c828f898caa98922b71ac13926f5",
+  "vendored_sha256": "1354295a6d9734dc18afda5dd16bc3ccf8a3c828f898caa98922b71ac13926f5",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_alternate_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_alternate_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6be4ecd33bd64d79dc5c965a7eea6847b105f3c4731c9e55e44a4b5916ddc025",
+  "vendored_sha256": "6be4ecd33bd64d79dc5c965a7eea6847b105f3c4731c9e55e44a4b5916ddc025",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_alternate_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_alternate_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "dce43e529ca42b7a0cdc02c4510f89547120d935b6bafa35f0ab44293ea6cdcf",
+  "vendored_sha256": "dce43e529ca42b7a0cdc02c4510f89547120d935b6bafa35f0ab44293ea6cdcf",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_alternate_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_alternate_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b295decd5f6a52dfc413c89abb0a0dd784595200f15f2949d15c371ace4bfc38",
+  "vendored_sha256": "b295decd5f6a52dfc413c89abb0a0dd784595200f15f2949d15c371ace4bfc38",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_large_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_large_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4601f1c04b49d3fd06863b83646dd69fbfe1c3ef6c306ddaa4378176501edd18",
+  "vendored_sha256": "4601f1c04b49d3fd06863b83646dd69fbfe1c3ef6c306ddaa4378176501edd18",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_large_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_large_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "bf63fe518af6b8ad100f87560b0663792100379957c1995b7862bb78c66a8c41",
+  "vendored_sha256": "bf63fe518af6b8ad100f87560b0663792100379957c1995b7862bb78c66a8c41",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_large_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_large_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "48ada34508e0639a727537ceb2212e20e8ce868ff68a4e84c40caecaec0586af",
+  "vendored_sha256": "48ada34508e0639a727537ceb2212e20e8ce868ff68a4e84c40caecaec0586af",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_large_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_large_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0cac3e539790953b6530239511c06f2370494ec081b65aae4250d357cf8b6bf4",
+  "vendored_sha256": "0cac3e539790953b6530239511c06f2370494ec081b65aae4250d357cf8b6bf4",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_large_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_large_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "24d62f6d09f557854dd54283c2c9749f75f9e06fb79f747549fff70986f5398f",
+  "vendored_sha256": "24d62f6d09f557854dd54283c2c9749f75f9e06fb79f747549fff70986f5398f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_m8_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_m8_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2fe32f8ee162f3f99c307dbad728c108c5f39ce86e3fc2ca05a67d575705cf3f",
+  "vendored_sha256": "2fe32f8ee162f3f99c307dbad728c108c5f39ce86e3fc2ca05a67d575705cf3f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_pair120_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_pair120_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2e27977d3570108f3fb27c64b331f8bc49bf316a5e3c45eaab5691068b880def",
+  "vendored_sha256": "2e27977d3570108f3fb27c64b331f8bc49bf316a5e3c45eaab5691068b880def",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_pair120_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_pair120_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3726e9e11714a226da53d53275351ea124320ed57bb9e4d370b4c408ee6262d1",
+  "vendored_sha256": "3726e9e11714a226da53d53275351ea124320ed57bb9e4d370b4c408ee6262d1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_qkv_expand_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_qkv_expand_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "55c979ae4a6240bfc5d82cd96d0cf1727b45d3bae1a2c97a5b7aee437ea612c7",
+  "vendored_sha256": "55c979ae4a6240bfc5d82cd96d0cf1727b45d3bae1a2c97a5b7aee437ea612c7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_qkv_expand_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_qkv_expand_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b27e4d901fbbf0d9cca881d159ee4f9cf59c06ee7e415c582f9930251f88c4bf",
+  "vendored_sha256": "b27e4d901fbbf0d9cca881d159ee4f9cf59c06ee7e415c582f9930251f88c4bf",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a5431ccd367d82a965b9a1a800ec24d9fec63280ef6d03e8cab3b005f98d1185",
+  "vendored_sha256": "a5431ccd367d82a965b9a1a800ec24d9fec63280ef6d03e8cab3b005f98d1185",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b8644b83aad54fbcccbf4deabec42acb3df2847729c373de34d00070d8f32c3b",
+  "vendored_sha256": "b8644b83aad54fbcccbf4deabec42acb3df2847729c373de34d00070d8f32c3b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "de3dca7346630af61fc24fbf3d8ee3d1faa22eaa3dbde6c8efb94e053b125090",
+  "vendored_sha256": "de3dca7346630af61fc24fbf3d8ee3d1faa22eaa3dbde6c8efb94e053b125090",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d355dcb39fa857e200ec672dfbb59b4f24ea822105f15ed4756eaea7abe589c5",
+  "vendored_sha256": "d355dcb39fa857e200ec672dfbb59b4f24ea822105f15ed4756eaea7abe589c5",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_reuse112_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_reuse112_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2896ab499ba04f660c0af4eba6328d8f0f1550299c22a71efc56907adfea7309",
+  "vendored_sha256": "2896ab499ba04f660c0af4eba6328d8f0f1550299c22a71efc56907adfea7309",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_reuse112_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_reuse112_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a69890f1c5dab70628defd756c1f3028eefb7158a8cc73f9fc8483fffe97b688",
+  "vendored_sha256": "a69890f1c5dab70628defd756c1f3028eefb7158a8cc73f9fc8483fffe97b688",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_reuse112_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_reuse112_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5cca17b24fcc3511c995f32ad5e1c13e585584e6cff41a0b236eba9e6745f92d",
+  "vendored_sha256": "5cca17b24fcc3511c995f32ad5e1c13e585584e6cff41a0b236eba9e6745f92d",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_serial_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_serial_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "42c1765feef9b01b9dc2f460883938783e9173c308ab1a31cc43ca1d5f54dd02",
+  "vendored_sha256": "42c1765feef9b01b9dc2f460883938783e9173c308ab1a31cc43ca1d5f54dd02",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_serial_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_serial_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fd2288bd5ea7f5ded2d03395f730316766e4aa8b340d23c23d0641699b92500f",
+  "vendored_sha256": "fd2288bd5ea7f5ded2d03395f730316766e4aa8b340d23c23d0641699b92500f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_serial_rank2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_serial_rank2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b5b7b29a89cecac01ab627dd25bc8aca1f9e2c8fc3217edb920b99d8c6f20a4c",
+  "vendored_sha256": "b5b7b29a89cecac01ab627dd25bc8aca1f9e2c8fc3217edb920b99d8c6f20a4c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_down_serial_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_down_serial_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4f996bbebfaa2f39c5abce2a7934511d264ea9074deeac8a5db2c9e5bd587b56",
+  "vendored_sha256": "4f996bbebfaa2f39c5abce2a7934511d264ea9074deeac8a5db2c9e5bd587b56",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_dsk_frozen1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_dsk_frozen1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "vendored_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_dsk_on_routes45.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_dsk_on_routes45.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "513812729cb038ef83fe8915208f533adf6db7357ef6020dbbe390a49ba5c21d",
+  "vendored_sha256": "513812729cb038ef83fe8915208f533adf6db7357ef6020dbbe390a49ba5c21d",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_b72_p11_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_b72_p11_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fc16a1080fdb0cd692f4bd236b9ec1f98f1e581d76ba6642f84fccd54f842b8d",
+  "vendored_sha256": "fc16a1080fdb0cd692f4bd236b9ec1f98f1e581d76ba6642f84fccd54f842b8d",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_b72_p11_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_b72_p11_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ab62a9a8fdf0d7dfc7ab7a05eea770adef08aa331a11b9aa3afaf9ee61edc340",
+  "vendored_sha256": "ab62a9a8fdf0d7dfc7ab7a05eea770adef08aa331a11b9aa3afaf9ee61edc340",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_b72_p17_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_b72_p17_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "22637244b15743af32597099a24c09a0ac6fb32ce6a4db86e40f39302bfb56e9",
+  "vendored_sha256": "22637244b15743af32597099a24c09a0ac6fb32ce6a4db86e40f39302bfb56e9",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_b72_p17_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_b72_p17_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6ee1a159b6c2d3f050ef4f06a69b7b63cebca0e033adc5c630d90a202d82ebb9",
+  "vendored_sha256": "6ee1a159b6c2d3f050ef4f06a69b7b63cebca0e033adc5c630d90a202d82ebb9",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_b88_p26_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_b88_p26_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "30642efb7f78a42a0e57a508dfcfc0bf7a4440c6dd016844b0be26a1038a0ae1",
+  "vendored_sha256": "30642efb7f78a42a0e57a508dfcfc0bf7a4440c6dd016844b0be26a1038a0ae1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_b88_p26_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_b88_p26_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "c29ea60aff1a8f9ab132740105dcad48ac3bff54a348e85f66b9273177022ed4",
+  "vendored_sha256": "c29ea60aff1a8f9ab132740105dcad48ac3bff54a348e85f66b9273177022ed4",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_composed88_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_composed88_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2155df8fab5b3f33bb0cce1b038100abb4eb3b0a7e1a836ef145dd31a0e6ee3f",
+  "vendored_sha256": "2155df8fab5b3f33bb0cce1b038100abb4eb3b0a7e1a836ef145dd31a0e6ee3f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_composed88_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_composed88_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1e4afe071833f2c285afa0e602a78ddb15ae84d147a757f26b16a5790a74b810",
+  "vendored_sha256": "1e4afe071833f2c285afa0e602a78ddb15ae84d147a757f26b16a5790a74b810",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_p0_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_p0_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "9b221ad77e5c0fc7a882db57c094a86c9c30dc2aef06d2784a45982398b294e6",
+  "vendored_sha256": "9b221ad77e5c0fc7a882db57c094a86c9c30dc2aef06d2784a45982398b294e6",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_p0_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_p0_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "424b97eed6298ee2d5484ad75b084f2fa42f6a3ec2661c227e8735a802f8e00f",
+  "vendored_sha256": "424b97eed6298ee2d5484ad75b084f2fa42f6a3ec2661c227e8735a802f8e00f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_p11_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_p11_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "eb759ed568f371277ca36b4bbbd63e129fc9bc89bc9f6eaed3d57381f941c4fa",
+  "vendored_sha256": "eb759ed568f371277ca36b4bbbd63e129fc9bc89bc9f6eaed3d57381f941c4fa",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_p11_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_p11_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a0ad23540b6fa58be4956a60accb8f01f0d826c6fbf9b576cb4650dc7e66679b",
+  "vendored_sha256": "a0ad23540b6fa58be4956a60accb8f01f0d826c6fbf9b576cb4650dc7e66679b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_p5_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_p5_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "e1a3d36b84a5ba02c4b3f39bfaf41be35bf3cb059a41d0aa3779dc66c1b30e1e",
+  "vendored_sha256": "e1a3d36b84a5ba02c4b3f39bfaf41be35bf3cb059a41d0aa3779dc66c1b30e1e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_partition_p5_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_partition_p5_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a81710886733475fe54d38dea63fa578bf94447b6ee09218da380c10eb00f28e",
+  "vendored_sha256": "a81710886733475fe54d38dea63fa578bf94447b6ee09218da380c10eb00f28e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p11_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p11_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d7c99840c5f7528ae336bebd6ef1ed731be7f2a6829d09e6b4db1e9bb3ca620f",
+  "vendored_sha256": "d7c99840c5f7528ae336bebd6ef1ed731be7f2a6829d09e6b4db1e9bb3ca620f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p11_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p11_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a6555f77e49480a91b9f374fa186f8a0db9877d06955fbf78d8977348011d7f0",
+  "vendored_sha256": "a6555f77e49480a91b9f374fa186f8a0db9877d06955fbf78d8977348011d7f0",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p15_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p15_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2aa0f228c1526b24d2646fd17f3714f30c96f1e9c9f3fab869184476047502a1",
+  "vendored_sha256": "2aa0f228c1526b24d2646fd17f3714f30c96f1e9c9f3fab869184476047502a1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p15_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p15_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "cece968a7ddfc861973cd17358dc1acf25066f66a1548bdaed3571cc86ea421f",
+  "vendored_sha256": "cece968a7ddfc861973cd17358dc1acf25066f66a1548bdaed3571cc86ea421f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p21_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p21_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ec161a329309eb0068f02f1542b8f6ff9c262908efd8deae764bf4aa0e7bb6fe",
+  "vendored_sha256": "ec161a329309eb0068f02f1542b8f6ff9c262908efd8deae764bf4aa0e7bb6fe",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p21_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p21_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6ca367555ba959aa20abed8b84146b532e9f215442651441c56d7e914851bf7d",
+  "vendored_sha256": "6ca367555ba959aa20abed8b84146b532e9f215442651441c56d7e914851bf7d",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p26_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p26_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fd741abf7ef2d32feb0522a52f2ce5c56af5ffcdef70ed08c00444fe1ebcb3fd",
+  "vendored_sha256": "fd741abf7ef2d32feb0522a52f2ce5c56af5ffcdef70ed08c00444fe1ebcb3fd",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p26_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p26_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "35b211c307816151bc396139d8aa8a31a64fe4d825b6b627100f50003896a64b",
+  "vendored_sha256": "35b211c307816151bc396139d8aa8a31a64fe4d825b6b627100f50003896a64b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p28_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p28_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ad50341a0cda8aab741db01caeb2105373c86d320e129a6359986f8813a1c0b6",
+  "vendored_sha256": "ad50341a0cda8aab741db01caeb2105373c86d320e129a6359986f8813a1c0b6",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route128_p28_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route128_p28_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "9c90176d65a7d72af2e24dbb14403d13a09fa3ff1cad44c5d44fefd9c7fb5ebd",
+  "vendored_sha256": "9c90176d65a7d72af2e24dbb14403d13a09fa3ff1cad44c5d44fefd9c7fb5ebd",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route96_p27_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route96_p27_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "bea23e0fda3726904376371400e3e7e5bac847773ac0a458dc8055b2320c12b3",
+  "vendored_sha256": "bea23e0fda3726904376371400e3e7e5bac847773ac0a458dc8055b2320c12b3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route96_p27_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route96_p27_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "062f735b5da57afdfc3e7416ee769239b25e379e140eb6fdc8fbfb5df53ff786",
+  "vendored_sha256": "062f735b5da57afdfc3e7416ee769239b25e379e140eb6fdc8fbfb5df53ff786",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route_pair_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route_pair_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b19cb07bb822dd0a7d89b9cefc379d7ff660b60e125fe7856a0f249c93d47ac3",
+  "vendored_sha256": "b19cb07bb822dd0a7d89b9cefc379d7ff660b60e125fe7856a0f249c93d47ac3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/task6_route_pair_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/task6_route_pair_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "bdc79c3b092f676ce869c81738c09b30ab9e1c4b26e70c9f02a2a4b947c39513",
+  "vendored_sha256": "bdc79c3b092f676ce869c81738c09b30ab9e1c4b26e70c9f02a2a4b947c39513",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/cut4288/torch_linear.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/cut4288/torch_linear.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+  "vendored_sha256": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/graph_decode_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/graph_decode_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/graph_decode_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/graph_decode_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/task3_gemm_prefill_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/task3_gemm_prefill_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "vendored_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/task6_down_large_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/task6_down_large_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "bf63fe518af6b8ad100f87560b0663792100379957c1995b7862bb78c66a8c41",
+  "vendored_sha256": "bf63fe518af6b8ad100f87560b0663792100379957c1995b7862bb78c66a8c41",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/task6_down_large_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/task6_down_large_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0cac3e539790953b6530239511c06f2370494ec081b65aae4250d357cf8b6bf4",
+  "vendored_sha256": "0cac3e539790953b6530239511c06f2370494ec081b65aae4250d357cf8b6bf4",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s24d62f6d09f5/task6_down_large_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s24d62f6d09f5/task6_down_large_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "24d62f6d09f557854dd54283c2c9749f75f9e06fb79f747549fff70986f5398f",
+  "vendored_sha256": "24d62f6d09f557854dd54283c2c9749f75f9e06fb79f747549fff70986f5398f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s2c57a7081b21/best_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s2c57a7081b21/best_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2c57a7081b215714035fe52b194bf1af94b3574f28fa20a0c6db13385d55a19b",
+  "vendored_sha256": "2c57a7081b215714035fe52b194bf1af94b3574f28fa20a0c6db13385d55a19b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s2c57a7081b21/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s2c57a7081b21/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s2c57a7081b21/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s2c57a7081b21/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s2c57a7081b21/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s2c57a7081b21/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s2c57a7081b21/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s2c57a7081b21/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s41657c84722c/task7_selected_41657c84722c0a5b.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s41657c84722c/task7_selected_41657c84722c0a5b.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "41657c84722c0a5b7c57f3449697294f1366294e243de2279c0b1f4666f64b86",
+  "vendored_sha256": "41657c84722c0a5b7c57f3449697294f1366294e243de2279c0b1f4666f64b86",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s5b70b1248582/task3_lm_head_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s5b70b1248582/task3_lm_head_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "20ae610e8e6b36bc6a1280181303c1ee52678da4f362dc83c417fd075d0013bb",
+  "vendored_sha256": "20ae610e8e6b36bc6a1280181303c1ee52678da4f362dc83c417fd075d0013bb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s5b70b1248582/task3_lm_head_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s5b70b1248582/task3_lm_head_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5b70b124858244c01b51b44279b27f9462581c5206e5cefdd59c81fe30cf155b",
+  "vendored_sha256": "5b70b124858244c01b51b44279b27f9462581c5206e5cefdd59c81fe30cf155b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/graph_decode_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/graph_decode_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/graph_decode_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/graph_decode_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s664c787baac2/task4_graph_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s664c787baac2/task4_graph_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "664c787baac25104cf7fbd8326664b84d4eca87f3196411244f9812082c39541",
+  "vendored_sha256": "664c787baac25104cf7fbd8326664b84d4eca87f3196411244f9812082c39541",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s75ac6172f28c/down64_b_s4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s75ac6172f28c/down64_b_s4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "75ac6172f28c0f8b87ba65458092ba8bb1480b6d5ff08ece0ec9ebd267fb4639",
+  "vendored_sha256": "75ac6172f28c0f8b87ba65458092ba8bb1480b6d5ff08ece0ec9ebd267fb4639",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s75ac6172f28c/helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s75ac6172f28c/helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "86317d8c341a226be4b45388f30998eab925e1157ef4c26bf1aa0c82b462e420",
+  "vendored_sha256": "86317d8c341a226be4b45388f30998eab925e1157ef4c26bf1aa0c82b462e420",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s9adf482b321c/helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s9adf482b321c/helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "afcb1865624a0af1a5f0bed317308fdffe176a7e621a55b1ad47cf27804dd7da",
+  "vendored_sha256": "afcb1865624a0af1a5f0bed317308fdffe176a7e621a55b1ad47cf27804dd7da",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/s9adf482b321c/up64layout_c2hint_s1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/s9adf482b321c/up64layout_c2hint_s1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "9adf482b321c37a4187cdb9b69c4b423742b9df732a289024848be8db2cf5ab9",
+  "vendored_sha256": "9adf482b321c37a4187cdb9b69c4b423742b9df732a289024848be8db2cf5ab9",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/graph_decode_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/graph_decode_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/graph_decode_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/graph_decode_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/task3_gemm_prefill_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/task3_gemm_prefill_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "vendored_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/task6_down_reuse112_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/task6_down_reuse112_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2896ab499ba04f660c0af4eba6328d8f0f1550299c22a71efc56907adfea7309",
+  "vendored_sha256": "2896ab499ba04f660c0af4eba6328d8f0f1550299c22a71efc56907adfea7309",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sa69890f1c5da/task6_down_reuse112_rank1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sa69890f1c5da/task6_down_reuse112_rank1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a69890f1c5dab70628defd756c1f3028eefb7158a8cc73f9fc8483fffe97b688",
+  "vendored_sha256": "a69890f1c5dab70628defd756c1f3028eefb7158a8cc73f9fc8483fffe97b688",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb4105f2f95f4/sweep_winners_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b4105f2f95f49deeeca126044797dc865820bba2bab88ad3c2610f35e6e17244",
+  "vendored_sha256": "b4105f2f95f49deeeca126044797dc865820bba2bab88ad3c2610f35e6e17244",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sb945d3b18ffc/task7_selected_b945d3b18ffc353b.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sb945d3b18ffc/task7_selected_b945d3b18ffc353b.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b945d3b18ffc353b081016be84cd9882be506c490bbcd864bf9d8d2a1680fb7f",
+  "vendored_sha256": "b945d3b18ffc353b081016be84cd9882be506c490bbcd864bf9d8d2a1680fb7f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/graph_decode_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/graph_decode_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/graph_decode_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/graph_decode_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/task3_gemm_prefill_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/task3_gemm_prefill_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "vendored_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sd3dc53a08bed/task4_full_v2_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sd3dc53a08bed/task4_full_v2_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d3dc53a08bedb2250b7fb3fb54dadbdf4dbc65f5ac9981ddd746d69abdf4df11",
+  "vendored_sha256": "d3dc53a08bedb2250b7fb3fb54dadbdf4dbc65f5ac9981ddd746d69abdf4df11",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sda4b90fb57fc/task7_selected_da4b90fb57fcb638.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sda4b90fb57fc/task7_selected_da4b90fb57fcb638.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "da4b90fb57fcb638d8e8d2f8e25635bb27e8d4b7140a62775a669e52bfe2a368",
+  "vendored_sha256": "da4b90fb57fcb638d8e8d2f8e25635bb27e8d4b7140a62775a669e52bfe2a368",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sf7bf281b97e5/graph_lm_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sf7bf281b97e5/graph_lm_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4201b540d50be02d0ee1913bcd7904b58c58bcd7821161ec68ecb0e1f8135c8a",
+  "vendored_sha256": "4201b540d50be02d0ee1913bcd7904b58c58bcd7821161ec68ecb0e1f8135c8a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sf7bf281b97e5/graph_lm_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sf7bf281b97e5/graph_lm_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "92a9f48e152cc3c4253d5b1eadf0af3b2ed9243e370a4622e9ec5e64dfdc9043",
+  "vendored_sha256": "92a9f48e152cc3c4253d5b1eadf0af3b2ed9243e370a4622e9ec5e64dfdc9043",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/sources/sf7bf281b97e5/task4_lm_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/sources/sf7bf281b97e5/task4_lm_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "f7bf281b97e52e019faa4384aa4fa01e3b3e8d72293f56780bb53d0c0e021a3c",
+  "vendored_sha256": "f7bf281b97e52e019faa4384aa4fa01e3b3e8d72293f56780bb53d0c0e021a3c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/torch_linear.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/torch_linear.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+  "vendored_sha256": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "38d72295edccba8008da5a9b0540179fc4f872b3a3ac42440aba2fe5372e2f43",
+  "vendored_sha256": "38d72295edccba8008da5a9b0540179fc4f872b3a3ac42440aba2fe5372e2f43",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/claude.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/claude.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fca94b0ee9738c720915b91400ed89f6d729d2222213a38ddee556a77c9e76fc",
+  "vendored_sha256": "fca94b0ee9738c720915b91400ed89f6d729d2222213a38ddee556a77c9e76fc",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/composition.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/composition.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "15b67bb87e3e1702f03b7b55c84a13b2bae5224578ccc8d943ac392c2539ada3",
+  "vendored_sha256": "15b67bb87e3e1702f03b7b55c84a13b2bae5224578ccc8d943ac392c2539ada3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/cutlass_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/cutlass_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/cutlass_up128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/cutlass_up128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/dsk_frozen1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/dsk_frozen1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "vendored_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/dsk_mid2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/dsk_mid2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+  "vendored_sha256": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/dsk_mid2p.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/dsk_mid2p.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+  "vendored_sha256": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/graph_decode_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/graph_decode_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/graph_decode_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/graph_decode_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/lt_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/lt_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/problem.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/problem.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "d29dbf43f52a05e76a05d973fd42aef1f1a3a2eb04a26cbaefd86f8fff0b3a68",
+  "vendored_sha256": "d29dbf43f52a05e76a05d973fd42aef1f1a3a2eb04a26cbaefd86f8fff0b3a68",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/scatter.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/scatter.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2945f403ad944c88a57b26d888096f44ec0de5d581cf7a17475efd44bc3699fd",
+  "vendored_sha256": "2945f403ad944c88a57b26d888096f44ec0de5d581cf7a17475efd44bc3699fd",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/selected.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/selected.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3608955b525ace58f50d3de439bc47a72ff60fd01caa7759e907400aa72ba524",
+  "vendored_sha256": "3608955b525ace58f50d3de439bc47a72ff60fd01caa7759e907400aa72ba524",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/stack_v5_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/stack_v5_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+  "vendored_sha256": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/stream_mma8.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/stream_mma8.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+  "vendored_sha256": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/stream_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/stream_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/sweep_winners_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/sweep_winners_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/sweep_winners_helper1.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/sweep_winners_helper1.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/sweep_winners_helper2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/sweep_winners_helper2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/sweep_winners_helper3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/sweep_winners_helper3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/sweep_winners_helper4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/sweep_winners_helper4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/task3_gemm_prefill_helper0.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/task3_gemm_prefill_helper0.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "vendored_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/torch_linear.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/torch_linear.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+  "vendored_sha256": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/v5.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/v5.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "13a418ed277981ef20e888db0a91bd6f4dbaec79a543e6917cc8251cb5fa7c01",
+  "vendored_sha256": "13a418ed277981ef20e888db0a91bd6f4dbaec79a543e6917cc8251cb5fa7c01",
+  "why": "byte-identical"
+ },
+ "kernels/v8/gemm_stack_v7/v6/ws_frozen.py": {
+  "modified": false,
+  "source_path": "kbench/problems/gemm_stack_v7/v6/ws_frozen.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+  "vendored_sha256": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/lm_head/graph_lm_rank1_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/lm_head/graph_lm_rank1_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4201b540d50be02d0ee1913bcd7904b58c58bcd7821161ec68ecb0e1f8135c8a",
+  "vendored_sha256": "4201b540d50be02d0ee1913bcd7904b58c58bcd7821161ec68ecb0e1f8135c8a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/lm_head/graph_lm_rank2_helper.py": {
+  "modified": false,
+  "source_path": "kbench/problems/lm_head/graph_lm_rank2_helper.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "92a9f48e152cc3c4253d5b1eadf0af3b2ed9243e370a4622e9ec5e64dfdc9043",
+  "vendored_sha256": "92a9f48e152cc3c4253d5b1eadf0af3b2ed9243e370a4622e9ec5e64dfdc9043",
+  "why": "byte-identical"
+ },
+ "kernels/v8/lm_head/task4_graph_heads12_table.py": {
+  "modified": false,
+  "source_path": "kbench/problems/lm_head/task4_graph_heads12_table.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a159e0b6154e805dc3d08def4777a724808f69ea0e610a2f110a626983c67b94",
+  "vendored_sha256": "a159e0b6154e805dc3d08def4777a724808f69ea0e610a2f110a626983c67b94",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/baseline.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/baseline.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "62ed1ff6929f99fa325431fc585388e2aa1de23e9e3d3aa95011330bf8721165",
+  "vendored_sha256": "62ed1ff6929f99fa325431fc585388e2aa1de23e9e3d3aa95011330bf8721165",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/common.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/common.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b1eedc9274cf08f3d72544f36ed5490ce6fbb1e7af14359deda71324b7a62e36",
+  "vendored_sha256": "b1eedc9274cf08f3d72544f36ed5490ce6fbb1e7af14359deda71324b7a62e36",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/common_cute_math.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/common_cute_math.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0d91bfe5a43772b2429cd215df1ff6e2c588c45768a368f705f4f9244110faf7",
+  "vendored_sha256": "0d91bfe5a43772b2429cd215df1ff6e2c588c45768a368f705f4f9244110faf7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w12_fwd.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w12_fwd.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "8e2ba29b13df6260884dfe3179a1ef77418288e0dd1aa9286cc8712a8968b69d",
+  "vendored_sha256": "8e2ba29b13df6260884dfe3179a1ef77418288e0dd1aa9286cc8712a8968b69d",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w12_rev.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w12_rev.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "976d4930a280a221d404c2db1db8286ea6a249b020fe95072ed508884c31db4c",
+  "vendored_sha256": "976d4930a280a221d404c2db1db8286ea6a249b020fe95072ed508884c31db4c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w2_fwd.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w2_fwd.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5c7287f2772bbc800b9b2aeaba774d40f0092e3ad3d978843a3a8d95e3eb3a3b",
+  "vendored_sha256": "5c7287f2772bbc800b9b2aeaba774d40f0092e3ad3d978843a3a8d95e3eb3a3b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w2_rev.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w2_rev.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "e25e907abf6bb3aeea423282cfa7ad74b346c4f356e2ad250ddac09d2d7d63da",
+  "vendored_sha256": "e25e907abf6bb3aeea423282cfa7ad74b346c4f356e2ad250ddac09d2d7d63da",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w4_fwd.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w4_fwd.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "e81794cb436c0797a65bc3c36c18324fa4f274f8da4b44a7a5263c34bc0904f3",
+  "vendored_sha256": "e81794cb436c0797a65bc3c36c18324fa4f274f8da4b44a7a5263c34bc0904f3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w4_rev.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w4_rev.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "b09604dda3095cd0bb3738a59ee948c38803b7c90b99e9c4bb868935b6fe86ef",
+  "vendored_sha256": "b09604dda3095cd0bb3738a59ee948c38803b7c90b99e9c4bb868935b6fe86ef",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w6_fwd.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w6_fwd.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "31dfd9cb7b62ac12036e6c7f0f17ce5072ff5c82042ddc52a5660389f33c2597",
+  "vendored_sha256": "31dfd9cb7b62ac12036e6c7f0f17ce5072ff5c82042ddc52a5660389f33c2597",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w6_rev.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w6_rev.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "4b900b081f691481807982df30320917f34f2948667023f4f3afa7de57527b8f",
+  "vendored_sha256": "4b900b081f691481807982df30320917f34f2948667023f4f3afa7de57527b8f",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w8_fwd.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w8_fwd.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "489acf06d527f93be3d579e872273f52c129c2805382df3920fbf5cc69fc3421",
+  "vendored_sha256": "489acf06d527f93be3d579e872273f52c129c2805382df3920fbf5cc69fc3421",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/grid_qk_w8_rev.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/grid_qk_w8_rev.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "ec0f46d7cc6ea471c5d676d3992733186654b305468bdff1d66c3af35d5509e1",
+  "vendored_sha256": "ec0f46d7cc6ea471c5d676d3992733186654b305468bdff1d66c3af35d5509e1",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/integration_norm_build.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/integration_norm_build.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "15c1efa7527debe468560cf1676b4cc161226ad15f9d5aebe49dc7bd39102cca",
+  "vendored_sha256": "15c1efa7527debe468560cf1676b4cc161226ad15f9d5aebe49dc7bd39102cca",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/packed4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/packed4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "305403c335d806a9d9ae7bcb0a4b788b2a4bc73e34370786226e9e81099d88df",
+  "vendored_sha256": "305403c335d806a9d9ae7bcb0a4b788b2a4bc73e34370786226e9e81099d88df",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/packed8.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/packed8.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "f692c5c3d271a4fe54a5a5e289a4132a2dbfc0aa24ed21b07544807e50fc3b5a",
+  "vendored_sha256": "f692c5c3d271a4fe54a5a5e289a4132a2dbfc0aa24ed21b07544807e50fc3b5a",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/packed_best.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/packed_best.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7369afe93f95fa320602dc44afe56408dbca1d316c19df39e2645bf3455e8d73",
+  "vendored_sha256": "7369afe93f95fa320602dc44afe56408dbca1d316c19df39e2645bf3455e8d73",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/packed_cute4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/packed_cute4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "f177c102c52c044cb506ebf1efd879bc716f3c31250cb97589dc713a6c44bb42",
+  "vendored_sha256": "f177c102c52c044cb506ebf1efd879bc716f3c31250cb97589dc713a6c44bb42",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/packed_cute8.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/packed_cute8.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1cdcd2530d63b8c837722665f9cc4394c5b930c11ac7e97bea16fa9a5244f0fc",
+  "vendored_sha256": "1cdcd2530d63b8c837722665f9cc4394c5b930c11ac7e97bea16fa9a5244f0fc",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/patch_packed.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/patch_packed.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3a0f5974975272b595786df690a05c146e91beaf4cb8b966a51984f962b18d23",
+  "vendored_sha256": "3a0f5974975272b595786df690a05c146e91beaf4cb8b966a51984f962b18d23",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/problem.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/problem.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3e3bb0b8bdcd60020208491ef3c47d8135896e7203649cab73b50a966b48cdc2",
+  "vendored_sha256": "3e3bb0b8bdcd60020208491ef3c47d8135896e7203649cab73b50a966b48cdc2",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/production.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/production.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "e667290ae6c18dc0a6bf5db88795512f9465c5c9a657dd1a038310e3dfa992a9",
+  "vendored_sha256": "e667290ae6c18dc0a6bf5db88795512f9465c5c9a657dd1a038310e3dfa992a9",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_pack/strided3d.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_pack/strided3d.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1478676b6a0a24d17213e51c7e12233a249678aaba64e2af77a95616eb4da536",
+  "vendored_sha256": "1478676b6a0a24d17213e51c7e12233a249678aaba64e2af77a95616eb4da536",
+  "why": "byte-identical"
+ },
+ "kernels/v8/qk_rope_kv_t13/fused.py": {
+  "modified": false,
+  "source_path": "kbench/problems/qk_rope_kv_t13/fused.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "60b2ad62e4958ccdfaac58e3bc8c8e20a6187cccbe703f6ca624244c24c9a89e",
+  "vendored_sha256": "60b2ad62e4958ccdfaac58e3bc8c8e20a6187cccbe703f6ca624244c24c9a89e",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/baseline.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/baseline.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a6e85791efb0430b2bf87c8eec34e1b57d757f64e6b39697c887457e0754ca84",
+  "vendored_sha256": "a6e85791efb0430b2bf87c8eec34e1b57d757f64e6b39697c887457e0754ca84",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/common.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/common.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "109e734558b2bc7a855af7657fe29fb39edf11c6762cd992a4adc675cb8193ba",
+  "vendored_sha256": "109e734558b2bc7a855af7657fe29fb39edf11c6762cd992a4adc675cb8193ba",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/common_lut.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/common_lut.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "521a9cfe9e8635cbf058792967d81706cd3dbf56a0db70a8fc9bf7ebf355ff78",
+  "vendored_sha256": "521a9cfe9e8635cbf058792967d81706cd3dbf56a0db70a8fc9bf7ebf355ff78",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/cutlass_fused.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/cutlass_fused.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "842517540119b969cd5d720ed3e5b1785fd6f90e5406f59a546414ab5e39aa26",
+  "vendored_sha256": "842517540119b969cd5d720ed3e5b1785fd6f90e5406f59a546414ab5e39aa26",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/cutlass_unfused.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/cutlass_unfused.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "a16d943af2a244d2f56a82799a8d7201b1282fe7f5ce0a2c6c362c8016a6e01b",
+  "vendored_sha256": "a16d943af2a244d2f56a82799a8d7201b1282fe7f5ce0a2c6c362c8016a6e01b",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_extension.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_extension.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "9d6020f745d7c648964600c6b56b88ffd231f8cdc0f040e4e810ac11e3bab8dc",
+  "vendored_sha256": "9d6020f745d7c648964600c6b56b88ffd231f8cdc0f040e4e810ac11e3bab8dc",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m128n128s2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m128n128s2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "dec3ec80f05148e76589a4d36b09c788d771032c50fba0889cbba110691c64c5",
+  "vendored_sha256": "dec3ec80f05148e76589a4d36b09c788d771032c50fba0889cbba110691c64c5",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m128n128s3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m128n128s3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "c05e451740156c862dd6519124e4a34f2ffebcc25dbd9687af985e8077f847e4",
+  "vendored_sha256": "c05e451740156c862dd6519124e4a34f2ffebcc25dbd9687af985e8077f847e4",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m128n128s4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m128n128s4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "79ee6349f6f32f8b7119574b290bbde5d546922409b76a72927a2b85b063a665",
+  "vendored_sha256": "79ee6349f6f32f8b7119574b290bbde5d546922409b76a72927a2b85b063a665",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m128n128s5.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m128n128s5.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "6d705d3a8f36ef8e04f8f0c4da202ee8c6adc4d86945f9e9f3117e51a05535a6",
+  "vendored_sha256": "6d705d3a8f36ef8e04f8f0c4da202ee8c6adc4d86945f9e9f3117e51a05535a6",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m128n128s6.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m128n128s6.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7b3a146af0becf0426af281296ff173933c13d7236fd35fe5da96776f8429359",
+  "vendored_sha256": "7b3a146af0becf0426af281296ff173933c13d7236fd35fe5da96776f8429359",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m256n64s2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m256n64s2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "bb57388671eb9fcbea00c26331a1c1c21abe9bf0613be971f8e9237feefc5133",
+  "vendored_sha256": "bb57388671eb9fcbea00c26331a1c1c21abe9bf0613be971f8e9237feefc5133",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m256n64s3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m256n64s3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "07182f0f3f1472fb2da0c8097f08ffb2a1892e4baf9fd3e50a8e42e36b524248",
+  "vendored_sha256": "07182f0f3f1472fb2da0c8097f08ffb2a1892e4baf9fd3e50a8e42e36b524248",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m64n256s2.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m64n256s2.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "bd04d9bbdc6f1f69b3ea6b6ffbb010e477971d20edab3d54050f1acd45da9237",
+  "vendored_sha256": "bd04d9bbdc6f1f69b3ea6b6ffbb010e477971d20edab3d54050f1acd45da9237",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m64n256s3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m64n256s3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "19321209f392f45894ebd7d1002406759a4090781982f2d11daa81f60f010e43",
+  "vendored_sha256": "19321209f392f45894ebd7d1002406759a4090781982f2d11daa81f60f010e43",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/grid_lut_m64n256s4.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/grid_lut_m64n256s4.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "3831a38ba4439d5e764b22952b317accd8e5fbb9fd14ff304f32fda153f82700",
+  "vendored_sha256": "3831a38ba4439d5e764b22952b317accd8e5fbb9fd14ff304f32fda153f82700",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/integration_lut_build.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/integration_lut_build.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "74a7beac508c4a484f410b3d1480d2169d3874e17290db753599208dfe7006c7",
+  "vendored_sha256": "74a7beac508c4a484f410b3d1480d2169d3874e17290db753599208dfe7006c7",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/lut128x128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/lut128x128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "2af0423aa988b0262d0d7fad9afe492e303445adf047386fa2ed4c9d2055fc45",
+  "vendored_sha256": "2af0423aa988b0262d0d7fad9afe492e303445adf047386fa2ed4c9d2055fc45",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/lut64x128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/lut64x128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1112df078ddfc4f0a7c91b754570ed82d409bcefba4a091a88bf78cb8a58ec26",
+  "vendored_sha256": "1112df078ddfc4f0a7c91b754570ed82d409bcefba4a091a88bf78cb8a58ec26",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/lut64x256.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/lut64x256.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5b4b7984441b0a2c8679f016c7b29b6079bfa8c2b71d8edb0efc678c976506e3",
+  "vendored_sha256": "5b4b7984441b0a2c8679f016c7b29b6079bfa8c2b71d8edb0efc678c976506e3",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/lut_best.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/lut_best.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "08f5b1c76a63c4d14f5b0d7d60de636cee4f208b76106495f3f7419cafc5411c",
+  "vendored_sha256": "08f5b1c76a63c4d14f5b0d7d60de636cee4f208b76106495f3f7419cafc5411c",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/lut_stage3.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/lut_stage3.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "0e80137704c0a33751694d1ed3a4d39286c7e6abbbf595981e050c0a21dd3eb9",
+  "vendored_sha256": "0e80137704c0a33751694d1ed3a4d39286c7e6abbbf595981e050c0a21dd3eb9",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/patch_lut128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/patch_lut128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "8e8c4f231fa769686b1a237f205928f666753088f58725f9e62c371f494b31fb",
+  "vendored_sha256": "8e8c4f231fa769686b1a237f205928f666753088f58725f9e62c371f494b31fb",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/problem.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/problem.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "7645214e04ded5044956f995a98356acda9f344f9d000381770f99857957b556",
+  "vendored_sha256": "7645214e04ded5044956f995a98356acda9f344f9d000381770f99857957b556",
+  "why": "byte-identical"
+ },
+ "kernels/v8/up_xielu/unfused128.py": {
+  "modified": false,
+  "source_path": "kbench/problems/up_xielu/unfused128.py",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "011684f1b6c17100e90eb37fb7f22a2a8f6a9ca44a13bd986b44a4617e5d201f",
+  "vendored_sha256": "011684f1b6c17100e90eb37fb7f22a2a8f6a9ca44a13bd986b44a4617e5d201f",
+  "why": "byte-identical"
+ },
+ "plans/v8/stack_v8.yaml": {
+  "modified": true,
+  "source_path": "configs/stack_v8.yaml",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "1fb805cbaf851b2b8f8188ec6dbfec5260c67b8e6c34871a8089150cdd77be56",
+  "vendored_sha256": "45309a78e18c0606025296e6abc7c96fe14ec24c43232ab7a98488cab8b28eae",
+  "why": "engine section translated to LLM API arguments (CudaGraphConfig(enable_padding=True, max_batch_size=128) etc., as apertus_bench/e2e.py:build_llm maps it); benchmark scenarios dropped"
+ },
+ "plans/v8/v6/operator-decision.json": {
+  "modified": false,
+  "source_path": "agents/v6/operator-decision.json",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "aa60c7389e99149ac71420da30089b2a92ea644a0ad3b31676d47746f47a1168",
+  "vendored_sha256": "aa60c7389e99149ac71420da30089b2a92ea644a0ad3b31676d47746f47a1168",
+  "why": "byte-identical"
+ },
+ "plans/v8/v7/operator-decision.json": {
+  "modified": false,
+  "source_path": "agents/v7/operator-decision.json",
+  "source_ref": "3a56c9438365",
+  "source_sha256": "5075e68d8e6a3a0f6db348b9cb4a5d5e5fe3a56c4ebe26ba88a758ef3a855826",
+  "vendored_sha256": "5075e68d8e6a3a0f6db348b9cb4a5d5e5fe3a56c4ebe26ba88a758ef3a855826",
+  "why": "byte-identical"
+ }
+}

@@ -1,0 +1,2697 @@
+{
+  "operator_complete": true,
+  "pass": true,
+  "quality_accepted": false,
+  "job": "20261031-204228-codex-fusion-32bc",
+  "rows": [
+    {
+      "key": [
+        1,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 22.07999979145825,
+        "cand_us": 22.07999979145825,
+        "rounds": 40,
+        "ci95": [
+          0.999275881521783,
+          1.000346263022339
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        1,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 108.10400103218853,
+        "cand_us": 108.10400103218853,
+        "rounds": 20,
+        "ci95": [
+          0.9998520261019153,
+          1.000222059424123
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        1,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0005285452385309,
+        "ref_us": 30.272000702098012,
+        "cand_us": 30.256009032586892,
+        "rounds": 30,
+        "ci95": [
+          1.0,
+          1.0005288247463324
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        1,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 103.99999958463013,
+        "cand_us": 103.99999958463013,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        2,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0006635750493966,
+        "ref_us": 24.128000484779477,
+        "cand_us": 24.112000362947583,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0236995483995248
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        2,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 110.13600160367787,
+        "cand_us": 110.13600160367787,
+        "rounds": 20,
+        "ci95": [
+          0.9998533928161119,
+          1.0001452760376566
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        2,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 30.272000702098012,
+        "cand_us": 30.272000702098012,
+        "rounds": 20,
+        "ci95": [
+          0.9994714547614693,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        2,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 103.99999958463013,
+        "cand_us": 103.99999958463013,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0000769236629605
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        3,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 20.03200096078217,
+        "cand_us": 20.03200096078217,
+        "rounds": 30,
+        "ci95": [
+          0.9991800992813109,
+          1.0012428600066645
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        3,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 106.04800027795136,
+        "cand_us": 106.04800027795136,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        3,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 30.272000702098012,
+        "cand_us": 30.272000702098012,
+        "rounds": 20,
+        "ci95": [
+          0.9997358669869809,
+          1.0005285452385309
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        3,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 101.9519988913089,
+        "cand_us": 101.9519988913089,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        4,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 24.128000484779477,
+        "cand_us": 24.128000484779477,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0006631350095498
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        4,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 110.14400166459382,
+        "cand_us": 110.14400166459382,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        4,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.999443186669905,
+        "ref_us": 28.224000008776784,
+        "cand_us": 28.239724263685012,
+        "rounds": 30,
+        "ci95": [
+          0.994780984234514,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        4,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 101.9519988913089,
+        "cand_us": 101.9519988913089,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.000078468897157
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        5,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 20.03200096078217,
+        "cand_us": 20.03200096078217,
+        "rounds": 20,
+        "ci95": [
+          0.9996009778933415,
+          1.0016418337813167
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        5,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 110.14400166459382,
+        "cand_us": 110.14400166459382,
+        "rounds": 20,
+        "ci95": [
+          0.9999273672574536,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        5,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 30.272000702098012,
+        "cand_us": 30.272000702098012,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        5,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 103.99999958463013,
+        "cand_us": 103.99999958463013,
+        "rounds": 20,
+        "ci95": [
+          0.995076914105861,
+          1.0000769354992816
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        6,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 20.016000838950276,
+        "cand_us": 20.016000838950276,
+        "rounds": 30,
+        "ci95": [
+          0.9991794027677487,
+          1.0003993640441426
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        6,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 110.14400166459382,
+        "cand_us": 110.14400166459382,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        6,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 29.248000355437398,
+        "cand_us": 29.248000355437398,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0008208745936602
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        6,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 101.9519988913089,
+        "cand_us": 101.9519988913089,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0001569501109824
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        7,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 20.03200096078217,
+        "cand_us": 20.03200096078217,
+        "rounds": 20,
+        "ci95": [
+          0.9996006359558584,
+          1.0007993665648114
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        7,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 134.70399868674576,
+        "cand_us": 134.70399868674576,
+        "rounds": 20,
+        "ci95": [
+          0.9999406033000995,
+          1.007538634445096
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        7,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 28.23200006969273,
+        "cand_us": 28.23200006969273,
+        "rounds": 20,
+        "ci95": [
+          0.9994433362200053,
+          1.0002736747691576
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        7,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.000078468897157,
+        "ref_us": 102.97599923796952,
+        "cand_us": 102.96791945888704,
+        "rounds": 20,
+        "ci95": [
+          0.9998446228057966,
+          1.0099940069166093
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        8,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 21.05600037612021,
+        "cand_us": 21.05600037612021,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0007604620550625
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        8,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 133.69600218720734,
+        "cand_us": 133.69600218720734,
+        "rounds": 20,
+        "ci95": [
+          0.9999401833915018,
+          1.00012017965216
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        8,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 28.224000008776784,
+        "cand_us": 28.224000008776784,
+        "rounds": 30,
+        "ci95": [
+          0.9994331022595337,
+          1.004148803554743
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        8,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 104.49599963612854,
+        "cand_us": 104.49599963612854,
+        "rounds": 20,
+        "ci95": [
+          0.999846914294847,
+          1.0000761736452732
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        16,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 21.05600037612021,
+        "cand_us": 21.05600037612021,
+        "rounds": 20,
+        "ci95": [
+          0.9996203463967873,
+          1.0007598620765963
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        16,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 111.17600207217038,
+        "cand_us": 111.17600207217038,
+        "rounds": 20,
+        "ci95": [
+          0.9954351060757298,
+          1.0046355807577427
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        16,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 30.272000702098012,
+        "cand_us": 30.272000702098012,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0005288247463324
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        16,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.000153847325921,
+        "ref_us": 103.99999958463013,
+        "cand_us": 103.98400192399555,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.000231535923023
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        24,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0919623723508045,
+        "ref_us": 23.104000138118863,
+        "cand_us": 21.158238345136365,
+        "rounds": 100,
+        "ci95": [
+          1.0471014709381854,
+          1.0931496080913554
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        24,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0283766057045423,
+        "ref_us": 112.20800247974694,
+        "cand_us": 109.11178050659085,
+        "rounds": 20,
+        "ci95": [
+          1.0279462687610939,
+          1.0378922564187274
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        24,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0987211427434838,
+        "ref_us": 33.63199927844107,
+        "cand_us": 30.61013206177381,
+        "rounds": 30,
+        "ci95": [
+          1.0961035654391504,
+          1.1017441585233307
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        24,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 103.99999958463013,
+        "cand_us": 103.99999958463013,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0000769236629605
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        32,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 23.096000077202916,
+        "cand_us": 23.096000077202916,
+        "rounds": 20,
+        "ci95": [
+          0.999653736977661,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        32,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0376860609576173,
+        "ref_us": 113.2240027654916,
+        "cand_us": 109.11200123571484,
+        "rounds": 20,
+        "ci95": [
+          1.0375366691456345,
+          1.0472878067374154
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        32,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1014798859040653,
+        "ref_us": 33.343999879434705,
+        "cand_us": 30.272000702098012,
+        "rounds": 20,
+        "ci95": [
+          1.098159420109471,
+          1.1070565216697044
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        32,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 103.99999958463013,
+        "cand_us": 103.99999958463013,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        40,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0879196896041854,
+        "ref_us": 24.128000484779477,
+        "cand_us": 22.178108104246093,
+        "rounds": 100,
+        "ci95": [
+          1.0450763034522401,
+          1.0886426484485556
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        40,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_mid2",
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0090559065208893,
+        "ref_us": 113.21600270457566,
+        "cand_us": 112.19993062121964,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0180286141260535
+        ]
+      },
+      "reason": "retain V5: CI does not clear 1"
+    },
+    {
+      "key": [
+        40,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1011889487030215,
+        "ref_us": 34.36799836345017,
+        "cand_us": 31.209901265290338,
+        "rounds": 100,
+        "ci95": [
+          1.098159420109471,
+          1.1353064735185567
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        40,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0292482391845543,
+        "ref_us": 109.1200013179332,
+        "cand_us": 106.01912848972765,
+        "rounds": 20,
+        "ci95": [
+          1.028968024214791,
+          1.0390006226131376
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        48,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 22.07999979145825,
+        "cand_us": 22.07999979145825,
+        "rounds": 20,
+        "ci95": [
+          0.999275881521783,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        48,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0091985202678198,
+        "ref_us": 114.23200299032032,
+        "cand_us": 113.19081498455387,
+        "rounds": 20,
+        "ci95": [
+          1.0091272133943545,
+          1.0181831199152438
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        48,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0005288247463324,
+        "ref_us": 30.272000702098012,
+        "cand_us": 30.256000580266118,
+        "rounds": 20,
+        "ci95": [
+          1.0,
+          1.0005291045499118
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        48,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.028968024214791,
+        "ref_us": 109.1200013179332,
+        "cand_us": 106.04800027795135,
+        "rounds": 20,
+        "ci95": [
+          1.0241400201789923,
+          1.028968024214791
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        56,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0431177294073057,
+        "ref_us": 25.128000183030963,
+        "cand_us": 24.08932326105565,
+        "rounds": 20,
+        "ci95": [
+          1.0417633154399688,
+          1.044321344379285
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        56,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.009004124537002,
+        "ref_us": 114.24800311215222,
+        "cand_us": 113.22847977908592,
+        "rounds": 20,
+        "ci95": [
+          1.0044811763021324,
+          1.0091859846987026
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        56,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0633662400868953,
+        "ref_us": 34.36799836345017,
+        "cand_us": 32.32000139541924,
+        "rounds": 20,
+        "ci95": [
+          1.0633662400868953,
+          1.0633662689025678
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        56,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 109.1200013179332,
+        "cand_us": 109.1200013179332,
+        "rounds": 20,
+        "ci95": [
+          0.999926696408056,
+          1.0093546242104317
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        64,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 21.05600037612021,
+        "cand_us": 21.05600037612021,
+        "rounds": 20,
+        "ci95": [
+          0.9992016138491998,
+          1.0007601731235156
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        64,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.008736915301057,
+        "ref_us": 116.2960019428283,
+        "cand_us": 115.28873403836897,
+        "rounds": 20,
+        "ci95": [
+          0.9999317998149432,
+          1.0088839561048883
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        64,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_mid2",
+      "choice": "dsk_mid2",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0633662400868953,
+        "ref_us": 34.36799836345017,
+        "cand_us": 32.32000139541924,
+        "rounds": 20,
+        "ci95": [
+          1.0628868433100944,
+          1.0633976829474243
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        64,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 110.14400166459382,
+        "cand_us": 110.14400166459382,
+        "rounds": 20,
+        "ci95": [
+          0.9907887132256191,
+          1.0000726327425467
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        72,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 26.167999720200896,
+        "cand_us": 26.167999720200896,
+        "rounds": 30,
+        "ci95": [
+          1.0,
+          1.0030733257780178
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        72,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261030-134853-claude-attn-eff6",
+        "speedup": 1.1802388476541448,
+        "ref_us": 141.77600061520934,
+        "cand_us": 120.1248382028814,
+        "rounds": 20,
+        "ci95": [
+          1.1785595904359636,
+          1.1887577506764737
+        ]
+      },
+      "reason": "reused source-exact overlap"
+    },
+    {
+      "key": [
+        72,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261030-134853-claude-attn-eff6",
+        "speedup": 1.1736174713443024,
+        "ref_us": 41.424000170081854,
+        "cand_us": 35.295998211950064,
+        "rounds": 20,
+        "ci95": [
+          1.1735388040123833,
+          1.1736174713443024
+        ]
+      },
+      "reason": "reused source-exact overlap"
+    },
+    {
+      "key": [
+        72,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.3053127509235547,
+        "ref_us": 143.93600565381348,
+        "cand_us": 110.26936307178008,
+        "rounds": 20,
+        "ci95": [
+          1.2975014812185859,
+          1.3067984046205416
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        80,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0006115898483525,
+        "ref_us": 26.175999315455556,
+        "cand_us": 26.160000124946237,
+        "rounds": 20,
+        "ci95": [
+          1.0006112516140864,
+          1.0049276208617426
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        80,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.3264683997438698,
+        "ref_us": 169.52800122089684,
+        "cand_us": 127.80402552645153,
+        "rounds": 20,
+        "ci95": [
+          1.3184420298047814,
+          1.3329666920205234
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        80,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.5061512245171647,
+        "ref_us": 54.84800157137215,
+        "cand_us": 36.4159990567714,
+        "rounds": 20,
+        "ci95": [
+          1.5057118538491527,
+          1.5065905951851766
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        80,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.2920707622101488,
+        "ref_us": 143.93600565381348,
+        "cand_us": 111.39947583645036,
+        "rounds": 20,
+        "ci95": [
+          1.2842254765609833,
+          1.3038785713573313
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        88,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1942578496850418,
+        "ref_us": 31.280000926926732,
+        "cand_us": 26.191999437287446,
+        "rounds": 70,
+        "ci95": [
+          1.174268278750697,
+          1.1955990933373832
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        88,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.2623612985719719,
+        "ref_us": 168.50400087423623,
+        "cand_us": 133.48318034215242,
+        "rounds": 20,
+        "ci95": [
+          1.25936259531728,
+          1.2700030219710494
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        88,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.3538704821052336,
+        "ref_us": 54.84800157137215,
+        "cand_us": 40.512000443413854,
+        "rounds": 20,
+        "ci95": [
+          1.3534755343945115,
+          1.3538704821052336
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        88,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.2725972071234737,
+        "ref_us": 143.93600565381348,
+        "cand_us": 113.1041344803518,
+        "rounds": 20,
+        "ci95": [
+          1.2610303624591368,
+          1.2802430636203157
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        96,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1567525647371262,
+        "ref_us": 31.296001048758626,
+        "cand_us": 27.05505222361075,
+        "rounds": 100,
+        "ci95": [
+          1.1505882881442575,
+          1.188235360180322
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        96,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1919723024160542,
+        "ref_us": 170.55200156755745,
+        "cand_us": 143.08386295709983,
+        "rounds": 20,
+        "ci95": [
+          1.1855673473568376,
+          1.1934616647443514
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        96,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.2584434587142654,
+        "ref_us": 54.84800157137215,
+        "cand_us": 43.584001483395696,
+        "rounds": 30,
+        "ci95": [
+          1.2460029123394394,
+          1.2584434587142654
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        96,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261030-134853-claude-attn-eff6",
+        "speedup": 1.2332521482377419,
+        "ref_us": 144.86400550231338,
+        "cand_us": 117.46503398296697,
+        "rounds": 20,
+        "ci95": [
+          1.2261527126572807,
+          1.2370159686742235
+        ]
+      },
+      "reason": "reused source-exact overlap"
+    },
+    {
+      "key": [
+        104,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 29.248000355437398,
+        "cand_us": 29.248000355437398,
+        "rounds": 30,
+        "ci95": [
+          1.0,
+          1.011767769780883
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        104,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.137336939534637,
+        "ref_us": 170.54400336928666,
+        "cand_us": 149.95028952376063,
+        "rounds": 20,
+        "ci95": [
+          1.1354887455705045,
+          1.1442142088551535
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        104,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.175583054362149,
+        "ref_us": 54.84800157137215,
+        "cand_us": 46.65599879808724,
+        "rounds": 20,
+        "ci95": [
+          1.17538148854559,
+          1.175583054362149
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        104,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1840042466490406,
+        "ref_us": 144.9600060004741,
+        "cand_us": 122.4319983739406,
+        "rounds": 20,
+        "ci95": [
+          1.183873530436492,
+          1.1840042466490406
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        112,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 29.248000355437398,
+        "cand_us": 29.248000355437398,
+        "rounds": 30,
+        "ci95": [
+          1.0,
+          1.0075862394637192
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        112,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 160.28800350613892,
+        "cand_us": 160.28800350613892,
+        "rounds": 20,
+        "ci95": [
+          0.9967561834026004,
+          1.0032346187002252
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        112,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 41.520000668242574,
+        "cand_us": 41.520000668242574,
+        "rounds": 80,
+        "ci95": [
+          1.0,
+          1.0125711808149889
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        112,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.058581253742196,
+        "ref_us": 147.02400309033692,
+        "cand_us": 138.88778265304776,
+        "rounds": 20,
+        "ci95": [
+          1.0513157923764433,
+          1.0590710057916033
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        120,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 29.248000355437398,
+        "cand_us": 29.248000355437398,
+        "rounds": 20,
+        "ci95": [
+          0.9945197675159626,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        120,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0760535465748042,
+        "ref_us": 173.623998882249,
+        "cand_us": 161.35256413113746,
+        "rounds": 20,
+        "ci95": [
+          1.0698666295446113,
+          1.0764034827511582
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        120,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_frozen1",
+      "choice": "dsk_frozen1",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.2295552215122143,
+        "ref_us": 54.84800157137215,
+        "cand_us": 44.60800183005632,
+        "rounds": 20,
+        "ci95": [
+          1.226760926265603,
+          1.229913904286055
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        120,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 148.03200704045594,
+        "cand_us": 148.03200704045594,
+        "rounds": 20,
+        "ci95": [
+          0.9930227287580446,
+          1.0035364869493488
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        128,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 28.224000008776784,
+        "cand_us": 28.224000008776784,
+        "rounds": 20,
+        "ci95": [
+          0.9997167117252497,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        128,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "dsk_frozen1",
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.9933286136290708,
+        "ref_us": 154.15999782271683,
+        "cand_us": 155.19536607276606,
+        "rounds": 20,
+        "ci95": [
+          0.9867010492130773,
+          0.9998443554099027
+        ]
+      },
+      "reason": "retain V5: CI does not clear 1"
+    },
+    {
+      "key": [
+        128,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "dsk_frozen1",
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.8067114186248804,
+        "ref_us": 38.463999750092626,
+        "cand_us": 47.67999914474785,
+        "rounds": 50,
+        "ci95": [
+          0.8067114186248804,
+          0.8174246967260977
+        ]
+      },
+      "reason": "retain V5: CI does not clear 1"
+    },
+    {
+      "key": [
+        128,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.9965351977783701,
+        "ref_us": 149.58400023169816,
+        "cand_us": 150.10408118566596,
+        "rounds": 20,
+        "ci95": [
+          0.9931770196285463,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        192,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 40.49600032158196,
+        "cand_us": 40.49600032158196,
+        "rounds": 20,
+        "ci95": [
+          0.999605052289278,
+          1.000395103756046
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        192,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.9998505441787175,
+        "ref_us": 214.57600337453187,
+        "cand_us": 214.60807780105347,
+        "rounds": 20,
+        "ci95": [
+          0.9952504622959802,
+          1.0024236808866476
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        192,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 57.92799894697964,
+        "cand_us": 57.92799894697964,
+        "rounds": 30,
+        "ci95": [
+          1.0,
+          1.002592470006501
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        192,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0000765736230246,
+        "ref_us": 208.44799769110978,
+        "cand_us": 208.4320372948597,
+        "rounds": 20,
+        "ci95": [
+          0.995111516783852,
+          1.002456237846454
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        255,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.9998084643532247,
+        "ref_us": 83.52000010199845,
+        "cand_us": 83.53600022383034,
+        "rounds": 20,
+        "ci95": [
+          0.9876633660928975,
+          1.0
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        256,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 55.872000055387616,
+        "cand_us": 55.872000055387616,
+        "rounds": 20,
+        "ci95": [
+          0.9995705664423179,
+          1.000286412039267
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        256,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0008472598813571,
+        "ref_us": 302.6560072321445,
+        "cand_us": 302.3997960168488,
+        "rounds": 20,
+        "ci95": [
+          0.9957748526069123,
+          1.0033305364361458
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        256,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.9909020610024855,
+        "ref_us": 110.65600183792412,
+        "cand_us": 111.67198676120886,
+        "rounds": 20,
+        "ci95": [
+          0.9907880502519069,
+          0.9998560933090649
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        256,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.9999679163311987,
+        "ref_us": 248.38400376029313,
+        "cand_us": 248.3919730860905,
+        "rounds": 20,
+        "ci95": [
+          0.9939053075948414,
+          1.0001282811698147
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        1024,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.2635933285550527,
+        "ref_us": 236.09600705094635,
+        "cand_us": 186.8449300226422,
+        "rounds": 20,
+        "ci95": [
+          1.2581436869726508,
+          1.2690547713264066
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        1024,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.3042875134495566,
+        "ref_us": 1138.7520034331828,
+        "cand_us": 873.0835737447426,
+        "rounds": 20,
+        "ci95": [
+          1.3007299833434365,
+          1.307445503531473
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        1024,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.160603381736812,
+        "ref_us": 309.8239947576076,
+        "cand_us": 266.9507944169215,
+        "rounds": 20,
+        "ci95": [
+          1.1567549517028743,
+          1.1649976251083678
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        1024,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0,
+        "ref_us": 899.1439987439662,
+        "cand_us": 899.1439987439662,
+        "rounds": 20,
+        "ci95": [
+          0.9948926003220586,
+          1.002014300429566
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        2048,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1889389736545484,
+        "ref_us": 408.13600015826523,
+        "cand_us": 343.27750137060525,
+        "rounds": 20,
+        "ci95": [
+          1.1829527308809937,
+          1.1921847260809333
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        2048,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1697192263371616,
+        "ref_us": 1993.2800133246928,
+        "cand_us": 1704.067068784032,
+        "rounds": 20,
+        "ci95": [
+          1.1661572301153849,
+          1.170876241322817
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        2048,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.1031081013881288,
+        "ref_us": 560.4320068378001,
+        "cand_us": 508.0481288575108,
+        "rounds": 20,
+        "ci95": [
+          1.0992669860285034,
+          1.1072215439944546
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        2048,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 0.9991251340022581,
+        "ref_us": 1754.679997684434,
+        "cand_us": 1756.2164517427386,
+        "rounds": 20,
+        "ci95": [
+          0.9970926186687881,
+          1.00000455021569
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        4096,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0875904013638595,
+        "ref_us": 725.0480104703456,
+        "cand_us": 666.6553967018477,
+        "rounds": 20,
+        "ci95": [
+          1.0842435275560438,
+          1.087805934954355
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        4096,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0858211706234093,
+        "ref_us": 3671.0880000609905,
+        "cand_us": 3380.9324218216207,
+        "rounds": 20,
+        "ci95": [
+          1.0846030821062813,
+          1.0868403109533995
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        4096,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0790927572227056,
+        "ref_us": 1067.3200387973338,
+        "cand_us": 989.090170102085,
+        "rounds": 20,
+        "ci95": [
+          1.0779417332940298,
+          1.0816861049684792
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        4096,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.000000017114552,
+        "ref_us": 3480.128010036424,
+        "cand_us": 3480.127950475593,
+        "rounds": 20,
+        "ci95": [
+          0.9991151028167522,
+          1.0003011922338698
+        ]
+      },
+      "reason": "no alternative"
+    },
+    {
+      "key": [
+        8192,
+        4096,
+        4096
+      ],
+      "op": "o",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0462725587097934,
+        "ref_us": 1366.064002038911,
+        "cand_us": 1305.6483137849539,
+        "rounds": 20,
+        "ci95": [
+          1.0429939023127073,
+          1.048900688486167
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        8192,
+        4096,
+        21504
+      ],
+      "op": "down",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0778756856607168,
+        "ref_us": 7248.448153259233,
+        "cand_us": 6724.753373406021,
+        "rounds": 20,
+        "ci95": [
+          1.0775369394568919,
+          1.077985990024053
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        8192,
+        6144,
+        4096
+      ],
+      "op": "qkv",
+      "alternative": "ws_frozen",
+      "choice": "ws_frozen",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0446958024048751,
+        "ref_us": 2034.2400271911174,
+        "cand_us": 1947.2080030457912,
+        "rounds": 20,
+        "ci95": [
+          1.0436497075199653,
+          1.0461083410844492
+        ]
+      },
+      "reason": "paired CI clears 1"
+    },
+    {
+      "key": [
+        8192,
+        21504,
+        4096
+      ],
+      "op": "up",
+      "alternative": null,
+      "choice": "v5",
+      "comparison": {
+        "job": "20261031-204228-codex-fusion-32bc",
+        "speedup": 1.0001504370040657,
+        "ref_us": 6914.112110855058,
+        "cand_us": 6913.072128995082,
+        "rounds": 20,
+        "ci95": [
+          0.9999224986214249,
+          1.0005926182862166
+        ]
+      },
+      "reason": "no alternative"
+    }
+  ],
+  "problem_sha256": "d29dbf43f52a05e76a05d973fd42aef1f1a3a2eb04a26cbaefd86f8fff0b3a68",
+  "result_sha256": "30964f2467ee46cb74e8eec311060b5af56d3f04206fd3059bb9f754972ac26d",
+  "source_sha256": {
+    "claude.py": "fca94b0ee9738c720915b91400ed89f6d729d2222213a38ddee556a77c9e76fc",
+    "composition.py": "15b67bb87e3e1702f03b7b55c84a13b2bae5224578ccc8d943ac392c2539ada3",
+    "cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "dsk_frozen1.py": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+    "dsk_mid2.py": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+    "dsk_mid2p.py": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+    "graph_decode_rank1_helper.py": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+    "graph_decode_rank2_helper.py": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+    "lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "problem.py": "d29dbf43f52a05e76a05d973fd42aef1f1a3a2eb04a26cbaefd86f8fff0b3a68",
+    "stack_v5_table.py": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+    "stream_mma8.py": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+    "stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "task3_gemm_prefill_helper0.py": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+    "torch_linear.py": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+    "v5.py": "13a418ed277981ef20e888db0a91bd6f4dbaec79a543e6917cc8251cb5fa7c01",
+    "ws_frozen.py": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7"
+  },
+  "runtime_source_sha256": {
+    "apertus_bench/inject/__init__.py": "34f52199f9b64cb4c95633d3db891f5e45f34b2c203fdf2496cf135b5ae24b9e",
+    "apertus_bench/inject/fusion_source.py": "775ba2e97a55c72e1d0fcc52e07e7676d860735dbcc181765a0cf5cb2c1e1842",
+    "apertus_bench/inject/gemm_stack_v5.py": "3ad91f48f749d9215af18a566940b30b58cbb3caa227593db5ced59d3023e573",
+    "apertus_bench/inject/gemm_table.py": "0586225a482709b596e3bd74fe39e687f776063f190764852d524c6dfc0e0ff9",
+    "apertus_bench/inject/graph_batch_alias.py": "16ad6ec21d1fb51a6bff7aa7055ea04399c398e051ebad7bcb9cf83f92314aae",
+    "apertus_bench/inject/lm_head_graph.py": "bb4dd94db25826495cbdb0e363473592a8164d5ad371d98a0d4ff5ca98c7efea",
+    "apertus_bench/inject/qk_norm_packed.py": "aab8438aa7edc62b6bfd0e8bcedf0c23e96d1b488e3271756d5991b892489b55",
+    "apertus_bench/inject/up_xielu_lut.py": "41b990bacfb1f62fb2941089e6bc9b7993a10ad42aa7056f75c26bbfc11c0451",
+    "kbench/problems/gemm_decode/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "kbench/problems/gemm_decode/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "kbench/problems/gemm_decode/graph_decode_rank1_helper.py": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+    "kbench/problems/gemm_decode/graph_decode_rank2_helper.py": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+    "kbench/problems/gemm_decode/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "kbench/problems/gemm_decode/stack_v5_table.py": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+    "kbench/problems/gemm_decode/stream_mma8.py": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+    "kbench/problems/gemm_decode/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "kbench/problems/gemm_decode/sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "kbench/problems/gemm_decode/sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "kbench/problems/gemm_decode/sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "kbench/problems/gemm_decode/sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "kbench/problems/gemm_decode/sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "kbench/problems/gemm_decode/task3_gemm_prefill_helper0.py": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+    "kbench/problems/lm_head/graph_lm_rank1_helper.py": "4201b540d50be02d0ee1913bcd7904b58c58bcd7821161ec68ecb0e1f8135c8a",
+    "kbench/problems/lm_head/graph_lm_rank2_helper.py": "92a9f48e152cc3c4253d5b1eadf0af3b2ed9243e370a4622e9ec5e64dfdc9043",
+    "kbench/problems/lm_head/task4_graph_heads12_table.py": "a159e0b6154e805dc3d08def4777a724808f69ea0e610a2f110a626983c67b94",
+    "kbench/problems/qk_pack/baseline.py": "62ed1ff6929f99fa325431fc585388e2aa1de23e9e3d3aa95011330bf8721165",
+    "kbench/problems/qk_pack/common.py": "b1eedc9274cf08f3d72544f36ed5490ce6fbb1e7af14359deda71324b7a62e36",
+    "kbench/problems/qk_pack/common_cute_math.py": "0d91bfe5a43772b2429cd215df1ff6e2c588c45768a368f705f4f9244110faf7",
+    "kbench/problems/qk_pack/grid_qk_w12_fwd.py": "8e2ba29b13df6260884dfe3179a1ef77418288e0dd1aa9286cc8712a8968b69d",
+    "kbench/problems/qk_pack/grid_qk_w12_rev.py": "976d4930a280a221d404c2db1db8286ea6a249b020fe95072ed508884c31db4c",
+    "kbench/problems/qk_pack/grid_qk_w2_fwd.py": "5c7287f2772bbc800b9b2aeaba774d40f0092e3ad3d978843a3a8d95e3eb3a3b",
+    "kbench/problems/qk_pack/grid_qk_w2_rev.py": "e25e907abf6bb3aeea423282cfa7ad74b346c4f356e2ad250ddac09d2d7d63da",
+    "kbench/problems/qk_pack/grid_qk_w4_fwd.py": "e81794cb436c0797a65bc3c36c18324fa4f274f8da4b44a7a5263c34bc0904f3",
+    "kbench/problems/qk_pack/grid_qk_w4_rev.py": "b09604dda3095cd0bb3738a59ee948c38803b7c90b99e9c4bb868935b6fe86ef",
+    "kbench/problems/qk_pack/grid_qk_w6_fwd.py": "31dfd9cb7b62ac12036e6c7f0f17ce5072ff5c82042ddc52a5660389f33c2597",
+    "kbench/problems/qk_pack/grid_qk_w6_rev.py": "4b900b081f691481807982df30320917f34f2948667023f4f3afa7de57527b8f",
+    "kbench/problems/qk_pack/grid_qk_w8_fwd.py": "489acf06d527f93be3d579e872273f52c129c2805382df3920fbf5cc69fc3421",
+    "kbench/problems/qk_pack/grid_qk_w8_rev.py": "ec0f46d7cc6ea471c5d676d3992733186654b305468bdff1d66c3af35d5509e1",
+    "kbench/problems/qk_pack/integration_norm_build.py": "15c1efa7527debe468560cf1676b4cc161226ad15f9d5aebe49dc7bd39102cca",
+    "kbench/problems/qk_pack/packed4.py": "305403c335d806a9d9ae7bcb0a4b788b2a4bc73e34370786226e9e81099d88df",
+    "kbench/problems/qk_pack/packed8.py": "f692c5c3d271a4fe54a5a5e289a4132a2dbfc0aa24ed21b07544807e50fc3b5a",
+    "kbench/problems/qk_pack/packed_best.py": "7369afe93f95fa320602dc44afe56408dbca1d316c19df39e2645bf3455e8d73",
+    "kbench/problems/qk_pack/packed_cute4.py": "f177c102c52c044cb506ebf1efd879bc716f3c31250cb97589dc713a6c44bb42",
+    "kbench/problems/qk_pack/packed_cute8.py": "1cdcd2530d63b8c837722665f9cc4394c5b930c11ac7e97bea16fa9a5244f0fc",
+    "kbench/problems/qk_pack/patch_packed.py": "3a0f5974975272b595786df690a05c146e91beaf4cb8b966a51984f962b18d23",
+    "kbench/problems/qk_pack/problem.py": "3e3bb0b8bdcd60020208491ef3c47d8135896e7203649cab73b50a966b48cdc2",
+    "kbench/problems/qk_pack/production.py": "e667290ae6c18dc0a6bf5db88795512f9465c5c9a657dd1a038310e3dfa992a9",
+    "kbench/problems/qk_pack/strided3d.py": "1478676b6a0a24d17213e51c7e12233a249678aaba64e2af77a95616eb4da536",
+    "kbench/problems/up_xielu/baseline.py": "a6e85791efb0430b2bf87c8eec34e1b57d757f64e6b39697c887457e0754ca84",
+    "kbench/problems/up_xielu/common.py": "109e734558b2bc7a855af7657fe29fb39edf11c6762cd992a4adc675cb8193ba",
+    "kbench/problems/up_xielu/common_lut.py": "521a9cfe9e8635cbf058792967d81706cd3dbf56a0db70a8fc9bf7ebf355ff78",
+    "kbench/problems/up_xielu/cutlass_fused.py": "842517540119b969cd5d720ed3e5b1785fd6f90e5406f59a546414ab5e39aa26",
+    "kbench/problems/up_xielu/cutlass_unfused.py": "a16d943af2a244d2f56a82799a8d7201b1282fe7f5ce0a2c6c362c8016a6e01b",
+    "kbench/problems/up_xielu/grid_lut_extension.py": "9d6020f745d7c648964600c6b56b88ffd231f8cdc0f040e4e810ac11e3bab8dc",
+    "kbench/problems/up_xielu/grid_lut_m128n128s2.py": "dec3ec80f05148e76589a4d36b09c788d771032c50fba0889cbba110691c64c5",
+    "kbench/problems/up_xielu/grid_lut_m128n128s3.py": "c05e451740156c862dd6519124e4a34f2ffebcc25dbd9687af985e8077f847e4",
+    "kbench/problems/up_xielu/grid_lut_m128n128s4.py": "79ee6349f6f32f8b7119574b290bbde5d546922409b76a72927a2b85b063a665",
+    "kbench/problems/up_xielu/grid_lut_m128n128s5.py": "6d705d3a8f36ef8e04f8f0c4da202ee8c6adc4d86945f9e9f3117e51a05535a6",
+    "kbench/problems/up_xielu/grid_lut_m128n128s6.py": "7b3a146af0becf0426af281296ff173933c13d7236fd35fe5da96776f8429359",
+    "kbench/problems/up_xielu/grid_lut_m256n64s2.py": "bb57388671eb9fcbea00c26331a1c1c21abe9bf0613be971f8e9237feefc5133",
+    "kbench/problems/up_xielu/grid_lut_m256n64s3.py": "07182f0f3f1472fb2da0c8097f08ffb2a1892e4baf9fd3e50a8e42e36b524248",
+    "kbench/problems/up_xielu/grid_lut_m64n256s2.py": "bd04d9bbdc6f1f69b3ea6b6ffbb010e477971d20edab3d54050f1acd45da9237",
+    "kbench/problems/up_xielu/grid_lut_m64n256s3.py": "19321209f392f45894ebd7d1002406759a4090781982f2d11daa81f60f010e43",
+    "kbench/problems/up_xielu/grid_lut_m64n256s4.py": "3831a38ba4439d5e764b22952b317accd8e5fbb9fd14ff304f32fda153f82700",
+    "kbench/problems/up_xielu/integration_lut_build.py": "74a7beac508c4a484f410b3d1480d2169d3874e17290db753599208dfe7006c7",
+    "kbench/problems/up_xielu/lut128x128.py": "2af0423aa988b0262d0d7fad9afe492e303445adf047386fa2ed4c9d2055fc45",
+    "kbench/problems/up_xielu/lut64x128.py": "1112df078ddfc4f0a7c91b754570ed82d409bcefba4a091a88bf78cb8a58ec26",
+    "kbench/problems/up_xielu/lut64x256.py": "5b4b7984441b0a2c8679f016c7b29b6079bfa8c2b71d8edb0efc678c976506e3",
+    "kbench/problems/up_xielu/lut_best.py": "08f5b1c76a63c4d14f5b0d7d60de636cee4f208b76106495f3f7419cafc5411c",
+    "kbench/problems/up_xielu/lut_stage3.py": "0e80137704c0a33751694d1ed3a4d39286c7e6abbbf595981e050c0a21dd3eb9",
+    "kbench/problems/up_xielu/patch_lut128.py": "8e8c4f231fa769686b1a237f205928f666753088f58725f9e62c371f494b31fb",
+    "kbench/problems/up_xielu/problem.py": "7645214e04ded5044956f995a98356acda9f344f9d000381770f99857957b556",
+    "kbench/problems/up_xielu/unfused128.py": "011684f1b6c17100e90eb37fb7f22a2a8f6a9ca44a13bd986b44a4617e5d201f",
+    "apertus_bench/inject/gemm_stack_v6.py": "13670dbec53f87b737ebce66ba600a517ac377adcded86c526253af58acde97d",
+    "apertus_bench/inject/fa2_prefill.py": "ae5728020cea5e6dd310249a023ff65cd1d35d6c248d50c84d4d2e21137fae3a",
+    "apertus_bench/inject/gemm_prefill_ws.py": "9880dbcc92267b6cfa091e48dcf0d9baed37f07aff2a228dfc619bc221d413f7",
+    "apertus_bench/inject/gemm_dsk.py": "c07292162452a76c1685a2d3c8ab323063e99da1f792192f0dbf749d2e337e0f",
+    "apertus_bench/inject/gemm_dsk_mid.py": "a7b0646f2d73eff7312c4e5dc7696bdba7d6c5bdb22061aae44b14eb2118ef71",
+    "kbench/problems/gemm_decode_big/dsk_frozen1.py": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+    "kbench/problems/gemm_decode_mid/dsk_mid2.py": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+    "kbench/problems/gemm_decode_mid/dsk_mid2p.py": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+    "kbench/problems/gemm_prefill_ws/ws_frozen.py": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+    "kbench/problems/attn_prefill/var/ws_m128_n64_s2_b1_qs_inj.py": "7c4dc7d20e4e48c42e9a43020da6dd5567faa94de6dcc2ae0610f85fb091fb95"
+  },
+  "reuse_job": "20261030-134853-claude-attn-eff6",
+  "selection_rule": "alternative only when lower paired 95% CI > 1; otherwise V5",
+  "scope": "physical M operator routes; V5 alias80->112 unchanged; model quality pending"
+}

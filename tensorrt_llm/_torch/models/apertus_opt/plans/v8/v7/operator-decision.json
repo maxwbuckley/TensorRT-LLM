@@ -1,0 +1,3952 @@
+{
+  "job": "20261101-150134-codex-fusion-2259",
+  "operator_complete": true,
+  "quality_accepted": false,
+  "rows": [
+    {
+      "key": [
+        1,
+        6144,
+        4096
+      ],
+      "name": "qkv m1",
+      "choice": "v6",
+      "candidates": {
+        "sb4105f2f95f4": {
+          "speedup": 1.0427440817706137,
+          "ref_us": 31.408000737428665,
+          "cand_us": 30.120526490159357,
+          "rounds": 100,
+          "ci95": [
+            1.035182698074042,
+            1.0622294706019497
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0427440817706137,
+                "ref_us": 31.408000737428665,
+                "cand_us": 30.120526490159357,
+                "rounds": 100,
+                "ci95": [
+                  1.035182698074042,
+                  1.0622294706019497
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0609719800712059,
+                "ref_us": 31.152000417932868,
+                "cand_us": 29.361756015311677,
+                "rounds": 100,
+                "ci95": [
+                  1.0357339361714273,
+                  1.0642857563766153
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 1.2874742472693086,
+          "both_seed_lower95_above_one": true
+        }
+      },
+      "held_out_rejection": {
+        "key": [
+          1,
+          6144,
+          4096
+        ],
+        "previous": "sb4105f2f95f4",
+        "reason": "Held-out actual-caller lower95 CI did not exceed1 in every seed; retain unchanged V6."
+      }
+    },
+    {
+      "key": [
+        1,
+        4096,
+        4096
+      ],
+      "name": "o m1",
+      "choice": "sb4105f2f95f4",
+      "candidates": {
+        "sb4105f2f95f4": {
+          "speedup": 1.0489296338049612,
+          "ref_us": 21.95200021378696,
+          "cand_us": 20.92800079844892,
+          "rounds": 40,
+          "ci95": [
+            1.0489296338049612,
+            1.0563651584575129
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0489296338049612,
+                "ref_us": 21.95200021378696,
+                "cand_us": 20.92800079844892,
+                "rounds": 40,
+                "ci95": [
+                  1.0489296338049612,
+                  1.0563651584575129
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0479041626579917,
+                "ref_us": 22.400000132620335,
+                "cand_us": 21.376000717282295,
+                "rounds": 40,
+                "ci95": [
+                  1.0479041626579917,
+                  1.0486708716545774
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 1.0239994153380394,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        1,
+        21504,
+        4096
+      ],
+      "name": "up m1",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        1,
+        4096,
+        21504
+      ],
+      "name": "down m1",
+      "choice": "sda4b90fb57fc",
+      "candidates": {
+        "sb4105f2f95f4": {
+          "speedup": 0.9907300085394279,
+          "ref_us": 109.44000072777271,
+          "cand_us": 110.46400107443333,
+          "rounds": 40,
+          "ci95": [
+            0.9907300085394279,
+            0.9916642808453473
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 0.9907300085394279,
+                "ref_us": 109.44000072777271,
+                "cand_us": 110.46400107443333,
+                "rounds": 40,
+                "ci95": [
+                  0.9907300085394279,
+                  0.9916642808453473
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 0.9907300085394279,
+                "ref_us": 109.44000072777271,
+                "cand_us": 110.46400107443333,
+                "rounds": 40,
+                "ci95": [
+                  0.9906432717484371,
+                  0.9908741922496987
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": -1.024000346660614,
+          "both_seed_lower95_above_one": false
+        },
+        "sda4b90fb57fc": {
+          "speedup": 1.0292772287337815,
+          "ref_us": 108.00000047311187,
+          "cand_us": 104.92799943313003,
+          "rounds": 40,
+          "ci95": [
+            1.0292772287337815,
+            1.0390363049783753
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0387826479056517,
+                "ref_us": 109.504000749439,
+                "cand_us": 105.41570074376598,
+                "rounds": 40,
+                "ci95": [
+                  1.0292957003309147,
+                  1.0388585440517157
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0292772287337815,
+                "ref_us": 108.00000047311187,
+                "cand_us": 104.92799943313003,
+                "rounds": 40,
+                "ci95": [
+                  1.0292772287337815,
+                  1.0390363049783753
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 3.072001039981842,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        16,
+        6144,
+        4096
+      ],
+      "name": "qkv m16",
+      "choice": "sb4105f2f95f4",
+      "candidates": {
+        "sd3dc53a08bed": {
+          "speedup": 1.0657084399978864,
+          "ref_us": 33.21600123308599,
+          "cand_us": 31.168000539764765,
+          "rounds": 40,
+          "ci95": [
+            1.0657084399978864,
+            1.0657084399978864
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0657084399978864,
+                "ref_us": 33.21600123308599,
+                "cand_us": 31.168000539764765,
+                "rounds": 40,
+                "ci95": [
+                  1.0657084399978864,
+                  1.0657084399978864
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0657084399978864,
+                "ref_us": 33.21600123308599,
+                "cand_us": 31.168000539764765,
+                "rounds": 40,
+                "ci95": [
+                  1.0657084399978864,
+                  1.0657084399978864
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.0480006933212245,
+          "both_seed_lower95_above_one": true
+        },
+        "sb4105f2f95f4": {
+          "speedup": 1.1048649098493106,
+          "ref_us": 32.70400082692504,
+          "cand_us": 29.59999954327941,
+          "rounds": 60,
+          "ci95": [
+            1.098339090856193,
+            1.1048649098493106
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.1048649098493106,
+                "ref_us": 32.70400082692504,
+                "cand_us": 29.59999954327941,
+                "rounds": 60,
+                "ci95": [
+                  1.098339090856193,
+                  1.1048649098493106
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.1048649098493106,
+                "ref_us": 32.70400082692504,
+                "cand_us": 29.59999954327941,
+                "rounds": 40,
+                "ci95": [
+                  1.1042961844279389,
+                  1.1048649098493106
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 3.10400128364563,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        16,
+        4096,
+        4096
+      ],
+      "name": "o m16",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        16,
+        21504,
+        4096
+      ],
+      "name": "up m16",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        16,
+        4096,
+        21504
+      ],
+      "name": "down m16",
+      "choice": "sb4105f2f95f4",
+      "candidates": {
+        "s664c787baac2": {
+          "speedup": 0.9908151520019367,
+          "ref_us": 110.46400107443333,
+          "cand_us": 111.48800142109394,
+          "rounds": 40,
+          "ci95": [
+            0.9908151520019367,
+            0.9954786842746162
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 0.9908151520019367,
+                "ref_us": 110.46400107443333,
+                "cand_us": 111.48800142109394,
+                "rounds": 40,
+                "ci95": [
+                  0.9908151520019367,
+                  0.9954786842746162
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 0.9907780949855286,
+                "ref_us": 110.01600115559995,
+                "cand_us": 111.04000150226057,
+                "rounds": 40,
+                "ci95": [
+                  0.9907780949855286,
+                  0.9909215341795471
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": -1.024000346660614,
+          "both_seed_lower95_above_one": false
+        },
+        "sb4105f2f95f4": {
+          "speedup": 1.018790376157158,
+          "ref_us": 111.04000150226057,
+          "cand_us": 108.99200080893934,
+          "rounds": 40,
+          "ci95": [
+            1.018790376157158,
+            1.018790376157158
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.018790376157158,
+                "ref_us": 111.04000150226057,
+                "cand_us": 108.99200080893934,
+                "rounds": 40,
+                "ci95": [
+                  1.018790376157158,
+                  1.018790376157158
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.018790376157158,
+                "ref_us": 111.04000150226057,
+                "cand_us": 108.99200080893934,
+                "rounds": 40,
+                "ci95": [
+                  1.018790376157158,
+                  1.018790376157158
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.048000693321228,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        32,
+        6144,
+        4096
+      ],
+      "name": "qkv m32",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        32,
+        4096,
+        4096
+      ],
+      "name": "o m32",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        32,
+        21504,
+        4096
+      ],
+      "name": "up m32",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        32,
+        4096,
+        21504
+      ],
+      "name": "down m32",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        64,
+        6144,
+        4096
+      ],
+      "name": "qkv m64",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        64,
+        4096,
+        4096
+      ],
+      "name": "o m64",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        64,
+        21504,
+        4096
+      ],
+      "name": "up m64",
+      "choice": "v6",
+      "candidates": {
+        "s9adf482b321c": {
+          "speedup": 1.0095751079588715,
+          "ref_us": 106.94400011561811,
+          "cand_us": 105.92971169013295,
+          "rounds": 40,
+          "ci95": [
+            1.0047868490005607,
+            1.0096676770099533
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0095751079588715,
+                "ref_us": 106.94400011561811,
+                "cand_us": 105.92971169013295,
+                "rounds": 40,
+                "ci95": [
+                  1.0047868490005607,
+                  1.0096676770099533
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0095751079588715,
+                "ref_us": 106.95200017653406,
+                "cand_us": 105.93763587611267,
+                "rounds": 40,
+                "ci95": [
+                  1.0,
+                  1.0096676770099533
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 1.0142884254851623,
+          "both_seed_lower95_above_one": false
+        }
+      }
+    },
+    {
+      "key": [
+        64,
+        4096,
+        21504
+      ],
+      "name": "down m64",
+      "choice": "v6",
+      "candidates": {
+        "s75ac6172f28c": {
+          "speedup": 0.9648234754596667,
+          "ref_us": 112.57600202225149,
+          "cand_us": 116.680413449328,
+          "rounds": 40,
+          "ci95": [
+            0.9563080149441171,
+            0.9650464119552937
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 0.9651795322298865,
+                "ref_us": 113.53600211441517,
+                "cand_us": 117.63200350105762,
+                "rounds": 40,
+                "ci95": [
+                  0.9565394732162709,
+                  0.9651795322298865
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "67217/262144 outside bf16 rounding + fp32 allowance; first 0: err=0.00473547, tol=0.00332202"
+                },
+                {
+                  "ok": false,
+                  "message": "67476/262144 outside bf16 rounding + fp32 allowance; first 18: err=0.0859184, tol=0.0748296"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 0.9648234754596667,
+                "ref_us": 112.57600202225149,
+                "cand_us": 116.680413449328,
+                "rounds": 40,
+                "ci95": [
+                  0.9563080149441171,
+                  0.9650464119552937
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "66797/262144 outside bf16 rounding + fp32 allowance; first 2: err=0.0236168, tol=0.00674493"
+                },
+                {
+                  "ok": false,
+                  "message": "67250/262144 outside bf16 rounding + fp32 allowance; first 0: err=0.0400009, tol=0.0396674"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": -4.1044114270765135,
+          "both_seed_lower95_above_one": false
+        }
+      }
+    },
+    {
+      "key": [
+        128,
+        6144,
+        4096
+      ],
+      "name": "qkv m128",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        128,
+        4096,
+        4096
+      ],
+      "name": "o m128",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        128,
+        21504,
+        4096
+      ],
+      "name": "up m128",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        128,
+        4096,
+        21504
+      ],
+      "name": "down m128",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        256,
+        6144,
+        4096
+      ],
+      "name": "qkv m256",
+      "choice": "s2c57a7081b21",
+      "candidates": {
+        "s2c57a7081b21": {
+          "speedup": 1.3080213749273042,
+          "ref_us": 78.27199785970151,
+          "cand_us": 59.83999907039106,
+          "rounds": 40,
+          "ci95": [
+            1.2860146984979894,
+            1.3080213749273042
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.3080213749273042,
+                "ref_us": 78.27199785970151,
+                "cand_us": 59.83999907039106,
+                "rounds": 40,
+                "ci95": [
+                  1.2860146984979894,
+                  1.3080213749273042
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "345746/1572864 outside bf16 rounding + fp32 allowance; first 3: err=0.00706077, tol=0.00343509"
+                },
+                {
+                  "ok": false,
+                  "message": "344687/1572864 outside bf16 rounding + fp32 allowance; first 1: err=0.00275421, tol=0.00242179"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.3189368650837956,
+                "ref_us": 76.22399716638029,
+                "cand_us": 57.79199837706983,
+                "rounds": 40,
+                "ci95": [
+                  1.301218143194661,
+                  1.3189368650837956
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "345920/1572864 outside bf16 rounding + fp32 allowance; first 5: err=0.0734243, tol=0.039719"
+                },
+                {
+                  "ok": false,
+                  "message": "344998/1572864 outside bf16 rounding + fp32 allowance; first 1: err=0.0140204, tol=0.00709119"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 18.431998789310455,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        256,
+        4096,
+        4096
+      ],
+      "name": "o m256",
+      "choice": "s2c57a7081b21",
+      "candidates": {
+        "s2c57a7081b21": {
+          "speedup": 1.1978361425904829,
+          "ref_us": 49.59999932907522,
+          "cand_us": 41.408000281080604,
+          "rounds": 40,
+          "ci95": [
+            1.1978361425904829,
+            1.1978361425904829
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.1978361425904829,
+                "ref_us": 49.59999932907522,
+                "cand_us": 41.408000281080604,
+                "rounds": 40,
+                "ci95": [
+                  1.1978361425904829,
+                  1.1978361425904829
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.1978361425904829,
+                "ref_us": 49.59999932907522,
+                "cand_us": 41.408000281080604,
+                "rounds": 40,
+                "ci95": [
+                  1.1978361425904829,
+                  1.1980293434420488
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 8.191999047994614,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        256,
+        21504,
+        4096
+      ],
+      "name": "up m256",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        256,
+        4096,
+        21504
+      ],
+      "name": "down m256",
+      "choice": "s2c57a7081b21",
+      "candidates": {
+        "s2c57a7081b21": {
+          "speedup": 1.1790559121563375,
+          "ref_us": 269.75999563001096,
+          "cand_us": 228.79321739429267,
+          "rounds": 40,
+          "ci95": [
+            1.1782233281556012,
+            1.1824950302312405
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.1790719096078086,
+                "ref_us": 270.20799554884434,
+                "cand_us": 229.17007295909787,
+                "rounds": 40,
+                "ci95": [
+                  1.1774148348363744,
+                  1.1815598306509085
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.1790559121563375,
+                "ref_us": 269.75999563001096,
+                "cand_us": 228.79321739429267,
+                "rounds": 40,
+                "ci95": [
+                  1.1782233281556012,
+                  1.1824950302312405
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 40.966778235718294,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        2,
+        6144,
+        4096
+      ],
+      "name": "qkv m2",
+      "choice": "sb4105f2f95f4",
+      "candidates": {
+        "sb4105f2f95f4": {
+          "speedup": 1.07091811554024,
+          "ref_us": 31.168000539764762,
+          "cand_us": 29.10399972461164,
+          "rounds": 40,
+          "ci95": [
+            1.07091811554024,
+            1.0715071839036412
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0698430170565782,
+                "ref_us": 31.616000458598137,
+                "cand_us": 29.55199964344501,
+                "rounds": 40,
+                "ci95": [
+                  1.0692828438365927,
+                  1.0703844397022515
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.07091811554024,
+                "ref_us": 31.168000539764762,
+                "cand_us": 29.10399972461164,
+                "rounds": 40,
+                "ci95": [
+                  1.07091811554024,
+                  1.0715071839036412
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.064000815153122,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        2,
+        4096,
+        4096
+      ],
+      "name": "o m2",
+      "choice": "sb4105f2f95f4",
+      "candidates": {
+        "s664c787baac2": {
+          "speedup": 1.0978592676099221,
+          "ref_us": 22.975999629125,
+          "cand_us": 20.92800079844892,
+          "rounds": 40,
+          "ci95": [
+            1.0974770017168254,
+            1.0978592676099221
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0978592676099221,
+                "ref_us": 22.975999629125,
+                "cand_us": 20.92800079844892,
+                "rounds": 40,
+                "ci95": [
+                  1.0974770017168254,
+                  1.0978592676099221
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0958083253159836,
+                "ref_us": 23.423999547958374,
+                "cand_us": 21.37600071728229,
+                "rounds": 40,
+                "ci95": [
+                  1.0958083253159836,
+                  1.0958083253159836
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.047998830676079,
+          "both_seed_lower95_above_one": true
+        },
+        "sb4105f2f95f4": {
+          "speedup": 1.2190152694186447,
+          "ref_us": 22.975999629125,
+          "cand_us": 18.847999861463904,
+          "rounds": 40,
+          "ci95": [
+            1.2190152694186447,
+            1.2190152694186447
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.2190152694186447,
+                "ref_us": 22.975999629125,
+                "cand_us": 18.847999861463904,
+                "rounds": 40,
+                "ci95": [
+                  1.2190152694186447,
+                  1.2190152694186447
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.2132231306759835,
+                "ref_us": 23.487999569624662,
+                "cand_us": 19.359999801963568,
+                "rounds": 40,
+                "ci95": [
+                  1.2132231306759835,
+                  1.2132231306759835
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 4.127999767661095,
+          "both_seed_lower95_above_one": true
+        },
+        "sb945d3b18ffc": {
+          "speedup": 1.0955223302280779,
+          "ref_us": 23.487999569624662,
+          "cand_us": 21.440000738948584,
+          "rounds": 40,
+          "ci95": [
+            1.0955223302280779,
+            1.0958954673848043
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0955223302280779,
+                "ref_us": 23.487999569624662,
+                "cand_us": 21.440000738948584,
+                "rounds": 40,
+                "ci95": [
+                  1.0955223302280779,
+                  1.0958954673848043
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0977098641031124,
+                "ref_us": 23.007999639958143,
+                "cand_us": 20.960000809282064,
+                "rounds": 40,
+                "ci95": [
+                  1.0977098641031124,
+                  1.0977098641031124
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.047998830676079,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        2,
+        21504,
+        4096
+      ],
+      "name": "up m2",
+      "choice": "s664c787baac2",
+      "candidates": {
+        "s664c787baac2": {
+          "speedup": 1.019912888132302,
+          "ref_us": 104.89599942229688,
+          "cand_us": 102.84799872897564,
+          "rounds": 40,
+          "ci95": [
+            1.019912888132302,
+            1.019990673417527
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.019912888132302,
+                "ref_us": 104.89599942229688,
+                "cand_us": 102.84799872897564,
+                "rounds": 40,
+                "ci95": [
+                  1.019912888132302,
+                  1.019990673417527
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.019912888132302,
+                "ref_us": 104.89599942229688,
+                "cand_us": 102.84799872897564,
+                "rounds": 40,
+                "ci95": [
+                  1.019912888132302,
+                  1.019912888132302
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.0480006933212422,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        2,
+        4096,
+        21504
+      ],
+      "name": "down m2",
+      "choice": "sd3dc53a08bed",
+      "candidates": {
+        "sd3dc53a08bed": {
+          "speedup": 1.0191334197547224,
+          "ref_us": 110.01600092276931,
+          "cand_us": 107.95053796709675,
+          "rounds": 40,
+          "ci95": [
+            1.0190589701110377,
+            1.0285884551665567
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0191334197547224,
+                "ref_us": 110.01600092276931,
+                "cand_us": 107.95053796709675,
+                "rounds": 40,
+                "ci95": [
+                  1.0190589701110377,
+                  1.0285884551665567
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "2213/8192 outside bf16 rounding + fp32 allowance; first 0: err=0.0398924, tol=0.00332203"
+                },
+                {
+                  "ok": false,
+                  "message": "2270/8192 outside bf16 rounding + fp32 allowance; first 10: err=0.0291884, tol=0.00216858"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0191462542106466,
+                "ref_us": 109.94400084018707,
+                "cand_us": 107.87853106062913,
+                "rounds": 40,
+                "ci95": [
+                  1.0190703282615485,
+                  1.028605492392323
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "2216/8192 outside bf16 rounding + fp32 allowance; first 2: err=0.00764203, tol=0.0067449"
+                },
+                {
+                  "ok": false,
+                  "message": "2301/8192 outside bf16 rounding + fp32 allowance; first 0: err=0.0400057, tol=0.0396674"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.065462955672558,
+          "both_seed_lower95_above_one": true
+        },
+        "sb4105f2f95f4": {
+          "speedup": 1.0094451035184933,
+          "ref_us": 109.44000072777271,
+          "cand_us": 108.4160003811121,
+          "rounds": 40,
+          "ci95": [
+            1.0094451035184933,
+            1.0094451035184933
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0094451035184933,
+                "ref_us": 109.44000072777271,
+                "cand_us": 108.4160003811121,
+                "rounds": 40,
+                "ci95": [
+                  1.0094451035184933,
+                  1.0094451035184933
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "2213/8192 outside bf16 rounding + fp32 allowance; first 0: err=0.0398924, tol=0.00332203"
+                },
+                {
+                  "ok": false,
+                  "message": "2270/8192 outside bf16 rounding + fp32 allowance; first 10: err=0.0291884, tol=0.00216858"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0094451035184933,
+                "ref_us": 109.44000072777271,
+                "cand_us": 108.4160003811121,
+                "rounds": 40,
+                "ci95": [
+                  1.0094451035184933,
+                  1.0189043643209135
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "2216/8192 outside bf16 rounding + fp32 allowance; first 2: err=0.00764203, tol=0.0067449"
+                },
+                {
+                  "ok": false,
+                  "message": "2301/8192 outside bf16 rounding + fp32 allowance; first 0: err=0.0400057, tol=0.0396674"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 1.024000346660614,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        3,
+        6144,
+        4096
+      ],
+      "name": "qkv m3",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        3,
+        4096,
+        4096
+      ],
+      "name": "o m3",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        3,
+        21504,
+        4096
+      ],
+      "name": "up m3",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        3,
+        4096,
+        21504
+      ],
+      "name": "down m3",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        4,
+        6144,
+        4096
+      ],
+      "name": "qkv m4",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        4,
+        4096,
+        4096
+      ],
+      "name": "o m4",
+      "choice": "sb4105f2f95f4",
+      "candidates": {
+        "s664c787baac2": {
+          "speedup": 1.0958083253159836,
+          "ref_us": 23.423999547958374,
+          "cand_us": 21.37600071728229,
+          "rounds": 40,
+          "ci95": [
+            1.0958083253159836,
+            1.0958083253159836
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0958083253159836,
+                "ref_us": 23.423999547958374,
+                "cand_us": 21.37600071728229,
+                "rounds": 40,
+                "ci95": [
+                  1.0958083253159836,
+                  1.0958083253159836
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0958083253159836,
+                "ref_us": 23.423999547958374,
+                "cand_us": 21.37600071728229,
+                "rounds": 40,
+                "ci95": [
+                  1.0958083253159836,
+                  1.0958083253159836
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.0479988306760823,
+          "both_seed_lower95_above_one": true
+        },
+        "sb4105f2f95f4": {
+          "speedup": 1.0958083253159836,
+          "ref_us": 23.423999547958374,
+          "cand_us": 21.37600071728229,
+          "rounds": 40,
+          "ci95": [
+            1.0958083253159836,
+            1.0958083253159836
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0958083253159836,
+                "ref_us": 23.423999547958374,
+                "cand_us": 21.37600071728229,
+                "rounds": 40,
+                "ci95": [
+                  1.0958083253159836,
+                  1.0958083253159836
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0958083253159836,
+                "ref_us": 23.423999547958374,
+                "cand_us": 21.37600071728229,
+                "rounds": 40,
+                "ci95": [
+                  1.0958083253159836,
+                  1.0958083253159836
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.0479988306760823,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        4,
+        21504,
+        4096
+      ],
+      "name": "up m4",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        4,
+        4096,
+        21504
+      ],
+      "name": "down m4",
+      "choice": "s664c787baac2",
+      "candidates": {
+        "s664c787baac2": {
+          "speedup": 1.028605492392323,
+          "ref_us": 110.46400107443333,
+          "cand_us": 107.39200003445148,
+          "rounds": 40,
+          "ci95": [
+            1.02833531055548,
+            1.028605492392323
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.028605492392323,
+                "ref_us": 110.46400107443333,
+                "cand_us": 107.39200003445148,
+                "rounds": 40,
+                "ci95": [
+                  1.02833531055548,
+                  1.028605492392323
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "4434/16384 outside bf16 rounding + fp32 allowance; first 0: err=0.0398924, tol=0.00332203"
+                },
+                {
+                  "ok": false,
+                  "message": "4443/16384 outside bf16 rounding + fp32 allowance; first 10: err=0.0291884, tol=0.00216858"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.028605492392323,
+                "ref_us": 110.46400107443333,
+                "cand_us": 107.39200003445148,
+                "rounds": 40,
+                "ci95": [
+                  1.028605492392323,
+                  1.0287544804158886
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "4401/16384 outside bf16 rounding + fp32 allowance; first 2: err=0.00764203, tol=0.0067449"
+                },
+                {
+                  "ok": false,
+                  "message": "4545/16384 outside bf16 rounding + fp32 allowance; first 0: err=0.0400057, tol=0.0396674"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 3.072001039981842,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        5,
+        6144,
+        4096
+      ],
+      "name": "qkv m5",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        5,
+        4096,
+        4096
+      ],
+      "name": "o m5",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        5,
+        21504,
+        4096
+      ],
+      "name": "up m5",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        5,
+        4096,
+        21504
+      ],
+      "name": "down m5",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        6,
+        6144,
+        4096
+      ],
+      "name": "qkv m6",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        6,
+        4096,
+        4096
+      ],
+      "name": "o m6",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        6,
+        21504,
+        4096
+      ],
+      "name": "up m6",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        6,
+        4096,
+        21504
+      ],
+      "name": "down m6",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        7,
+        6144,
+        4096
+      ],
+      "name": "qkv m7",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        7,
+        4096,
+        4096
+      ],
+      "name": "o m7",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        7,
+        21504,
+        4096
+      ],
+      "name": "up m7",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        7,
+        4096,
+        21504
+      ],
+      "name": "down m7",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        8,
+        6144,
+        4096
+      ],
+      "name": "qkv m8",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        8,
+        4096,
+        4096
+      ],
+      "name": "o m8",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        8,
+        21504,
+        4096
+      ],
+      "name": "up m8",
+      "choice": "s664c787baac2",
+      "candidates": {
+        "s664c787baac2": {
+          "speedup": 1.020059096978094,
+          "ref_us": 105.47999967820942,
+          "cand_us": 103.40577324460116,
+          "rounds": 40,
+          "ci95": [
+            1.0199782414023355,
+            1.0298507567365918
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0199721400774093,
+                "ref_us": 106.43199970945716,
+                "cand_us": 104.34794787765443,
+                "rounds": 40,
+                "ci95": [
+                  1.0198142484489607,
+                  1.0295725429055644
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.020059096978094,
+                "ref_us": 105.47999967820942,
+                "cand_us": 103.40577324460116,
+                "rounds": 40,
+                "ci95": [
+                  1.0199782414023355,
+                  1.0298507567365918
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.07422643360826,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        8,
+        4096,
+        21504
+      ],
+      "name": "down m8",
+      "choice": "s664c787baac2",
+      "candidates": {
+        "s664c787baac2": {
+          "speedup": 1.028452884436395,
+          "ref_us": 111.04000150226057,
+          "cand_us": 107.96800046227871,
+          "rounds": 40,
+          "ci95": [
+            1.028452884436395,
+            1.0381508196850655
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.028452884436395,
+                "ref_us": 111.04000150226057,
+                "cand_us": 107.96800046227871,
+                "rounds": 40,
+                "ci95": [
+                  1.028452884436395,
+                  1.0381508196850655
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "8972/32768 outside bf16 rounding + fp32 allowance; first 0: err=0.0398924, tol=0.00332203"
+                },
+                {
+                  "ok": false,
+                  "message": "8890/32768 outside bf16 rounding + fp32 allowance; first 10: err=0.0291884, tol=0.00216858"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.028452884436395,
+                "ref_us": 111.04000150226057,
+                "cand_us": 107.96800046227871,
+                "rounds": 40,
+                "ci95": [
+                  1.028452884436395,
+                  1.028452884436395
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "8860/32768 outside bf16 rounding + fp32 allowance; first 2: err=0.00764203, tol=0.0067449"
+                },
+                {
+                  "ok": false,
+                  "message": "9046/32768 outside bf16 rounding + fp32 allowance; first 0: err=0.0400057, tol=0.0396674"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 3.0720010399818563,
+          "both_seed_lower95_above_one": true
+        },
+        "sb4105f2f95f4": {
+          "speedup": 0.9644444333059418,
+          "ref_us": 111.10400152392685,
+          "cand_us": 115.20000291056931,
+          "rounds": 40,
+          "ci95": [
+            0.9644444333059418,
+            0.9644444333059418
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 0.9644444333059418,
+                "ref_us": 111.10400152392685,
+                "cand_us": 115.20000291056931,
+                "rounds": 40,
+                "ci95": [
+                  0.9644444333059418,
+                  0.9644444333059418
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "8972/32768 outside bf16 rounding + fp32 allowance; first 0: err=0.0398924, tol=0.00332203"
+                },
+                {
+                  "ok": false,
+                  "message": "8890/32768 outside bf16 rounding + fp32 allowance; first 10: err=0.0291884, tol=0.00216858"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 0.9645625580777317,
+                "ref_us": 111.48800142109394,
+                "cand_us": 115.5840028077364,
+                "rounds": 40,
+                "ci95": [
+                  0.9645625580777317,
+                  0.9645625580777317
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": false,
+                  "message": "8860/32768 outside bf16 rounding + fp32 allowance; first 2: err=0.00764203, tol=0.0067449"
+                },
+                {
+                  "ok": false,
+                  "message": "9046/32768 outside bf16 rounding + fp32 allowance; first 0: err=0.0400057, tol=0.0396674"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": -4.096001386642456,
+          "both_seed_lower95_above_one": false
+        }
+      }
+    },
+    {
+      "key": [
+        96,
+        6144,
+        4096
+      ],
+      "name": "qkv m96",
+      "choice": "sb4105f2f95f4",
+      "candidates": {
+        "sd3dc53a08bed": {
+          "speedup": 1.054237308201435,
+          "ref_us": 39.80799950659275,
+          "cand_us": 37.75999881327153,
+          "rounds": 40,
+          "ci95": [
+            1.054237308201435,
+            1.054237308201435
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0548885279267766,
+                "ref_us": 39.359999587759376,
+                "cand_us": 37.31199889443815,
+                "rounds": 40,
+                "ci95": [
+                  1.0548885279267766,
+                  1.0551147114900674
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.054237308201435,
+                "ref_us": 39.80799950659275,
+                "cand_us": 37.75999881327153,
+                "rounds": 40,
+                "ci95": [
+                  1.054237308201435,
+                  1.054237308201435
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 2.048000693321221,
+          "both_seed_lower95_above_one": true
+        },
+        "sb4105f2f95f4": {
+          "speedup": 1.1849710418650103,
+          "ref_us": 39.359999587759376,
+          "cand_us": 33.21600123308599,
+          "rounds": 40,
+          "ci95": [
+            1.1849710418650103,
+            1.1849710418650103
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.1849710418650103,
+                "ref_us": 39.359999587759376,
+                "cand_us": 33.21600123308599,
+                "rounds": 40,
+                "ci95": [
+                  1.1849710418650103,
+                  1.1849710418650103
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.1849710418650103,
+                "ref_us": 39.359999587759376,
+                "cand_us": 33.21600123308599,
+                "rounds": 40,
+                "ci95": [
+                  1.184489342646624,
+                  1.1849710418650103
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 6.143998354673386,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        96,
+        4096,
+        4096
+      ],
+      "name": "o m96",
+      "choice": "sb4105f2f95f4",
+      "candidates": {
+        "s664c787baac2": {
+          "speedup": 1.0510757472067302,
+          "ref_us": 26.047999737784266,
+          "cand_us": 24.782228880275962,
+          "rounds": 100,
+          "ci95": [
+            1.0415866734175885,
+            1.0818413844424006
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0802004546361097,
+                "ref_us": 27.58399909362197,
+                "cand_us": 25.53600026294589,
+                "rounds": 100,
+                "ci95": [
+                  1.075831664983088,
+                  1.0802004546361097
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0510757472067302,
+                "ref_us": 26.047999737784266,
+                "cand_us": 24.782228880275962,
+                "rounds": 100,
+                "ci95": [
+                  1.0415866734175885,
+                  1.0818413844424006
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 1.2657708575083042,
+          "both_seed_lower95_above_one": true
+        },
+        "sb4105f2f95f4": {
+          "speedup": 1.1751874464284668,
+          "ref_us": 27.58399909362197,
+          "cand_us": 23.47199944779277,
+          "rounds": 40,
+          "ci95": [
+            1.1698173674173031,
+            1.1751874464284668
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.1791565314748458,
+                "ref_us": 27.071999153122306,
+                "cand_us": 22.958783189931232,
+                "rounds": 40,
+                "ci95": [
+                  1.1790940650727388,
+                  1.1799163126842158
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.1751874464284668,
+                "ref_us": 27.58399909362197,
+                "cand_us": 23.47199944779277,
+                "rounds": 40,
+                "ci95": [
+                  1.1698173674173031,
+                  1.1751874464284668
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 4.111999645829201,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        96,
+        21504,
+        4096
+      ],
+      "name": "up m96",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        96,
+        4096,
+        21504
+      ],
+      "name": "down m96",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        192,
+        6144,
+        4096
+      ],
+      "name": "qkv m192",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        192,
+        4096,
+        4096
+      ],
+      "name": "o m192",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        192,
+        21504,
+        4096
+      ],
+      "name": "up m192",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        192,
+        4096,
+        21504
+      ],
+      "name": "down m192",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        24,
+        6144,
+        4096
+      ],
+      "name": "qkv m24",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        24,
+        4096,
+        4096
+      ],
+      "name": "o m24",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        24,
+        21504,
+        4096
+      ],
+      "name": "up m24",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        24,
+        4096,
+        21504
+      ],
+      "name": "down m24",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        40,
+        6144,
+        4096
+      ],
+      "name": "qkv m40",
+      "choice": "v6",
+      "candidates": {
+        "sd3dc53a08bed": {
+          "speedup": 1.0002525271715488,
+          "ref_us": 31.680000480264425,
+          "cand_us": 31.6720024390712,
+          "rounds": 40,
+          "ci95": [
+            1.0,
+            1.0005053095518814
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0002525271715488,
+                "ref_us": 31.680000480264425,
+                "cand_us": 31.6720024390712,
+                "rounds": 40,
+                "ci95": [
+                  1.0,
+                  1.0005053095518814
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0005136145870968,
+                "ref_us": 31.168000539764762,
+                "cand_us": 31.152000417932868,
+                "rounds": 40,
+                "ci95": [
+                  1.0,
+                  1.0090667099671458
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 0.007998041193225447,
+          "both_seed_lower95_above_one": false
+        }
+      }
+    },
+    {
+      "key": [
+        40,
+        4096,
+        4096
+      ],
+      "name": "o m40",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        40,
+        21504,
+        4096
+      ],
+      "name": "up m40",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        40,
+        4096,
+        21504
+      ],
+      "name": "down m40",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        48,
+        6144,
+        4096
+      ],
+      "name": "qkv m48",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        48,
+        4096,
+        4096
+      ],
+      "name": "o m48",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        48,
+        21504,
+        4096
+      ],
+      "name": "up m48",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        48,
+        4096,
+        21504
+      ],
+      "name": "down m48",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        56,
+        6144,
+        4096
+      ],
+      "name": "qkv m56",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        56,
+        4096,
+        4096
+      ],
+      "name": "o m56",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        56,
+        21504,
+        4096
+      ],
+      "name": "up m56",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        56,
+        4096,
+        21504
+      ],
+      "name": "down m56",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        72,
+        6144,
+        4096
+      ],
+      "name": "qkv m72",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        72,
+        4096,
+        4096
+      ],
+      "name": "o m72",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        72,
+        21504,
+        4096
+      ],
+      "name": "up m72",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        72,
+        4096,
+        21504
+      ],
+      "name": "down m72",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        80,
+        6144,
+        4096
+      ],
+      "name": "qkv m80",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        80,
+        4096,
+        4096
+      ],
+      "name": "o m80",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        80,
+        21504,
+        4096
+      ],
+      "name": "up m80",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        80,
+        4096,
+        21504
+      ],
+      "name": "down m80",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        88,
+        6144,
+        4096
+      ],
+      "name": "qkv m88",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        88,
+        4096,
+        4096
+      ],
+      "name": "o m88",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        88,
+        21504,
+        4096
+      ],
+      "name": "up m88",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        88,
+        4096,
+        21504
+      ],
+      "name": "down m88",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        104,
+        6144,
+        4096
+      ],
+      "name": "qkv m104",
+      "choice": "sd3dc53a08bed",
+      "candidates": {
+        "sd3dc53a08bed": {
+          "speedup": 1.16466558378033,
+          "ref_us": 43.45600097440183,
+          "cand_us": 37.31199889443815,
+          "rounds": 40,
+          "ci95": [
+            1.16466558378033,
+            1.16466558378033
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.16466558378033,
+                "ref_us": 43.45600097440183,
+                "cand_us": 37.31199889443815,
+                "rounds": 40,
+                "ci95": [
+                  1.16466558378033,
+                  1.16466558378033
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.162711924604305,
+                "ref_us": 43.90400089323521,
+                "cand_us": 37.75999881327152,
+                "rounds": 40,
+                "ci95": [
+                  1.162711924604305,
+                  1.1634514643785865
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 6.144002079963684,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        104,
+        4096,
+        4096
+      ],
+      "name": "o m104",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        104,
+        21504,
+        4096
+      ],
+      "name": "up m104",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        104,
+        4096,
+        21504
+      ],
+      "name": "down m104",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        112,
+        6144,
+        4096
+      ],
+      "name": "qkv m112",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        112,
+        4096,
+        4096
+      ],
+      "name": "o m112",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        112,
+        21504,
+        4096
+      ],
+      "name": "up m112",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        112,
+        4096,
+        21504
+      ],
+      "name": "down m112",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        120,
+        6144,
+        4096
+      ],
+      "name": "qkv m120",
+      "choice": "sd3dc53a08bed",
+      "candidates": {
+        "sd3dc53a08bed": {
+          "speedup": 1.108967612956171,
+          "ref_us": 41.85600019991398,
+          "cand_us": 37.743212435517925,
+          "rounds": 40,
+          "ci95": [
+            1.1089445117378873,
+            1.1094148056300979
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.108967612956171,
+                "ref_us": 41.85600019991398,
+                "cand_us": 37.743212435517925,
+                "rounds": 40,
+                "ci95": [
+                  1.1089445117378873,
+                  1.1094148056300979
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.1107296614727882,
+                "ref_us": 41.408000281080604,
+                "cand_us": 37.27999865077436,
+                "rounds": 40,
+                "ci95": [
+                  1.1102531543274985,
+                  1.1107296614727882
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 4.112787764396053,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        120,
+        4096,
+        4096
+      ],
+      "name": "o m120",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        120,
+        21504,
+        4096
+      ],
+      "name": "up m120",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        120,
+        4096,
+        21504
+      ],
+      "name": "down m120",
+      "choice": "s24d62f6d09f5",
+      "candidates": {
+        "s24d62f6d09f5": {
+          "speedup": 1.0803616547816066,
+          "ref_us": 136.64000271819532,
+          "cand_us": 126.47616852508236,
+          "rounds": 40,
+          "ci95": [
+            1.0728435040046604,
+            1.0810023712585637
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0807703051297946,
+                "ref_us": 136.60800270736217,
+                "cand_us": 126.39873806576904,
+                "rounds": 40,
+                "ci95": [
+                  1.0730564666051121,
+                  1.0811597866925788
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0803616547816066,
+                "ref_us": 136.64000271819532,
+                "cand_us": 126.47616852508236,
+                "rounds": 40,
+                "ci95": [
+                  1.0728435040046604,
+                  1.0810023712585637
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 10.163834193112962,
+          "both_seed_lower95_above_one": true
+        },
+        "s664c787baac2": {
+          "speedup": 1.0507361486612674,
+          "ref_us": 128.92800010740757,
+          "cand_us": 122.70254551694397,
+          "rounds": 40,
+          "ci95": [
+            1.0503128456980888,
+            1.0590825520681233
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.080424423163513,
+                "ref_us": 136.65599911473691,
+                "cand_us": 126.48362642025837,
+                "rounds": 40,
+                "ci95": [
+                  1.072743990175477,
+                  1.0810708270391705
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0507361486612674,
+                "ref_us": 128.92800010740757,
+                "cand_us": 122.70254551694397,
+                "rounds": 40,
+                "ci95": [
+                  1.0503128456980888,
+                  1.0590825520681233
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 6.225454590463599,
+          "both_seed_lower95_above_one": true
+        },
+        "sa69890f1c5da": {
+          "speedup": 1.0073059383547132,
+          "ref_us": 141.18400402367115,
+          "cand_us": 140.16000367701054,
+          "rounds": 40,
+          "ci95": [
+            1.0002353437452585,
+            1.0073059383547132
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0074136714170723,
+                "ref_us": 140.73600410483778,
+                "cand_us": 139.70031189558142,
+                "rounds": 40,
+                "ci95": [
+                  1.0036415863449224,
+                  1.0075308591170582
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0073059383547132,
+                "ref_us": 141.18400402367115,
+                "cand_us": 140.16000367701054,
+                "rounds": 40,
+                "ci95": [
+                  1.0002353437452585,
+                  1.0073059383547132
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 1.024000346660614,
+          "both_seed_lower95_above_one": true
+        },
+        "cut4288": {
+          "speedup": 1.0242605656359811,
+          "ref_us": 140.21600177511573,
+          "cand_us": 136.89485515636656,
+          "rounds": 40,
+          "ci95": [
+            1.0225410747767674,
+            1.0298629438245768
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0242605656359811,
+                "ref_us": 140.21600177511573,
+                "cand_us": 136.89485515636656,
+                "rounds": 40,
+                "ci95": [
+                  1.0225410747767674,
+                  1.0298629438245768
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.02964336279494,
+                "ref_us": 141.24800404533744,
+                "cand_us": 137.18148355943697,
+                "rounds": 40,
+                "ci95": [
+                  1.0239424197179514,
+                  1.0298646852196203
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 3.321146618749168,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    },
+    {
+      "key": [
+        255,
+        6144,
+        4096
+      ],
+      "name": "qkv prefix255",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        1024,
+        6144,
+        4096
+      ],
+      "name": "qkv m1024",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        1024,
+        4096,
+        4096
+      ],
+      "name": "o m1024",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        1024,
+        21504,
+        4096
+      ],
+      "name": "up m1024",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        1024,
+        4096,
+        21504
+      ],
+      "name": "down m1024",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        2048,
+        6144,
+        4096
+      ],
+      "name": "qkv m2048",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        2048,
+        4096,
+        4096
+      ],
+      "name": "o m2048",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        2048,
+        21504,
+        4096
+      ],
+      "name": "up m2048",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        2048,
+        4096,
+        21504
+      ],
+      "name": "down m2048",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        4096,
+        6144,
+        4096
+      ],
+      "name": "qkv m4096",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        4096,
+        4096,
+        4096
+      ],
+      "name": "o m4096",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        4096,
+        21504,
+        4096
+      ],
+      "name": "up m4096",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        4096,
+        4096,
+        21504
+      ],
+      "name": "down m4096",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        8192,
+        6144,
+        4096
+      ],
+      "name": "qkv m8192",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        8192,
+        4096,
+        4096
+      ],
+      "name": "o m8192",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        8192,
+        21504,
+        4096
+      ],
+      "name": "up m8192",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        8192,
+        4096,
+        21504
+      ],
+      "name": "down m8192",
+      "choice": "v6",
+      "candidates": {}
+    },
+    {
+      "key": [
+        1,
+        131072,
+        4096
+      ],
+      "name": "head m1",
+      "choice": "s41657c84722c",
+      "candidates": {
+        "sf7bf281b97e5": {
+          "speedup": 1.0568036005287667,
+          "ref_us": 666.4959732443094,
+          "cand_us": 630.6715579988859,
+          "rounds": 40,
+          "ci95": [
+            1.0556018660254627,
+            1.0575934360195003
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0568036005287667,
+                "ref_us": 666.4959732443094,
+                "cand_us": 630.6715579988859,
+                "rounds": 40,
+                "ci95": [
+                  1.0556018660254627,
+                  1.0575934360195003
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0568439803484155,
+                "ref_us": 666.047973325476,
+                "cand_us": 630.22355779128,
+                "rounds": 40,
+                "ci95": [
+                  1.0552130901873804,
+                  1.0568834927150448
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 35.82441524542355,
+          "both_seed_lower95_above_one": true
+        },
+        "s5b70b1248582": {
+          "speedup": 1.0550272581094402,
+          "ref_us": 667.0159939676523,
+          "cand_us": 632.2263134347012,
+          "rounds": 40,
+          "ci95": [
+            1.0534087954876616,
+            1.0550539450304481
+          ],
+          "conservative_seed": 20261123,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.0550662489717164,
+                "ref_us": 667.0719811227173,
+                "cand_us": 632.25601403974,
+                "rounds": 40,
+                "ci95": [
+                  1.0534900147095967,
+                  1.0551689556723167
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0550272581094402,
+                "ref_us": 667.0159939676523,
+                "cand_us": 632.2263134347012,
+                "rounds": 40,
+                "ci95": [
+                  1.0534087954876616,
+                  1.0550539450304481
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 34.78968053295114,
+          "both_seed_lower95_above_one": true
+        },
+        "s41657c84722c": {
+          "speedup": 1.058590916127471,
+          "ref_us": 666.0559901501983,
+          "cand_us": 629.1911067844405,
+          "rounds": 40,
+          "ci95": [
+            1.0585901472786876,
+            1.059972465579094
+          ],
+          "conservative_seed": 20261111,
+          "comparisons_by_seed": [
+            {
+              "seed": 20261111,
+              "comparison": {
+                "speedup": 1.058590916127471,
+                "ref_us": 666.0559901501983,
+                "cand_us": 629.1911067844405,
+                "rounds": 40,
+                "ci95": [
+                  1.0585901472786876,
+                  1.059972465579094
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            },
+            {
+              "seed": 20261123,
+              "comparison": {
+                "speedup": 1.0598100197134246,
+                "ref_us": 667.0399883296341,
+                "cand_us": 629.395812383434,
+                "rounds": 40,
+                "ci95": [
+                  1.0585901472786876,
+                  1.0602176645271582
+                ]
+              },
+              "native_control_checks": [
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                },
+                {
+                  "ok": true,
+                  "message": "bf16 rounding + fp32 reduction allowance"
+                }
+              ]
+            }
+          ],
+          "minimum_saving_us": 36.864883365757805,
+          "both_seed_lower95_above_one": true
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "composition.py": "67296aff191a7c2be00fda0ec4086d857e5afdf1ed19ff942220bc83f352797a",
+    "cut4288.py": "792cd32f7215342d82efd4d75158fae6a59726c11444e7ef079606050b90984e",
+    "problem.py": "d39ae08a6c96f346a038d9f9dbe6d7c71d4bf1bbfa634100f75265c1e5f75977",
+    "s24d62f6d09f5.py": "161ba7df2c5ae23e1694b415645cb8fda6b2561d17f0f977c418d1ecc68e408c",
+    "s2c57a7081b21.py": "01722e31a37ec5830c013e24ba3e872e686dee5f00076bba10bd105941edfd33",
+    "s41657c84722c.py": "eeebb67f2f2a5250b8018e41aa10c22a997ff149374b4e4dd946b0e76fd240a0",
+    "s5b70b1248582.py": "a1f745d0ce79a3f574fa5d84f93f30646535e175ebd9cf3fb1e33267aeec4854",
+    "s664c787baac2.py": "b46b6574d3d0b4c74c2e8e780f66b8f6408d795021e03396b951cf46859948d7",
+    "s75ac6172f28c.py": "16b42e25245fe81581e6d60a320f8ee411901dfba91fbc27b914c661c4df9166",
+    "s9adf482b321c.py": "6a816ba834f9bd3a4b32eac5ec7a9f2952c3c74c6ae1bc861200b65198c3d21c",
+    "sa69890f1c5da.py": "e3d55263390864762a79fdf9f81765be0118ab9e442d6e6fd41b9df58d223d4c",
+    "sb4105f2f95f4.py": "7b075488accc20a7f46465f9fcb2119b702d37a2b4ef5348a734f30e6c33e114",
+    "sb945d3b18ffc.py": "d7bb71e9ee8650bcabf2df45ecb4208921847e98c7a1ebbc55af73d80e6f33f0",
+    "sd3dc53a08bed.py": "718f135ab2eed4d87f69eb57c3fa680d9cf17ef52131c8a595528f1e32d3bd6d",
+    "sda4b90fb57fc.py": "83dc45e334ab011b6407d66907752c40c50ef234fd63dea121e43804f011eacf",
+    "sf7bf281b97e5.py": "ce25004a49ca43e1b8886726efd9dd0d1706a629002e58740cb2ab37de3cd597",
+    "torch_linear.py": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+    "v6.py": "38d72295edccba8008da5a9b0540179fc4f872b3a3ac42440aba2fe5372e2f43",
+    "v6/claude.py": "fca94b0ee9738c720915b91400ed89f6d729d2222213a38ddee556a77c9e76fc",
+    "v6/composition.py": "15b67bb87e3e1702f03b7b55c84a13b2bae5224578ccc8d943ac392c2539ada3",
+    "v6/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "v6/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "v6/dsk_frozen1.py": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+    "v6/dsk_mid2.py": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+    "v6/dsk_mid2p.py": "b63fa95d7965243c274ea9c931a07ba2388c0394bc9041445bfea2c2e531d7e2",
+    "v6/graph_decode_rank1_helper.py": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+    "v6/graph_decode_rank2_helper.py": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+    "v6/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "v6/problem.py": "d29dbf43f52a05e76a05d973fd42aef1f1a3a2eb04a26cbaefd86f8fff0b3a68",
+    "v6/scatter.py": "2945f403ad944c88a57b26d888096f44ec0de5d581cf7a17475efd44bc3699fd",
+    "v6/selected.py": "3608955b525ace58f50d3de439bc47a72ff60fd01caa7759e907400aa72ba524",
+    "v6/stack_v5_table.py": "03864f0e0f5855bb8a4464e7cc18c3214c2df82697a81341fee584d64b7a0d46",
+    "v6/stream_mma8.py": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+    "v6/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "v6/sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "v6/sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "v6/sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "v6/sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "v6/sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "v6/task3_gemm_prefill_helper0.py": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+    "v6/torch_linear.py": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+    "v6/v5.py": "13a418ed277981ef20e888db0a91bd6f4dbaec79a543e6917cc8251cb5fa7c01",
+    "v6/ws_frozen.py": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+    "sources/cut4288/task6_partition_p5_helper.py": "e1a3d36b84a5ba02c4b3f39bfaf41be35bf3cb059a41d0aa3779dc66c1b30e1e",
+    "sources/cut4288/task6_partition_p5_table.py": "a81710886733475fe54d38dea63fa578bf94447b6ee09218da380c10eb00f28e",
+    "sources/cut4288/task6_route128_p11_helper.py": "d7c99840c5f7528ae336bebd6ef1ed731be7f2a6829d09e6b4db1e9bb3ca620f",
+    "sources/cut4288/task6_route128_p11_table.py": "a6555f77e49480a91b9f374fa186f8a0db9877d06955fbf78d8977348011d7f0",
+    "sources/cut4288/task6_route128_p15_helper.py": "2aa0f228c1526b24d2646fd17f3714f30c96f1e9c9f3fab869184476047502a1",
+    "sources/cut4288/task6_route128_p15_table.py": "cece968a7ddfc861973cd17358dc1acf25066f66a1548bdaed3571cc86ea421f",
+    "sources/cut4288/task6_route128_p21_helper.py": "ec161a329309eb0068f02f1542b8f6ff9c262908efd8deae764bf4aa0e7bb6fe",
+    "sources/cut4288/task6_route128_p21_table.py": "6ca367555ba959aa20abed8b84146b532e9f215442651441c56d7e914851bf7d",
+    "sources/cut4288/task6_route128_p26_helper.py": "fd741abf7ef2d32feb0522a52f2ce5c56af5ffcdef70ed08c00444fe1ebcb3fd",
+    "sources/cut4288/task6_route128_p26_table.py": "35b211c307816151bc396139d8aa8a31a64fe4d825b6b627100f50003896a64b",
+    "sources/cut4288/task6_route128_p28_helper.py": "ad50341a0cda8aab741db01caeb2105373c86d320e129a6359986f8813a1c0b6",
+    "sources/cut4288/task6_route128_p28_table.py": "9c90176d65a7d72af2e24dbb14403d13a09fa3ff1cad44c5d44fefd9c7fb5ebd",
+    "sources/cut4288/task6_route96_p27_helper.py": "bea23e0fda3726904376371400e3e7e5bac847773ac0a458dc8055b2320c12b3",
+    "sources/cut4288/task6_route96_p27_table.py": "062f735b5da57afdfc3e7416ee769239b25e379e140eb6fdc8fbfb5df53ff786",
+    "sources/cut4288/task6_route_pair_helper.py": "b19cb07bb822dd0a7d89b9cefc379d7ff660b60e125fe7856a0f249c93d47ac3",
+    "sources/cut4288/task6_route_pair_table.py": "bdc79c3b092f676ce869c81738c09b30ab9e1c4b26e70c9f02a2a4b947c39513",
+    "sources/cut4288/torch_linear.py": "ccb92f197fd1bdaa635d9c1096108f03fd33718c2a158ef01dc614e2cc6f699f",
+    "sources/cut4288/task6_dsk_frozen1.py": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+    "sources/cut4288/task6_dsk_on_routes45.py": "513812729cb038ef83fe8915208f533adf6db7357ef6020dbbe390a49ba5c21d",
+    "sources/cut4288/task6_partition_b72_p11_helper.py": "fc16a1080fdb0cd692f4bd236b9ec1f98f1e581d76ba6642f84fccd54f842b8d",
+    "sources/cut4288/task6_partition_b72_p11_table.py": "ab62a9a8fdf0d7dfc7ab7a05eea770adef08aa331a11b9aa3afaf9ee61edc340",
+    "sources/cut4288/task6_partition_b72_p17_helper.py": "22637244b15743af32597099a24c09a0ac6fb32ce6a4db86e40f39302bfb56e9",
+    "sources/cut4288/task6_partition_b72_p17_table.py": "6ee1a159b6c2d3f050ef4f06a69b7b63cebca0e033adc5c630d90a202d82ebb9",
+    "sources/cut4288/task6_partition_b88_p26_helper.py": "30642efb7f78a42a0e57a508dfcfc0bf7a4440c6dd016844b0be26a1038a0ae1",
+    "sources/cut4288/task6_partition_b88_p26_table.py": "c29ea60aff1a8f9ab132740105dcad48ac3bff54a348e85f66b9273177022ed4",
+    "sources/cut4288/task6_partition_composed88_helper.py": "2155df8fab5b3f33bb0cce1b038100abb4eb3b0a7e1a836ef145dd31a0e6ee3f",
+    "sources/cut4288/task6_partition_composed88_table.py": "1e4afe071833f2c285afa0e602a78ddb15ae84d147a757f26b16a5790a74b810",
+    "sources/cut4288/task6_partition_p0_helper.py": "9b221ad77e5c0fc7a882db57c094a86c9c30dc2aef06d2784a45982398b294e6",
+    "sources/cut4288/task6_partition_p0_table.py": "424b97eed6298ee2d5484ad75b084f2fa42f6a3ec2661c227e8735a802f8e00f",
+    "sources/cut4288/task6_partition_p11_helper.py": "eb759ed568f371277ca36b4bbbd63e129fc9bc89bc9f6eaed3d57381f941c4fa",
+    "sources/cut4288/best_table.py": "2c57a7081b215714035fe52b194bf1af94b3574f28fa20a0c6db13385d55a19b",
+    "sources/cut4288/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "sources/cut4288/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "sources/cut4288/decode_gemv_bandwidth_rank1.py": "75f469508c82461abde9f4e752fece9a855ebe08102c3b9ab2f0cb138ef11620",
+    "sources/cut4288/decode_gemv_bandwidth_rank1_helper.py": "d867994676402a7b6561d6e67eea3ddfec0470f46ba1ff7fe5adef6ee1c45d45",
+    "sources/cut4288/decode_gemv_bandwidth_rank2.py": "ebe3b0f4c71e1daf6ba4d5b37629f4ea2f600df81b060888e147da300892ed7c",
+    "sources/cut4288/decode_gemv_bandwidth_rank2_helper.py": "d5eb61e745c2a9724e0b7dd6f10223c8950842e0732d1acc540f68d7f2f8803f",
+    "sources/cut4288/decode_gemv_bandwidth_rank3.py": "7f811fb650bdb93df97085ad89aa83536fc8d0abe16dd9662bb42fa1b3640b3c",
+    "sources/cut4288/decode_gemv_bandwidth_rank3_helper.py": "5ed6e8544228f3f10c574bd02c144a202e02081d8264c7dbc6fb529a60eccb07",
+    "sources/cut4288/decode_mma_rank1.py": "19890e51b32e7186fbc4dd203b61cf8664b024503b57312340999bece7249c9b",
+    "sources/cut4288/decode_mma_rank1_helper.py": "981100e3baf261880ce06efc392c8f4e94be7f82ac805594dedd1b964c22576f",
+    "sources/cut4288/decode_mma_rank2.py": "a42bffcd87dcce60f7f0c97284f97b57acc71f2d9c2f0f94e50558be2355e419",
+    "sources/cut4288/decode_mma_rank2_helper.py": "4831999335044f205d1ed5b27bf78210138cb85474e510aac7d9dceaed78e659",
+    "sources/cut4288/decode_mma_rank3.py": "cb41974ab3e4ed38762ffe3216b1d8d7771e85d77dc337f1353ceebe40745bbe",
+    "sources/cut4288/decode_mma_rank3_helper.py": "ef64b403732cb594b75f544a88fb60415965d802aea7525c0f76b79a4ad407c0",
+    "sources/cut4288/decode_mma_small_rank1_helper.py": "9196533e2523b32fae201299cb41482ecff6e54cc609a87302b7297d83df18f1",
+    "sources/cut4288/decode_mma_small_rank2.py": "5d891ec2943d9245d3e9ceb1a6811f93638b43fc2ff57738c95363a886e73f31",
+    "sources/cut4288/decode_mma_small_rank2_helper.py": "61a79352a798200769378ac03ddea4b6ba92cf38f774cf82d1bff332fdb7f846",
+    "sources/cut4288/decode_mma_small_rank3.py": "7c368a04adcef1063f0cb40f0378f0893051a7febf6d21764f3a37fb943d28d6",
+    "sources/cut4288/decode_mma_small_rank3_helper.py": "87058d1a202d142e9d3881425bedf5cdc1759bb2913b0159c43bcc52b8f07544",
+    "sources/cut4288/decode_mma_tight_rank1.py": "1dfb08a530e16a9af8b38f190f9d2737d36ebe8d9df6c4c49c0dd5aa923d2f4a",
+    "sources/cut4288/decode_mma_tight_rank1_helper.py": "2f35638d790bf4162e4112a1fd98b5546738aef6b504deaf03b03ee4b80e285c",
+    "sources/cut4288/decode_mma_tight_rank2.py": "a5cbc381e8dc97da17c2c99db6da0e0d0876a23d86cb372bad98f7bef9381f4e",
+    "sources/cut4288/decode_mma_tight_rank2_helper.py": "b07a717aa9e391d2f43aaf2fe16300f34dfa74c772d398105ee5715b119ea80e",
+    "sources/cut4288/decode_mma_tight_rank3.py": "d4d52aebad329e34b4b0570a4462ac63a7bbe1c10f6e1b8439d78f7cb6049bf1",
+    "sources/cut4288/decode_mma_tight_rank3_helper.py": "5283a73464c1bbf810007b3fb4cd7b9638af7be62565a67c7ccc7f23ce93e99a",
+    "sources/cut4288/decode_remaining_rank1.py": "66297a9d60db458a819413952492991fbdf99d7eba53d9f2d1f9df4835532663",
+    "sources/cut4288/decode_remaining_rank1_helper.py": "00f02225e3140c97fefefda080a73aaa3204c9cd96892e2b838a721e957c7cbd",
+    "sources/cut4288/decode_mma_small_rank1.py": "0e9a108b4189a9c4a797f8179ee236d93da5e79822d2a30f81f0a5552e05ce40",
+    "sources/cut4288/decode_remaining_rank2.py": "a56522cca2600fb4981dee7e7732e6ddf798e71e96e8c8a7dccd01a6d4bd6de6",
+    "sources/cut4288/stack_v2_table.py": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+    "sources/cut4288/sweep_winners_table.py": "b4105f2f95f49deeeca126044797dc865820bba2bab88ad3c2610f35e6e17244",
+    "sources/cut4288/task4_pattern5_table.py": "8afffa520743619ce0d50e9e93c722ebb3b42100fc5cf6ac2be58e9497dcc2a2",
+    "sources/cut4288/task6_down_large_rank2_helper.py": "0cac3e539790953b6530239511c06f2370494ec081b65aae4250d357cf8b6bf4",
+    "sources/cut4288/task6_down_serial_rank2_helper.py": "4f996bbebfaa2f39c5abce2a7934511d264ea9074deeac8a5db2c9e5bd587b56",
+    "sources/cut4288/task6_partition_p11_table.py": "a0ad23540b6fa58be4956a60accb8f01f0d826c6fbf9b576cb4650dc7e66679b",
+    "sources/cut4288/task6_down_large_table.py": "24d62f6d09f557854dd54283c2c9749f75f9e06fb79f747549fff70986f5398f",
+    "sources/cut4288/task6_down_m8_table.py": "2fe32f8ee162f3f99c307dbad728c108c5f39ce86e3fc2ca05a67d575705cf3f",
+    "sources/cut4288/task6_down_pair120_rank1.py": "2e27977d3570108f3fb27c64b331f8bc49bf316a5e3c45eaab5691068b880def",
+    "sources/cut4288/task6_down_pair120_rank2.py": "3726e9e11714a226da53d53275351ea124320ed57bb9e4d370b4c408ee6262d1",
+    "sources/cut4288/task6_down_qkv_expand_rank1.py": "55c979ae4a6240bfc5d82cd96d0cf1727b45d3bae1a2c97a5b7aee437ea612c7",
+    "sources/cut4288/task6_down_qkv_expand_rank2.py": "b27e4d901fbbf0d9cca881d159ee4f9cf59c06ee7e415c582f9930251f88c4bf",
+    "sources/cut4288/task6_down_rank1.py": "a5431ccd367d82a965b9a1a800ec24d9fec63280ef6d03e8cab3b005f98d1185",
+    "sources/cut4288/task6_down_rank1_helper.py": "b8644b83aad54fbcccbf4deabec42acb3df2847729c373de34d00070d8f32c3b",
+    "sources/cut4288/task6_down_rank2.py": "de3dca7346630af61fc24fbf3d8ee3d1faa22eaa3dbde6c8efb94e053b125090",
+    "sources/cut4288/task6_down_rank2_helper.py": "d355dcb39fa857e200ec672dfbb59b4f24ea822105f15ed4756eaea7abe589c5",
+    "sources/cut4288/task6_down_reuse112_helper.py": "2896ab499ba04f660c0af4eba6328d8f0f1550299c22a71efc56907adfea7309",
+    "sources/cut4288/task6_down_reuse112_rank1.py": "a69890f1c5dab70628defd756c1f3028eefb7158a8cc73f9fc8483fffe97b688",
+    "sources/cut4288/task6_down_reuse112_rank2.py": "5cca17b24fcc3511c995f32ad5e1c13e585584e6cff41a0b236eba9e6745f92d",
+    "sources/cut4288/task6_down_serial_rank1.py": "42c1765feef9b01b9dc2f460883938783e9173c308ab1a31cc43ca1d5f54dd02",
+    "sources/cut4288/task6_down_serial_rank1_helper.py": "fd2288bd5ea7f5ded2d03395f730316766e4aa8b340d23c23d0641699b92500f",
+    "sources/cut4288/task6_down_serial_rank2.py": "b5b7b29a89cecac01ab627dd25bc8aca1f9e2c8fc3217edb920b99d8c6f20a4c",
+    "sources/cut4288/decode_remaining_rank2_helper.py": "8999d0d16453a719ee22c4261bef88361fe40bb92088e15664a9488f2bd5b83e",
+    "sources/cut4288/decode_streamk_rank1.py": "248b034139f9bc09de2ec5212af04bb760948cd186d8c7da6e71a1c05522b090",
+    "sources/cut4288/decode_streamk_rank1_helper.py": "1a4db30424719c13b510a2c6abc83107e2e4e4845d071e04e722fe8bde51b16e",
+    "sources/cut4288/decode_streamk_rank2.py": "70693c2838cbf1ee414c6b8d7ee06d60d0c48dfd8e4ff257491db646f8689923",
+    "sources/cut4288/decode_streamk_rank2_helper.py": "39d9c536e792abe0ba58486dfa6eb365f97ec8d00a467555c64331f0610194fc",
+    "sources/cut4288/graph_decode_rank1.py": "ffa30e9c60460f8351cf96fc002fc0afd80a84e2fe16b0d82b3ec5053ef955b3",
+    "sources/cut4288/graph_decode_rank1_helper.py": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+    "sources/cut4288/graph_decode_rank2.py": "7754c33c62fbc30ece66249c54c87f2415843f25c3230a2acf66e8190fdcc7b3",
+    "sources/cut4288/graph_decode_rank2_helper.py": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+    "sources/cut4288/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "sources/cut4288/problem.py": "47bb0bf89e584aa3b2631b9acedc51c1f64995d7256a14568c00b1601f280aa7",
+    "sources/cut4288/stack_table.py": "dd4f82d15c99f2efee19cba2c19056b49abbd7f26da658cd970aebcd0d1e8af3",
+    "sources/cut4288/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "sources/cut4288/sweep_abi_helper.py": "4f8d9119da36480e376501dc279a1a36ca2531c29fef38f58ba1eef15365981d",
+    "sources/cut4288/sweep_abi_table.py": "ef61a46dca6e315614148ca3e3cac8b3c27b16d767adc2497415335f92feb9cd",
+    "sources/cut4288/sweep_down6.py": "3146266f3e41ddebd4bcd87127ba570dac5dcce1ac1458c9f1e937a47ebc7f11",
+    "sources/cut4288/sweep_graph.py": "7b17a9419888f0608d8139c5fd147124a285f7ed0ed95ffa81efafab1a9b8ecc",
+    "sources/cut4288/sweep_large.py": "0ae347a801f902ba8c446b708283ca6c621680e8b1ddecd79ce2a1e4e178f55c",
+    "sources/cut4288/sweep_remaining.py": "ba7b2a9501532f4183bd383da6dbff7cc3c9f1b91bebebbaea0e15bb61859cbd",
+    "sources/cut4288/sweep_small.py": "1bd4b6d58e013b887fa782c8d4e2bd81bfe68e4700aa44ef96ac77edb90cf927",
+    "sources/cut4288/sweep_smoke_bw.py": "2444ed0d28fbac9ef4f121fb515d6373a121a99e60c28df3c953f7d5a6c98af9",
+    "sources/cut4288/sweep_smoke_mma.py": "157a8670fb1923aebed8b4ee716405546953bbb8a6f7a570559b20ec6bcfa3bc",
+    "sources/cut4288/sweep_up6.py": "d1311afa1f5d2d18e8f9dc9c93c0efb0c5b0757ec3454a908db3fa12f0a0fc97",
+    "sources/cut4288/sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "sources/cut4288/sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "sources/cut4288/sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "sources/cut4288/sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "sources/cut4288/sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "sources/cut4288/task3_gemm_prefill_helper0.py": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+    "sources/cut4288/task4_full_v2_table.py": "d3dc53a08bedb2250b7fb3fb54dadbdf4dbc65f5ac9981ddd746d69abdf4df11",
+    "sources/cut4288/task4_graph_confirmed_table.py": "1ed78f226d01cb4a3e01615f60fe1cb137697ab37c11c7f478764461a16868f5",
+    "sources/cut4288/task4_graph_table.py": "664c787baac25104cf7fbd8326664b84d4eca87f3196411244f9812082c39541",
+    "sources/cut4288/task4_missing_v2_table.py": "fbf6dd0dcaba64e66823c1b48600310ef0a1dbae54978351994acaca2b2dfe1c",
+    "sources/cut4288/task4_pattern0_v2_table.py": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+    "sources/cut4288/task4_pattern10_table.py": "80f80c05f46753c04ae4694eb42793b4461fafdb92957df0133f979a9cde912f",
+    "sources/cut4288/task4_pattern11_v2_table.py": "d3e3d2c7b2503193cba3c34ff3e63deb98ac516106172cc0a63338bdb7f11635",
+    "sources/cut4288/task4_pattern12_v2_table.py": "7c08a76ace67827a6510fb327fcb6e73eb4d2ee1be202ca3f01e62ce40616f26",
+    "sources/cut4288/task4_pattern13_v2_table.py": "0f0218256604548c9037e99cb2a8229a475fd42e5950c1dcfd2cd16b19650e50",
+    "sources/cut4288/task4_pattern1_table.py": "a9990f2c6691efa461a8a8ee6b1d6a20c522cd7a3e3f4cb5b6c323a3d9b3ca11",
+    "sources/cut4288/task4_pattern2_table.py": "605e0589885b711794530f42d3e2dac2a7f84c4e511de259eff0ef1d2196c83c",
+    "sources/cut4288/task4_pattern3_table.py": "5ac015858756655f3b96280c9ab39a71b78303fbe7f1b9c0205db979d88214f9",
+    "sources/cut4288/task4_pattern4_table.py": "3c859420bb29b7481bf88fb0b9fb50c0078297094e3f32cfd9ae83fe596e3869",
+    "sources/cut4288/task4_pattern6_table.py": "0e93a1fb7e0f96acd9eafcc42c5d20eca492ae16e9317e85a42b72f8868486b0",
+    "sources/cut4288/task4_pattern7_table.py": "1ed78f226d01cb4a3e01615f60fe1cb137697ab37c11c7f478764461a16868f5",
+    "sources/cut4288/task4_pattern8_table.py": "dd4f82d15c99f2efee19cba2c19056b49abbd7f26da658cd970aebcd0d1e8af3",
+    "sources/cut4288/task4_pattern9_table.py": "d0e3640e875a864ba9ae3a5315c4ac8f7522a2e4363951f05dafa387b0ab206e",
+    "sources/cut4288/task4_selected_table.py": "7f7ec8b506daf9e1c04be3bf00d939ab1a54f2d4f5b86864e89d7c58f3bb5420",
+    "sources/cut4288/task4_selected_v2_table.py": "905dd12d5c396e923744f06a5295a739b12be89307768005f700dd502f92cf77",
+    "sources/cut4288/task6_down_alternate_rank1.py": "1354295a6d9734dc18afda5dd16bc3ccf8a3c828f898caa98922b71ac13926f5",
+    "sources/cut4288/task6_down_alternate_rank1_helper.py": "6be4ecd33bd64d79dc5c965a7eea6847b105f3c4731c9e55e44a4b5916ddc025",
+    "sources/cut4288/task6_down_alternate_rank2.py": "dce43e529ca42b7a0cdc02c4510f89547120d935b6bafa35f0ab44293ea6cdcf",
+    "sources/cut4288/task6_down_alternate_rank2_helper.py": "b295decd5f6a52dfc413c89abb0a0dd784595200f15f2949d15c371ace4bfc38",
+    "sources/cut4288/task6_down_large_rank1.py": "4601f1c04b49d3fd06863b83646dd69fbfe1c3ef6c306ddaa4378176501edd18",
+    "sources/cut4288/task6_down_large_rank1_helper.py": "bf63fe518af6b8ad100f87560b0663792100379957c1995b7862bb78c66a8c41",
+    "sources/cut4288/task6_down_large_rank2.py": "48ada34508e0639a727537ceb2212e20e8ce868ff68a4e84c40caecaec0586af",
+    "sources/s24d62f6d09f5/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "sources/s24d62f6d09f5/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "sources/s24d62f6d09f5/graph_decode_rank1_helper.py": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+    "sources/s24d62f6d09f5/graph_decode_rank2_helper.py": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+    "sources/s24d62f6d09f5/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "sources/s24d62f6d09f5/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "sources/s24d62f6d09f5/sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "sources/s24d62f6d09f5/sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "sources/s24d62f6d09f5/sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "sources/s24d62f6d09f5/sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "sources/s24d62f6d09f5/sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "sources/s24d62f6d09f5/task3_gemm_prefill_helper0.py": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+    "sources/s24d62f6d09f5/task6_down_large_rank1_helper.py": "bf63fe518af6b8ad100f87560b0663792100379957c1995b7862bb78c66a8c41",
+    "sources/s24d62f6d09f5/task6_down_large_rank2_helper.py": "0cac3e539790953b6530239511c06f2370494ec081b65aae4250d357cf8b6bf4",
+    "sources/s24d62f6d09f5/task6_down_large_table.py": "24d62f6d09f557854dd54283c2c9749f75f9e06fb79f747549fff70986f5398f",
+    "sources/s2c57a7081b21/best_table.py": "2c57a7081b215714035fe52b194bf1af94b3574f28fa20a0c6db13385d55a19b",
+    "sources/s2c57a7081b21/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "sources/s2c57a7081b21/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "sources/s2c57a7081b21/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "sources/s2c57a7081b21/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "sources/s41657c84722c/task7_selected_41657c84722c0a5b.py": "41657c84722c0a5b7c57f3449697294f1366294e243de2279c0b1f4666f64b86",
+    "sources/s5b70b1248582/task3_lm_head_helper0.py": "20ae610e8e6b36bc6a1280181303c1ee52678da4f362dc83c417fd075d0013bb",
+    "sources/s5b70b1248582/task3_lm_head_table.py": "5b70b124858244c01b51b44279b27f9462581c5206e5cefdd59c81fe30cf155b",
+    "sources/s664c787baac2/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "sources/s664c787baac2/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "sources/s664c787baac2/graph_decode_rank1_helper.py": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+    "sources/s664c787baac2/graph_decode_rank2_helper.py": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+    "sources/s664c787baac2/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "sources/s664c787baac2/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "sources/s664c787baac2/sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "sources/s664c787baac2/sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "sources/s664c787baac2/sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "sources/s664c787baac2/sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "sources/s664c787baac2/sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "sources/s664c787baac2/task4_graph_table.py": "664c787baac25104cf7fbd8326664b84d4eca87f3196411244f9812082c39541",
+    "sources/s75ac6172f28c/down64_b_s4.py": "75ac6172f28c0f8b87ba65458092ba8bb1480b6d5ff08ece0ec9ebd267fb4639",
+    "sources/s75ac6172f28c/helper.py": "86317d8c341a226be4b45388f30998eab925e1157ef4c26bf1aa0c82b462e420",
+    "sources/s9adf482b321c/helper.py": "afcb1865624a0af1a5f0bed317308fdffe176a7e621a55b1ad47cf27804dd7da",
+    "sources/s9adf482b321c/up64layout_c2hint_s1.py": "9adf482b321c37a4187cdb9b69c4b423742b9df732a289024848be8db2cf5ab9",
+    "sources/sa69890f1c5da/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "sources/sa69890f1c5da/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "sources/sa69890f1c5da/graph_decode_rank1_helper.py": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+    "sources/sa69890f1c5da/graph_decode_rank2_helper.py": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+    "sources/sa69890f1c5da/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "sources/sa69890f1c5da/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "sources/sa69890f1c5da/sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "sources/sa69890f1c5da/sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "sources/sa69890f1c5da/sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "sources/sa69890f1c5da/sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "sources/sa69890f1c5da/sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "sources/sa69890f1c5da/task3_gemm_prefill_helper0.py": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+    "sources/sa69890f1c5da/task6_down_reuse112_helper.py": "2896ab499ba04f660c0af4eba6328d8f0f1550299c22a71efc56907adfea7309",
+    "sources/sa69890f1c5da/task6_down_reuse112_rank1.py": "a69890f1c5dab70628defd756c1f3028eefb7158a8cc73f9fc8483fffe97b688",
+    "sources/sb4105f2f95f4/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "sources/sb4105f2f95f4/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "sources/sb4105f2f95f4/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "sources/sb4105f2f95f4/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "sources/sb4105f2f95f4/sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "sources/sb4105f2f95f4/sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "sources/sb4105f2f95f4/sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "sources/sb4105f2f95f4/sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "sources/sb4105f2f95f4/sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "sources/sb4105f2f95f4/sweep_winners_table.py": "b4105f2f95f49deeeca126044797dc865820bba2bab88ad3c2610f35e6e17244",
+    "sources/sb945d3b18ffc/task7_selected_b945d3b18ffc353b.py": "b945d3b18ffc353b081016be84cd9882be506c490bbcd864bf9d8d2a1680fb7f",
+    "sources/sd3dc53a08bed/cutlass_table.py": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+    "sources/sd3dc53a08bed/cutlass_up128.py": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+    "sources/sd3dc53a08bed/graph_decode_rank1_helper.py": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+    "sources/sd3dc53a08bed/graph_decode_rank2_helper.py": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+    "sources/sd3dc53a08bed/lt_table.py": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+    "sources/sd3dc53a08bed/stream_table.py": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+    "sources/sd3dc53a08bed/sweep_winners_helper0.py": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+    "sources/sd3dc53a08bed/sweep_winners_helper1.py": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+    "sources/sd3dc53a08bed/sweep_winners_helper2.py": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+    "sources/sd3dc53a08bed/sweep_winners_helper3.py": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+    "sources/sd3dc53a08bed/sweep_winners_helper4.py": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+    "sources/sd3dc53a08bed/task3_gemm_prefill_helper0.py": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+    "sources/sd3dc53a08bed/task4_full_v2_table.py": "d3dc53a08bedb2250b7fb3fb54dadbdf4dbc65f5ac9981ddd746d69abdf4df11",
+    "sources/sda4b90fb57fc/task7_selected_da4b90fb57fcb638.py": "da4b90fb57fcb638d8e8d2f8e25635bb27e8d4b7140a62775a669e52bfe2a368",
+    "sources/sf7bf281b97e5/graph_lm_rank1_helper.py": "4201b540d50be02d0ee1913bcd7904b58c58bcd7821161ec68ecb0e1f8135c8a",
+    "sources/sf7bf281b97e5/graph_lm_rank2_helper.py": "92a9f48e152cc3c4253d5b1eadf0af3b2ed9243e370a4622e9ec5e64dfdc9043",
+    "sources/sf7bf281b97e5/task4_lm_table.py": "f7bf281b97e52e019faa4384aa4fa01e3b3e8d72293f56780bb53d0c0e021a3c"
+  },
+  "manifest_sha256": "b83417245c010292e3d55536e8c9fdc6fd35a19294bb1c3ce7aa48cd04ccbef8",
+  "source_check_job": "20261101-123553-codex-fusion-d7d0",
+  "source_check_result_sha256": "32fdf92a14a579b0acc06fe9f1cb18f202a6a56dabe5d641e9c85dc0845e0a0f",
+  "actual_policy_result_sha256": "2236680fcf4c202d28860e28ec32a2667547f43641e7b319eac50679b95a5555",
+  "actual_policy_script_sha256": "8dc91f29c7ce268912d7c4b84aa3654aab52c9aa67c0046cbf2994a2c23f8d94",
+  "native_control_original_contract_misses": 28,
+  "selection_rule": "All candidates pass unchanged original checks; both independent actual-caller seed paired95 CI lower bounds >1; maximize minimum seed absolute saving; otherwise retain V6. Independent selected confirmation required. Retain V6 at any key not independently confirmed; never add or swap a route using held-out data.",
+  "scope": "Actual unchanged V6 caller timing controls; native True/True fallback original-FP32-contract misses are diagnostic only, never candidate passes. Fixed-FP32 screen archived separately. New kernels retain BF16 operands/output and FP32 sums/partials.",
+  "pass": true,
+  "performance_pruning": [
+    {
+      "job": "20261101-150629-codex-fusion-4e5f",
+      "prior_plan_sha256": "0cf4b3dcd0352a37860d32455fc47d1feb221c65feb5f92219672ef12afb856b",
+      "evidence": "agents/v7/attempts/actual-0cf4b3dcd035/actual-confirmation.json",
+      "evidence_sha256": "d31005ae69562ce56905a70916d79c06d1cf4f4df9d47be339f2f3b27f751a7e",
+      "changes": [
+        {
+          "key": [
+            1,
+            6144,
+            4096
+          ],
+          "previous": "sb4105f2f95f4",
+          "reason": "Held-out actual-caller lower95 CI did not exceed1 in every seed; retain unchanged V6."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+"""SM80 mma.sync + cp.async CUTLASS tiles, fp32 parallel split-K and Stream-K.
+
+TRT-LLM's 3rdparty/cutlass directory is absent in this checkout; use the installed
+FlashInfer vendored CUTLASS headers instead (read-only).
+"""
+import json
+from pathlib import Path
+from statistics import median
+
+import torch
+import torch.nn.functional as F
+
+
+def _linear(x, w):
+    # Capture the fp32 reduction contract, then restore the worker's setting.
+    previous = (torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction,
+                torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction_split_k)
+    try:
+        torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction = (False, True)
+        return F.linear(x, w)
+    finally:
+        torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction = previous
+
+
+def _reference_terms(x, w):
+    previous = torch.backends.cuda.matmul.allow_tf32
+    try:
+        torch.backends.cuda.matmul.allow_tf32 = False
+        xf, wf = x.float(), w.float()
+        return xf @ wf.T, xf.abs() @ wf.abs().T
+    finally:
+        torch.backends.cuda.matmul.allow_tf32 = previous
+from kbench.cuda import load
+
+CUTLASS = "/mnt/drive2/trtllm-venv/lib/python3.12/site-packages/flashinfer/data/cutlass/include"
+TILES = [(128,128,32,32,64,4)]
+CPP = r"""
+#include <torch/extension.h>
+void execute(torch::Tensor x, torch::Tensor w, torch::Tensor y, torch::Tensor workspace, int id, int split);
+"""
+CUDA = r"""
+#include <torch/extension.h>
+#include <ATen/cuda/CUDAContext.h>
+#include "cutlass/cutlass.h"
+#include "cutlass/gemm/device/gemm.h"
+#include "cutlass/gemm/device/gemm_splitk_parallel.h"
+#include "cutlass/gemm/device/gemm_universal.h"
+#include "cutlass/gemm/threadblock/threadblock_swizzle_streamk.h"
+#include "cutlass/epilogue/thread/linear_combination.h"
+
+namespace {
+using E = cutlass::bfloat16_t;
+using R = cutlass::layout::RowMajor;
+using C = cutlass::layout::ColumnMajor;
+using Ep = cutlass::epilogue::thread::LinearCombination<E,8,float,float>;
+template<int M,int N,int K,int WM,int WN,int S, bool Stream=false>
+void launch(torch::Tensor x, torch::Tensor w, torch::Tensor y, torch::Tensor workspace, int split) {
+  using TB = cutlass::gemm::GemmShape<M,N,K>;
+  using Warp = cutlass::gemm::GemmShape<WM,WN,K>;
+  using Inst = cutlass::gemm::GemmShape<16,8,16>;
+  auto a = (E*)x.data_ptr(); auto b = (E*)w.data_ptr(); auto out = (E*)y.data_ptr();
+  int m=x.size(0), n=w.size(0), k=x.size(1);
+  cutlass::Status status;
+  if constexpr(Stream) {
+    using G = cutlass::gemm::device::GemmUniversal<E,R,E,C,E,R,float,
+      cutlass::arch::OpClassTensorOp,cutlass::arch::Sm80,TB,Warp,Inst,Ep,
+      cutlass::gemm::threadblock::ThreadblockSwizzleStreamK,S,8,8>;
+    typename G::Arguments args(cutlass::gemm::GemmUniversalMode::kGemm,
+      {m,n,k}, 1, {1.f,0.f}, a,b,out,out,0,0,0,0,k,k,n,n);
+    TORCH_CHECK(G::get_workspace_size(args)<=workspace.numel(),"workspace too small");
+    G g; status=g(args,workspace.data_ptr(),at::cuda::getCurrentCUDAStream());
+  } else if(split==1) {
+    using G = cutlass::gemm::device::Gemm<E,R,E,C,E,R,float,
+      cutlass::arch::OpClassTensorOp,cutlass::arch::Sm80,TB,Warp,Inst,Ep,
+      cutlass::gemm::threadblock::GemmIdentityThreadblockSwizzle<>,S,8,8>;
+    typename G::Arguments args({m,n,k},{a,k},{b,k},{out,n},{out,n},{1.f,0.f});
+    G g; status=g(args,nullptr,at::cuda::getCurrentCUDAStream());
+  } else {
+    using G = cutlass::gemm::device::GemmSplitKParallel<E,R,E,C,E,R,float,
+      cutlass::arch::OpClassTensorOp,cutlass::arch::Sm80,TB,Warp,Inst,Ep,
+      cutlass::epilogue::thread::Convert<float,8,float>,
+      cutlass::reduction::thread::ReduceAdd<float,float,8>,
+      cutlass::gemm::threadblock::GemmSplitKHorizontalThreadblockSwizzle,S,8,8>;
+    typename G::Arguments args({m,n,k},{a,k},{b,k},{out,n},{out,n},{1.f,0.f},split);
+    TORCH_CHECK(G::get_workspace_size(args)<=workspace.numel(),"workspace too small");
+    G g; status=g(args,workspace.data_ptr(),at::cuda::getCurrentCUDAStream());
+  }
+  TORCH_CHECK(status==cutlass::Status::kSuccess,"CUTLASS status ",int(status));
+}
+}
+void execute(torch::Tensor x, torch::Tensor w, torch::Tensor y, torch::Tensor workspace, int id, int split) {
+  switch(id) {
+CASES
+  default: TORCH_CHECK(false,"unknown tile");
+  }
+}
+"""
+cases = []
+for i, tile in enumerate(TILES):
+    params = ",".join(map(str,tile))
+    cases.append(f"case {i}: launch<{params}>(x,w,y,workspace,split); break;")
+    cases.append(f"case {i+len(TILES)}: launch<{params},true>(x,w,y,workspace,split); break;")
+_ext = load("gemm_cutlass", CUDA.replace("CASES", "\n".join(cases)), CPP, ["execute"],
+            extra_cuda_cflags=[f"-I{CUTLASS}", "--expt-relaxed-constexpr"])
+_plans = {}
+_workspace = None
+
+
+def kernel_fn(inputs):
+    x, w = inputs["x"], inputs["w"]
+    key = (x.shape[0], w.shape[0], x.shape[1])
+    plan = _plans.get(key)
+    if plan is None:
+        return _linear(x, w)
+    out = torch.empty((x.shape[0], w.shape[0]), device=x.device, dtype=x.dtype)
+    _ext.execute(x, w, out, _workspace, *plan)
+    return out
+
+
+_plans = {(128,21504,4096): [0,1]}
+
+
+def prepare(state):
+    global _workspace
+    _workspace = torch.empty(1, dtype=torch.uint8, device="cuda")
+    if torch.cuda.get_device_capability() != (12,0):
+        _plans.clear()
