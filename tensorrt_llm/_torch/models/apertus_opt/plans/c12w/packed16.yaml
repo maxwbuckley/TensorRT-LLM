@@ -1,0 +1,15 @@
+# Engine config of the measured v9 packed16 arm (ApertusBench configs/stack_v8.yaml).
+# Use with TRTLLM_APERTUS_OPT=c12w_packed16 (includes v8mixed) and
+# TRTLLM_APERTUS_C12W_ARCHIVE=<archive>. All 129 BF16 projections are released
+# after load, before TRT-LLM sizes the KV pool (~106k tokens measured).
+max_batch_size: 128
+max_num_tokens: 8192
+max_seq_len: 9216
+attn_backend: TRTLLM
+disable_overlap_scheduler: false
+cuda_graph_config:
+  enable_padding: true
+  max_batch_size: 128
+kv_cache_config:
+  free_gpu_memory_fraction: 0.90
+  enable_block_reuse: false

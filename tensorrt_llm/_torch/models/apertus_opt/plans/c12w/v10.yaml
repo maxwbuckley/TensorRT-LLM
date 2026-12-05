@@ -1,0 +1,22 @@
+# EXPERIMENTAL. Engine config of the measured v10 R15z arm (ApertusBench
+# agents/task11/serving_fair.py: configs/stack_v8.yaml plus
+# kv_cache host_cache_size=0). Use with TRTLLM_APERTUS_OPT=c12w_v10 and
+# TRTLLM_APERTUS_C12W_ARCHIVE=<archive>.
+#
+# host_cache_size: 0 is required: the kv12 t16 copy R15z used has no host-tier
+# support and raises if the KV manager has a tier below GPU. With no host tier
+# the replay guard (c12w_sched_guard_t18, included) prevents the V2 scheduler's
+# recompute deadlock. Block reuse must stay off (kv12 rejects it); the dense
+# layout needs KVCacheManagerV2 (the default) and 32-token blocks (default).
+max_batch_size: 128
+max_num_tokens: 8192
+max_seq_len: 9216
+attn_backend: TRTLLM
+disable_overlap_scheduler: false
+cuda_graph_config:
+  enable_padding: true
+  max_batch_size: 128
+kv_cache_config:
+  free_gpu_memory_fraction: 0.90
+  enable_block_reuse: false
+  host_cache_size: 0

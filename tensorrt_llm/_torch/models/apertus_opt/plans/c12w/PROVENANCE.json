@@ -1,0 +1,1058 @@
+{
+ "c12w/archive.py": {
+  "modified": true,
+  "source_path": "agents/c12w/archive.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "63fe962a4c7e0327e2106ece4296279e9374d1468d99c73ba0f2e721907931fb",
+  "vendored_sha256": "806dfacfd0bf1f8d111a937a106385d63e9a552fbbc283b02f873e00c49bb917",
+  "why": "Header prepended only."
+ },
+ "c12w/arena.py": {
+  "modified": true,
+  "source_path": "agents/task10/arena.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "0fd6c58491a989100095db28b52419566d8b282be19affc6f195595560038a1c",
+  "vendored_sha256": "d6ddf0ca3a6e6a0cdb44dd6b5c0d4edaca599d1a1dcaa8cf79a1ac1b456fb5bd",
+  "why": "Header prepended only."
+ },
+ "c12w/check_archive.py": {
+  "modified": true,
+  "source_path": "agents/c12w/check_archive.py",
+  "source_ref": "origin/agent/codex-sweep@5d0fbbd564a8bf068c0e4976fd289228daf0d3ff",
+  "source_sha256": "8810d64b3da4c59bd07549908ef05f3a10d3e0e6dbb034f088e9b9f66462477e",
+  "vendored_sha256": "32c0a776fd521f8c1999e12f9ea66f40e433e4d2cdaec25f3cef08cb504f8ceb",
+  "why": "Import/codec paths; archive/model/report/layer subset as arguments."
+ },
+ "c12w/cuda_backend.py": {
+  "modified": true,
+  "source_path": "agents/c12w/cuda_backend.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "76f4c5628a0887d625e1dbffd6b6a04e0c43d8a297768c7b0fb969ec65d03834",
+  "vendored_sha256": "820e761e26dc845bb6bb42c692f1476ce3241014084dd9efc662899da1feea11",
+  "why": "Kernel location constant -> paths.KERNELS_DIR."
+ },
+ "c12w/guard17_t18.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor_guard_t18/_guard17.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "ff198e0ee0d4e176bbaeb08d6e65881cc3b3dede9330970b6b676c4d340ecf3c",
+  "vendored_sha256": "3cb47c91ce06dbf4f713132484a3298340aa9fe5eee2c9ddd9c7037f2d064f46",
+  "why": "Header prepended only."
+ },
+ "c12w/mixed_short_native.py": {
+  "modified": true,
+  "source_path": "agents/task9/mixed_short_native.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "77892143c79b6079b68ed10ae6964320dcd58262ededf100fdd4fe32afd0b83e",
+  "vendored_sha256": "0cad68993d604779e2245d6753b53ff5e2574061ed5b4b3eb7e7f822180e66d9",
+  "why": "Import paths. c12w_v10 uses only claims(); install() (v8mixed path) is not called by this area."
+ },
+ "c12w/pack_model.py": {
+  "modified": true,
+  "source_path": "agents/c12w/pack_model.py",
+  "source_ref": "origin/agent/codex-sweep@5d0fbbd564a8bf068c0e4976fd289228daf0d3ff",
+  "source_sha256": "f314b26346e480898aaa8ed3f1146791a16416a5d7da55b5ed7cabfa3ec84c49",
+  "vendored_sha256": "15fe4d4071b3fe7f48ecfc0f0eca1d5125142730862836592fbf32ead4cc1849",
+  "why": "Codec location -> vendored decode_c12w_mma (byte-identical codec_*.py); default model path. The c12w_pack CLI sets MODEL/codec like the original __main__ did."
+ },
+ "c12w/prefill.py": {
+  "modified": true,
+  "source_path": "agents/c12w/prefill.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "b39a02349b294614997b094d25e4e6308ff14eeb2ea2d1788387a33ddcc63f23",
+  "vendored_sha256": "c944631087caec8d9c9b416b16af76c8a9f595adf571da649b59c321851fd426",
+  "why": "Import path."
+ },
+ "c12w/replacement.py": {
+  "modified": true,
+  "source_path": "agents/c12w/replacement.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "fcebdf4aab6e074610a36b205b499dde37d3a338732d5ba8553faf8151cfea01",
+  "vendored_sha256": "8ad9f1a680ac4f273b47f45b70c00d504e1a97b3abff6f96a72b16baa2b2c6eb",
+  "why": "Header prepended only."
+ },
+ "c12w/short_linear_native.py": {
+  "modified": true,
+  "source_path": "agents/task9/short_linear_native.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "01723c630ea88f6c3459307027b14c00a4b6dfe79843cc02a1c067185821249e",
+  "vendored_sha256": "f23891a9b49ec2ae0e8317868fa268db7d4d0fe62c4d01156bd7028afc01e639",
+  "why": "Import path. Used by c12w_v10 via kv12_v9.runtime.install_linear (claims from mixed_short_native)."
+ },
+ "c12w/trt_adapter.py": {
+  "modified": true,
+  "source_path": "agents/c12w/trt_adapter.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "2b9da970792bd6cd11df6fb1ca33ab77b01fc191c5bea08fef71dd3609aab3a5",
+  "vendored_sha256": "3445a204c5c11aad19b494222c8ebe24fab6e2b79bea93e7acad530dce33fcf1",
+  "why": "Only eligible_model() is used; load_plan/install need ApertusBench job receipts (unused, kept verbatim)."
+ },
+ "c12w/v10_pipeline.py": {
+  "modified": true,
+  "source_path": "agents/task11/pipeline.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "7c750f9800e03f660af9254b882e14f545aa4e7887e106b413c5620ab7fe021f",
+  "vendored_sha256": "2fa45b8820033f3b03fdca150c89fbab438ae692abb42b4c764d6cb0ecf47c8d",
+  "why": "Header prepended only."
+ },
+ "c12w/v10_pipeline_cached.py": {
+  "modified": true,
+  "source_path": "agents/task11/pipeline_cached.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "94806a2cfa747845ef4423b12fb0027990c7a69decb74b9bdd6b3f08e9a60966",
+  "vendored_sha256": "7a8af1614e76823e417db6e187200d5cc5384730df1ccfd42912ca6df0c99102",
+  "why": "Import path."
+ },
+ "c12w/v10_pipeline_island.py": {
+  "modified": true,
+  "source_path": "agents/task11/pipeline_island.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "5baca510dc15f5b9d5ee83445c9a817a4af33cdb2e3d659d8ac0c059fcdbd07d",
+  "vendored_sha256": "7eb846b60d21cbe810d7b67a2a5b8e29bb8fb7666883deb0560539ecb29759c0",
+  "why": "Imports; unpack-island-cpu.json lives in plans/c12w; unpack_island kernel loaded by file path."
+ },
+ "c12w/v10_pipeline_island_nozero.py": {
+  "modified": true,
+  "source_path": "agents/task11/pipeline_island_nozero.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "b9ff289dc387ec2cf71bacec6d843564bc9905762af1e97ed344a2d0de5a3183",
+  "vendored_sha256": "c90215fe47853f43bc988eda08268c281d2efdf84fe96b053d9cd35db590f36a",
+  "why": "Imports; unpack_island kernel loaded by file path."
+ },
+ "c12w/v10_pipeline_two.py": {
+  "modified": true,
+  "source_path": "agents/task11/pipeline_two.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "02f6bfc7cb530b97232e6309f487374a824cc80714aa33fc4bcb21cf02393011",
+  "vendored_sha256": "98d433e0fde33363d3a72388a13bdaefb8129af306baba111cc453a07cfdf609",
+  "why": "Import path."
+ },
+ "c12w/v10_stack.py": {
+  "modified": true,
+  "source_path": "agents/task11/stack.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "4b82ec5acbadd984b9bb626f531cea4ac52b44cfc38d85e8494cd16238e1d2d8",
+  "vendored_sha256": "469a17e4928755e4d1496dad96ba6e4fdfeb2a28da73632d1a61e410fb4af920",
+  "why": "Imports: the classes R15z installed through mock.patch (SmallArena, flattened Routes, NoZeroTwoAhead) are imported directly; archive root from TRTLLM_APERTUS_C12W_ARCHIVE."
+ },
+ "c12w/v9_stack.py": {
+  "modified": true,
+  "source_path": "agents/task10/stack.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a4997fdb3bacc6fe3c485b26d871a73b2e2f134b31963326058ccd10505d9882",
+  "vendored_sha256": "10d36dbbf8c7e9aac480bd85def4d83d76539adb341ad77fb347a281ca2c3e04",
+  "why": "Imports/paths; qualification() checks vendored pins instead of the kbench job 7dbf receipt; archive root from TRTLLM_APERTUS_C12W_ARCHIVE; R30 loaded by file path."
+ },
+ "c12w/verify_mma_archive.py": {
+  "modified": true,
+  "source_path": "agents/c12w/verify_mma_archive.py",
+  "source_ref": "origin/agent/codex-sweep@5d0fbbd564a8bf068c0e4976fd289228daf0d3ff",
+  "source_sha256": "ed492ff29be7321638df938d728dd2e16cf23113fe25f571401fe3e1f0a08ae3",
+  "vendored_sha256": "a0c7bb7db22a937c4d9b396a2b5a6adb29f197b4680db8e30c520ecab3c5fe3d",
+  "why": "Codec location; archive root/report path/tensor subset as arguments (no fixed /mnt or repo paths)."
+ },
+ "c12w/workspace_alias.py": {
+  "modified": true,
+  "source_path": "agents/task10/workspace_alias.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "68722398dd0e0904c255ba86ff387dbc7ddb6ed4b279b1aa411648e4d19ad522",
+  "vendored_sha256": "2a533f7d3f69240d4c210c9fcd3c2bcc2bd1dc5e07d11c5f84be45e7622ce50d",
+  "why": "Header prepended only."
+ },
+ "inject/c12w_kv12_t16.py": {
+  "modified": true,
+  "source_path": "agents/task11/kv12.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "77145eaaea211ebb784910818e179324ea0ab0759f837332d406b5e8d170c2ed",
+  "vendored_sha256": "330c2ca82d5c37e3dce92d30b7887400bd7eefc169883a4cd7a233f7abe7dc2d",
+  "why": "Kernel/calibration locations; APERTUS_INJECT reads -> apertus_opt.requested_entries(). Same patches, kernels and dense layout as R15z (CF agents/task11/kv12.py, t16, no host tier). sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "inject/c12w_sched_guard_t18.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor_guard_t18/sched_guard.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "8fb6940a88c1c68d11836dd2daea104177f726d7964e5beae47725e267fd4050",
+  "vendored_sha256": "0b9a96d6ddafbe79f8d5493f49582070874ab7af096bae9d81a1a762c524d85e",
+  "why": "Import path (helper lives in apertus_opt/c12w)."
+ },
+ "kernels/c12w/decode_c12w_mma/codec.py": {
+  "modified": false,
+  "source_path": "kbench/problems/decode_c12w_mma/codec.py",
+  "source_ref": "origin/agent/codex-sweep@5d0fbbd564a8bf068c0e4976fd289228daf0d3ff",
+  "source_sha256": "16675d88b1c88181290e070fd75599c1b31c5b99f1cdbdc9f86e1a0293805823",
+  "vendored_sha256": "16675d88b1c88181290e070fd75599c1b31c5b99f1cdbdc9f86e1a0293805823",
+  "why": "Byte-identical: archive manifests pin codec_sha256/row_codec_sha256/parent_codec_sha256."
+ },
+ "kernels/c12w/decode_c12w_mma/codec_mma.py": {
+  "modified": false,
+  "source_path": "kbench/problems/decode_c12w_mma/codec_mma.py",
+  "source_ref": "origin/agent/codex-sweep@5d0fbbd564a8bf068c0e4976fd289228daf0d3ff",
+  "source_sha256": "3f6155acaeaf265ebf96fa36636489ad8011323bc5e67d1d9dc05153f73d58b8",
+  "vendored_sha256": "3f6155acaeaf265ebf96fa36636489ad8011323bc5e67d1d9dc05153f73d58b8",
+  "why": "Byte-identical: archive manifests pin codec_sha256/row_codec_sha256/parent_codec_sha256."
+ },
+ "kernels/c12w/decode_c12w_mma/codec_rows.py": {
+  "modified": false,
+  "source_path": "kbench/problems/decode_c12w_mma/codec_rows.py",
+  "source_ref": "origin/agent/codex-sweep@5d0fbbd564a8bf068c0e4976fd289228daf0d3ff",
+  "source_sha256": "5d0cbf12abb25311db286ac72463ecd81e519eccfc45934d4e3bd650ebdfc726",
+  "vendored_sha256": "5d0cbf12abb25311db286ac72463ecd81e519eccfc45934d4e3bd650ebdfc726",
+  "why": "Byte-identical: archive manifests pin codec_sha256/row_codec_sha256/parent_codec_sha256."
+ },
+ "kernels/c12w/decode_c12w_mma/decode_linear.py": {
+  "modified": true,
+  "source_path": "kbench/problems/decode_c12w_mma/decode_linear.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "1db205f2c6b745041320635551caa863877b9d34714d51c2a7a93b7e75409786",
+  "vendored_sha256": "c160f702b4a01f4950802d94d0e965037ebd326da31eb7e39ad01882673eb23e",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/decode_c12w_mma/native.py": {
+  "modified": true,
+  "source_path": "kbench/problems/decode_c12w_mma/native.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a6b87808aea104abe7fb9725e73daa95fe8248d42fe1073409eb6de98036af03",
+  "vendored_sha256": "7a6f6a33b45097ec9d80619a509edde6840fddd815db609b07f60114324cc944",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/decode_c12w_mma/pack_bounded.py": {
+  "modified": true,
+  "source_path": "kbench/problems/decode_c12w_mma/pack_bounded.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "465137147207a6aa6666bb5e866226001efd6fdddd5a1f906e18a809280545ed",
+  "vendored_sha256": "71cb53bb23a590bafc88553a68931d414948282087ffbb6d5270670fbc97e797",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/decode_c12w_mma/problem.py": {
+  "modified": true,
+  "source_path": "kbench/problems/decode_c12w_mma/problem.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a7e92d651f4835a0ddf4208467076cb806bb1e01ff8534907a99c310bf1421ad",
+  "vendored_sha256": "9e4a47dcecae0d1be814c83b18826321b5ac912a8d36be0811d2d57b18d1a571",
+  "why": "Checkpoint location constant -> TRTLLM_APERTUS_C12W_MODEL (test fixture only)."
+ },
+ "kernels/c12w/decode_c12w_mma/r30.py": {
+  "modified": true,
+  "source_path": "agents/task10/r30.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc",
+  "vendored_sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+  "why": "R30 M<=16 bit-exact kernel (== kbench job 7dbf kernels/decision.py)."
+ },
+ "kernels/c12w/kv12_t16/attn_decode_kv12d/fds12d.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12d/fds12d.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "ce8855fb6abffb108c39aff23c1e857e70a31b7c2c52ab174bbb85493bb94c72",
+  "vendored_sha256": "936935e88245f3b9621801840da480af7b73f25be7769be0db98d9cdb28f284a",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/kv12_t16/qk_rope_kv12d/fused12d.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv12d/fused12d.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "fa23f21e48755f9faef7b79adc177b48f88f5f52af24127fee3a463deb35505b",
+  "vendored_sha256": "2e8675bdff8d4fcd11d06f437e46c7bf921d21b9ce2b1b5bf259fb721d352828",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/agents/task5/gapgrid_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/gapgrid_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "52e3431332dd93c9912968d89e7d41a5ffc9509010eb1dd39e6716333907db62",
+  "vendored_sha256": "9281f944aa5364a7566a03c0b074cba69040067f9e211a074dc40ef9d485b6a2",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/agents/task5/head120_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/head120_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "8998c46a516f08cacac2d135318e7309839d942fb2b7def75e8ab14bfcb476c5",
+  "vendored_sha256": "63db19ca94966e85b80195b641a46c9845fbcc08bfaffe09fa04f5e17fc10e50",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/agents/task5/inplacesmall_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/inplacesmall_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "20b6941519bc5c14593d661c77a8f17f4269700bf7c323afdf954c92a09df152",
+  "vendored_sha256": "367e7d8e257d7292fe39e093cf23b4dcfb59da129c2c0ba0ca51ab51e9ac1bae",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/agents/task5/midpipe_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/midpipe_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "f163d29e381b657cd283e357ade77043e86deef7e21d27d51d130a5d77be25a9",
+  "vendored_sha256": "ef4020a352615127beaaf212d6f1ba4aec4bf67a7555a9c001ba7de3583313f1",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/agents/task5/wm1curve_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/wm1curve_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "30f604b78d2422d618685ab69848d9d52770df20e5cbd6e94244184306589ce2",
+  "vendored_sha256": "577f351494e217f71f958b590188e5e8ab194857e99bb9664610a395e341e6f5",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/agents/task5/wm1grid_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/wm1grid_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "7b0afd384e07b062e897c6526e9e549b7f289a731caff7f0b925d0410763d124",
+  "vendored_sha256": "a1c3c59aaa8f3552ef184e7814793cd213f74d65c0c5b0f896f7ea1360bf6a1f",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/agents/task5/wm1inplace_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/wm1inplace_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "c061564ae541af88d067471eced8145bba4953d4483d652b1626d8f3c153b3ed",
+  "vendored_sha256": "5169236b9e285e1d7107a480af558bd128026c105762891e19c2da32ea322df0",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/agents/task5/wm1relax_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/wm1relax_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "f4ce551e6882c28074b4ddfdabe29f6a8045b66f1234190d39a17c61bef7b033",
+  "vendored_sha256": "4e8e5c1531022f9707e7a4deaeb991f4a60ca2ed6d77899edd1395739ed9db5e",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/agents/task5/wm1remain_selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/agents/task5/wm1remain_selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "56447c3898687e22dfb9912e3dad763f8b35fec4b08b037fc453629ef6ae8835",
+  "vendored_sha256": "9ca3d9ff635d34016a226cb7c2dc82b1ddb4456ffcdc180a5f575e704da779b2",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/head_coal_4096.py": {
+  "modified": true,
+  "source_path": "agents/task11/head_coal_4096.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "de1b279cf7ff7955c4e740cd8d468da2538057528d06441f99d80494c7d42ad1",
+  "vendored_sha256": "9b60d8d687d9d73c753e9eebc98fbcb6d7c387fd7f4c22b98e5e737be1e8c693",
+  "why": "Bounded native head (R30 + coalesced 4096-row tile decode + FP32-accumulating F.linear)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/archive.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/archive.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "63fe962a4c7e0327e2106ece4296279e9374d1468d99c73ba0f2e721907931fb",
+  "vendored_sha256": "7bf4824c8635db80195d0ff8aedea1b12a1570cd46d85c204a1f39d59a608618",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/c12w_split_w4m1k64s2c2_ceil.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_split_w4m1k64s2c2_ceil.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a502bc531c3515bf15e7a9b4b9f82e61a3814eabf23635b38278b8287e3856b0",
+  "vendored_sha256": "c3aa0b3d757c3c0ef704a54e9247776d84a556d298a9273c29071e56457d1e4f",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/c12w_split_w4m1k64s2c2_floor.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_split_w4m1k64s2c2_floor.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "4563b03f65ffeae29f94f346aed0a17b08bd6af3e3732f78b15007116930b02d",
+  "vendored_sha256": "4785f8362f44be1fd941ad30dca65b19abb6abe358daedc272933139a0673971",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/c12w_tilesplit_w4m1k64s2c2t32.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_tilesplit_w4m1k64s2c2t32.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "13bc2fa88a871003b700a72c3b1adc32943c704b7cb1061d60383134efe03ce2",
+  "vendored_sha256": "e40df30a9d2f90cc784d2557a4f4b914c77ff97888339793dd6c4cfa73120064",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/c12w_w4m1k64s2c2.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_w4m1k64s2c2.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "1a5ad37f08f3c32917e3cad96b2a3056ef34e76315adfa1812d307f8b439dcf2",
+  "vendored_sha256": "6873e9cb47f77a532c83c29a228bf6bcd989c538eb45d7536ad76ae7cea7b205",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/c12w_w4m1k64s3c1.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_w4m1k64s3c1.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "1544cbe1ea4d1d7567a2d47a87dc7b5eb5da2df5496e01b8ebf682c180bff1a0",
+  "vendored_sha256": "0fd230780b09d09f3f10869eb6d5488d4b114204a218eabf7883fe24d6813758",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/c12w_w8m1k64s2c1.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_w8m1k64s2c1.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "9cf68de261315a68bcd557e9ee326abacd983fe6a3d7991bf9222b38780ac9c8",
+  "vendored_sha256": "fc9c4544fcbc3fff0002e3b538663cc8800aa9e1d9bb53de2509f242765c7a03",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/c12w_w8m2k32s3c1.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_w8m2k32s3c1.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "6a5bd14dd7443cc24570b8b0e16557e6eed4156d0e4c366e947fae4e97a3074f",
+  "vendored_sha256": "3b1dff52168bd0750b8a9adba47259786784482ab99632cab32c7ec498bbd8b4",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/codec.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/codec.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "16675d88b1c88181290e070fd75599c1b31c5b99f1cdbdc9f86e1a0293805823",
+  "vendored_sha256": "16675d88b1c88181290e070fd75599c1b31c5b99f1cdbdc9f86e1a0293805823",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/codec_mma.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/codec_mma.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "3f6155acaeaf265ebf96fa36636489ad8011323bc5e67d1d9dc05153f73d58b8",
+  "vendored_sha256": "3f6155acaeaf265ebf96fa36636489ad8011323bc5e67d1d9dc05153f73d58b8",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/codec_rows.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/codec_rows.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "5d0cbf12abb25311db286ac72463ecd81e519eccfc45934d4e3bd650ebdfc726",
+  "vendored_sha256": "5d0cbf12abb25311db286ac72463ecd81e519eccfc45934d4e3bd650ebdfc726",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/decode_linear.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/decode_linear.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "1db205f2c6b745041320635551caa863877b9d34714d51c2a7a93b7e75409786",
+  "vendored_sha256": "3209975800e1d601f1f44d1cbda4170e7807d01e91ecf55d0f67b7ee2c31664e",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/native.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/native.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a6b87808aea104abe7fb9725e73daa95fe8248d42fe1073409eb6de98036af03",
+  "vendored_sha256": "5695bbca3a38bb8c9eba5aa582d4fc537cbb2b91137ce30f79c7e9734adafced",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/pack_bounded.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/pack_bounded.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "465137147207a6aa6666bb5e866226001efd6fdddd5a1f906e18a809280545ed",
+  "vendored_sha256": "5da0f1633e6f0af72f7fe8ab345fbc4758dbd011de65b4415f0346783f88c221",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/problem.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/problem.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "83155b3e3aaa8b1afba860b2d290c4917ec0bd6d92eee98441c7455569df9486",
+  "vendored_sha256": "fc1430257c2bdff882fdc6b983312409dbcb3f7dca0434dcd8555d505280f24f",
+  "why": "Checkpoint/archive location constants -> env (test fixtures only)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a1be9405271d3ce36cd511fb831bea97467877f6896f1c0d40b2b99f53c8db2a",
+  "vendored_sha256": "7745ce0abddde656a483eb03a372c4173618d534d0ab38eabfefcad4c383b000",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "2ae824df413657bc616358f956aa4ee483e2031b3109cd7e6db049cbd7b38f1a",
+  "vendored_sha256": "bc4e49ab53d496bd86ef1fcb28905c04a6f3c8deea29da41b67e4a33eab34125",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c",
+  "vendored_sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m2k32s3c1.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m2k32s3c1.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "7b550489a7fd6aa3e43211b4cc9abf1640e463c07abc2a23e0d6c2bc39ebad13",
+  "vendored_sha256": "69e8d92acf7cd76b939549e656b3215007b2d5280c9f48ff17a9873fb0ca7862",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b",
+  "vendored_sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "796394e66cb6556397e1f01cc41d90c98d818389fc7d85a0efc8b4581cd1f66f",
+  "vendored_sha256": "4341396f8e8f5ca836e85ea091cce60a706e31d18b43a10273e716ebd5df4b65",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/archive.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/archive.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "63fe962a4c7e0327e2106ece4296279e9374d1468d99c73ba0f2e721907931fb",
+  "vendored_sha256": "93715373cc3959f32165b19001616da85ca9944c89ccf2ed48d57138dfdc0669",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/codec.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/codec.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "16675d88b1c88181290e070fd75599c1b31c5b99f1cdbdc9f86e1a0293805823",
+  "vendored_sha256": "16675d88b1c88181290e070fd75599c1b31c5b99f1cdbdc9f86e1a0293805823",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/codec_mma.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/codec_mma.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "3f6155acaeaf265ebf96fa36636489ad8011323bc5e67d1d9dc05153f73d58b8",
+  "vendored_sha256": "3f6155acaeaf265ebf96fa36636489ad8011323bc5e67d1d9dc05153f73d58b8",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/codec_rows.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/codec_rows.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "5d0cbf12abb25311db286ac72463ecd81e519eccfc45934d4e3bd650ebdfc726",
+  "vendored_sha256": "5d0cbf12abb25311db286ac72463ecd81e519eccfc45934d4e3bd650ebdfc726",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decode_linear.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decode_linear.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "1db205f2c6b745041320635551caa863877b9d34714d51c2a7a93b7e75409786",
+  "vendored_sha256": "d94a6c9538a64fe80ee45b5076e506c2e86cf306f70b8c699cecdb8359737b9c",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m104_w4n1k64s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m104_w4n1k64s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "4ddb575e87c241788647e58b8e0ec07332a9d239d58e187ff06b104a49f01e48",
+  "vendored_sha256": "7aa225395d89a798137b6cc309698458d06f7f9ea1efdf57bbccc520098480e7",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m104_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m104_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "30d30875c02d0b4e40e6c0c0471aa0823bd9c21d7a1877e60644bc0a068c81fc",
+  "vendored_sha256": "0ba4a76b8a7ef18bcac786603ff6ac669e2fa737adaa20e98ea11a9e96851e61",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m104_w8n1k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m104_w8n1k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "8216877819763208d7447ada76f867937841a89ca3d6541eaf5556b2e011bec1",
+  "vendored_sha256": "604cdb6ba4190676b9d3be5302ff107427eb9945a206268c7ab22f94fced4a94",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m112_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m112_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "2c4a345d89670d5402b17b317d358516800e62e44f0525c04666bc7a0ba9f5f4",
+  "vendored_sha256": "a145f9cc3a169ef61fa35ae3a191319973913af2341af16c438ffaec938879e0",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m112_w8n1k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m112_w8n1k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "85dc5ff5db6e08678726494e393e82483e401e6e0270dc682702e7c36cdeca6f",
+  "vendored_sha256": "4cb9fa3f19f0e0de8b90d9fafb8a0977e22724da267ea4e10878af19b85c2bda",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m72_w4n1k64s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m72_w4n1k64s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "6ef022b67d8382eef93d3394332127a4e8fb00286288930af0afc21f8f08c6e9",
+  "vendored_sha256": "b1cc59165305f54cadef1b9bb3eb68ef7f4342e139fc7e5118f7a18cb51bbb55",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m72_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m72_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "7cce1e845a7d00dbb2b70c056e594bfb57bce384e2b11cf4166ff55a4a55c3db",
+  "vendored_sha256": "6bab09f8c839961b9978ef2e27d3fdf35c9676dfce2bcf4dd849bdea36be28a9",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m80_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m80_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "dc0f0c7796fccb71c3e38dd7e5213f5a89bd7ceb7fef93ef520cdd345a6dc43c",
+  "vendored_sha256": "6b3c786aee6c2ca70bd378c804615c79a6844f731eb6cd9256fa42f5d16961f4",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m88_w4n1k64s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m88_w4n1k64s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "f847acf807cef93de80252547ffb64af0f55178243776e33459a6a5d1ad35647",
+  "vendored_sha256": "6e72526d47afa10b6ce1224d163c14351030fecf8aabb18fefe9b51ab0b67887",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m88_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m88_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "4d55e9783a9653621c250810a76a12a459f3febe00065e0e8f7489d5199e626b",
+  "vendored_sha256": "be587d38fdd3c8e981f49cd5afa477470ba34ed7eef44d724b1ab3b08335fa55",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m88_w8n1k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m88_w8n1k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "717e404dd845354d2489d51d9cdd83e46cb67777008dbc2a6f01d3058a16124b",
+  "vendored_sha256": "f0f8b669866bc4af4c8ed25642b88493bba4e8ffac462ef0d970c10cfefd9057",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m96_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/decodeexact_m96_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a1009412dab1dc766efc860ae0ce87536e66f8accf33ab596541ace12090e8c0",
+  "vendored_sha256": "b11d21155fb8e64f142e8b4435cde626fa08a72820229a5170a1916015109f61",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/m16_dw2_bk64_stages2_ctas3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/m16_dw2_bk64_stages2_ctas3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "2906bd1d60415061f3e084c2a5e2ffad8e097f4a64516855396f1feccadf03e3",
+  "vendored_sha256": "0e6bb54d2aa8ec82a76dd9596d71e12c9996c8a801f974519e3bd05df05a1105",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/pack_bounded.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/pack_bounded.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "465137147207a6aa6666bb5e866226001efd6fdddd5a1f906e18a809280545ed",
+  "vendored_sha256": "d5c7488eeb80afba51a03cbeaa6262b1476d04b594e946f20723a17be1e2bdf3",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/packed_problem.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/packed_problem.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "83155b3e3aaa8b1afba860b2d290c4917ec0bd6d92eee98441c7455569df9486",
+  "vendored_sha256": "a64764d5deca7ab173ab7e0e56b6864cc3edcda8a4e505672d4c2be8264be68b",
+  "why": "Checkpoint/archive location constants -> env (test fixtures only)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/problem.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/problem.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "0ed35da552ae28f24805fdfc4bd2b85631c36a386830692ac7b601fb3f071d7c",
+  "vendored_sha256": "d9295ed2a465a8fe862697b5408037de07cc3c2506a2b3ac48e68313bb4f1a95",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0",
+  "vendored_sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+  "why": "sha256 pins of vendored files updated to the vendored bytes."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/v7.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/v7.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "17327bd02b345ff587c74f023c7fe3d1f545d9437cdc15af42fad56d22bf03e9",
+  "vendored_sha256": "fcde18420fb104f8f013ec16d425483a417e07e7bb6267b9a8ce278a653d99fe",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/archive.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/archive.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "63fe962a4c7e0327e2106ece4296279e9374d1468d99c73ba0f2e721907931fb",
+  "vendored_sha256": "74d862ca523e977a210ce2a173481692c60337a6401abe390d0ef2b0aec99fc4",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/bf16_ws.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/bf16_ws.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+  "vendored_sha256": "eb8ab8a4de674d6e077723965ee0f6cd274c72196ec003ab88dd3484369e6295",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/codec.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/codec.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "16675d88b1c88181290e070fd75599c1b31c5b99f1cdbdc9f86e1a0293805823",
+  "vendored_sha256": "16675d88b1c88181290e070fd75599c1b31c5b99f1cdbdc9f86e1a0293805823",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/codec_mma.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/codec_mma.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "3f6155acaeaf265ebf96fa36636489ad8011323bc5e67d1d9dc05153f73d58b8",
+  "vendored_sha256": "3f6155acaeaf265ebf96fa36636489ad8011323bc5e67d1d9dc05153f73d58b8",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/codec_rows.py": {
+  "modified": false,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/codec_rows.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "5d0cbf12abb25311db286ac72463ecd81e519eccfc45934d4e3bd650ebdfc726",
+  "vendored_sha256": "5d0cbf12abb25311db286ac72463ecd81e519eccfc45934d4e3bd650ebdfc726",
+  "why": "Byte-identical codec copy (format pin)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decode_linear.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decode_linear.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "1db205f2c6b745041320635551caa863877b9d34714d51c2a7a93b7e75409786",
+  "vendored_sha256": "03ff103ed57aadc0600878bdb372ea6a9c887922946018f56dc5e8bc9097add7",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m104_w4n1k64s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m104_w4n1k64s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "4ddb575e87c241788647e58b8e0ec07332a9d239d58e187ff06b104a49f01e48",
+  "vendored_sha256": "b56e03e852b06308845e6228f044e5205dfdd294e503104bdf287edbbdce7119",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m104_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m104_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "30d30875c02d0b4e40e6c0c0471aa0823bd9c21d7a1877e60644bc0a068c81fc",
+  "vendored_sha256": "8d16736788465ed6a81b448f8531eca5168f3288ce0163b69b62b9e48485ebd9",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m104_w8n1k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m104_w8n1k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "8216877819763208d7447ada76f867937841a89ca3d6541eaf5556b2e011bec1",
+  "vendored_sha256": "8e1747973549a0cccae7af592a6b250ce48b0a6e2e1a4f30285bd45ad2e48952",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m112_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m112_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "2c4a345d89670d5402b17b317d358516800e62e44f0525c04666bc7a0ba9f5f4",
+  "vendored_sha256": "f5f2443fbd329aab355bb0f8235d42464a2629b1694b9d592afafe0f18e74075",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m112_w8n1k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m112_w8n1k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "85dc5ff5db6e08678726494e393e82483e401e6e0270dc682702e7c36cdeca6f",
+  "vendored_sha256": "6ad0cf44cc999f1ba69af13ea68712e33048d5ddf54a7ace7884e5c2b6d5f1c4",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m72_w4n1k64s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m72_w4n1k64s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "6ef022b67d8382eef93d3394332127a4e8fb00286288930af0afc21f8f08c6e9",
+  "vendored_sha256": "175f747d87c6a5e30e8c594dddb6bddf919f8244980169f14655a9d905f15c8a",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m72_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m72_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "7cce1e845a7d00dbb2b70c056e594bfb57bce384e2b11cf4166ff55a4a55c3db",
+  "vendored_sha256": "9d3932cd422ddc29b8643e93a2ecad0c4bfd6da429f291fcc0305928ad27d574",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m80_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m80_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "dc0f0c7796fccb71c3e38dd7e5213f5a89bd7ceb7fef93ef520cdd345a6dc43c",
+  "vendored_sha256": "8c5f89d8ce7315c18ae3d4efebe263ed960536e99d3d1a6f8c8bcda043e80016",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m88_w4n1k64s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m88_w4n1k64s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "f847acf807cef93de80252547ffb64af0f55178243776e33459a6a5d1ad35647",
+  "vendored_sha256": "bf3fcebd328ef92d2265b27fab040dc237d7b88f5019eb63bc5413d2362d6d22",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m88_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m88_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "4d55e9783a9653621c250810a76a12a459f3febe00065e0e8f7489d5199e626b",
+  "vendored_sha256": "16df926d8a505fb06851c49dad87a6d5afb4f6b13a71358198e9d71ea1a02b2e",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m88_w8n1k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m88_w8n1k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "717e404dd845354d2489d51d9cdd83e46cb67777008dbc2a6f01d3058a16124b",
+  "vendored_sha256": "42e594d1e6e1ea1c02e6c9dd7c4544f77c42aa006f94f78d53021aa96cde1fe0",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/decodeexact_m96_w4n2k32s3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/decodeexact_m96_w4n2k32s3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a1009412dab1dc766efc860ae0ce87536e66f8accf33ab596541ace12090e8c0",
+  "vendored_sha256": "375f4abbdf8c8152716b49bc7ebb088e79acd2960810735e9ab458f877f9566d",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/gapgrid_m96g288.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/gapgrid_m96g288.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "9d68076f091e799531a14688398cc6d60dcda57bddb13824a126361ae1d06604",
+  "vendored_sha256": "be53254f593d426ecac7671289dbcfed9ab5a639a44704762ba1cb7c0d24e9ee",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/globalheader_ahead_warpcurve_m128r192p64g336.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/globalheader_ahead_warpcurve_m128r192p64g336.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "3661cec164c36df86b9f5f3fbf796fb89c3619662dce554ea8cdf15b7e3586b5",
+  "vendored_sha256": "43b83dfd2f71393c47474e635543a0ab495fd735aa826c7c386f3c025f42d7f1",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/inplacesmall_m64n64k64s2d2g2.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/inplacesmall_m64n64k64s2d2g2.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "72d344df7e2b52335cccfafc2620759541673ea80e57b4f0bb5da8cba4c10a0e",
+  "vendored_sha256": "252af9a486469d2a9e3ce49cd2cb149681349b2129bad243cd6c137c5a70de92",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/inplacesmall_m96n64k64s2d1g2.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/inplacesmall_m96n64k64s2d1g2.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "87f89d84f0705fa6b671ed631f61eb5c10df3783ec59a44650c0220494e9a9fc",
+  "vendored_sha256": "a0e0e9153f7517af0ca414091279fc0653839039c8bdb7a2db22c5d281c9cc34",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/m16_dw2_bk64_stages2_ctas3.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/m16_dw2_bk64_stages2_ctas3.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "2906bd1d60415061f3e084c2a5e2ffad8e097f4a64516855396f1feccadf03e3",
+  "vendored_sha256": "e729873dbfaa9e2c3ccda12d442adf661472d08d82f85bffbf37b8c228747a7c",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/midpipe_m128n128k64s2_a.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/midpipe_m128n128k64s2_a.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "105d77a4bab2e8128e62536c8f03bbfafceab6f8fc025ac123acad0effdaf218",
+  "vendored_sha256": "9dfa64c38795b73fce3048726ef71a34a5cd91e94f6f6da327a639231cbf88bc",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/midpipe_m128n128k64s2_ab.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/midpipe_m128n128k64s2_ab.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "f805a4dc0df2d5a78d3e55cdbd1a79c10bcf0d9ce67f6c9a68ed1c981535340b",
+  "vendored_sha256": "ccfd2d620ca785a2ee9b2fd3da76b724e258a66119c894114143c949a3897c87",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/pack_bounded.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/pack_bounded.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "465137147207a6aa6666bb5e866226001efd6fdddd5a1f906e18a809280545ed",
+  "vendored_sha256": "c4522d50234e7ae86b02fb45706f70b4e58948b163f1cc05ec5bca96252ac557",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/packed_problem.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/packed_problem.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "83155b3e3aaa8b1afba860b2d290c4917ec0bd6d92eee98441c7455569df9486",
+  "vendored_sha256": "6ffa6086f5766b8cc0347a7b6fcdbe4ea73fd9dc7a02a6d200eb7b95cb996d88",
+  "why": "Checkpoint/archive location constants -> env (test fixtures only)."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/pairlut_m256n128s2r232p40h1.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/pairlut_m256n128s2r232p40h1.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "b49e5db47c70a23e94c22910ca04ff86a9637b2aa2d498fb3f43cce5e2abc467",
+  "vendored_sha256": "2566b43979b09db9b7f728b9d14b7b7b1e69d723eacdeb9f841a51c905929020",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/problem.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/problem.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "795152eb74314f21773cb09efa5267bf68d24338e1b61cd4f4960ea36b2334d6",
+  "vendored_sha256": "d4721c98a4aa14cfbb490a8171b7fd581093062f64fa017997c8d3f0a25c4494",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "1c3ec6dc182546fde126ddea8063952442cc63ebcd211f9d2820090885c48459",
+  "vendored_sha256": "45e22fb980c273c59db8443964dd48c830181a7bc94f1d99b6b290814fb518c7",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/raggedtile_m192n128k32s3_a.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m192n128k32s3_a.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "ab5e9026eae31b64fa0781312a5c276b2e55a1569320c73763320aba51034a42",
+  "vendored_sha256": "4b1a6c7990a4fec00aa5008a6c294d5550aa9a161e8c843f0411afae33f01312",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/streamk_meta.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/streamk_meta.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "9e509f7c9a84380c53a83a22dc50e270178697df2350cb2b7d39d5d0d580ebf0",
+  "vendored_sha256": "ee738916357c214bff59bd5e9ed0d5bac6e8058d1b659db051a457c071cacf9c",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/unpackcoal_default.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/unpackcoal_default.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "e91638740597d3c7da1a4120bd6ebd57c21891f1092cf15e1e3b597fd6b7070d",
+  "vendored_sha256": "e2ffa23f6e8935ded972253f14539dbadd089d6f98a92c2b163946de1bc4ce41",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s2ns1024.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s2ns1024.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "f8f39db97bc054497ca7b8011312d1fb29c466c36c6bb9147d88dd2e2ad4206b",
+  "vendored_sha256": "99bec9d03c2d8d7cda8ccc819e012baa24fb9abefd4f3c38684899390fb746f2",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns1024.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns1024.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "b3a74ddf3d9de361e9876ea9e133f061df2d312403947ee136120a18dadfd8d2",
+  "vendored_sha256": "67930e68750ef82c9a5a2bacab3ce54567085f31b4bd71163fb6cc280adc4f18",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns65536.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns65536.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "ec7365d93e631fc3d727672a895909450f7eacfbcc372f8b6c5c16aa25fec4b6",
+  "vendored_sha256": "3bd5a751f4b1a79e349ad7c28caf268b4b3939e175d38fb222b0565d73fa0012",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/wm1curve_m112n64k64s2c2g2.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/wm1curve_m112n64k64s2c2g2.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "1fc8022992bd4543d988b6922b8d4664d46047c3734a6995c1437583e07a23af",
+  "vendored_sha256": "44fab3ec259648f11774f29c89296644f93480dd6e28627ee854e9cb65e686a2",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/wm1curve_m72n64k64s2c2g2.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/wm1curve_m72n64k64s2c2g2.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "4f840865b680177a9b336c9a5e4432579111ea9894c655bbae7fe820c52ae700",
+  "vendored_sha256": "2dea3a0e05240fd0af8d5f4b0c3fe7a49edd9beb88c24cfca38664fffb523497",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/wm1curve_m88n64k64s2c2g2.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/wm1curve_m88n64k64s2c2g2.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "64a520c5d609680500f9be9208afa60fb5a58e607210b24c4389efebf28c4bfd",
+  "vendored_sha256": "77e56b8254411783b4fba2b5a4a52d210205dfb1257a37a40d56186d0fba6834",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/wm1grid_m120n64k64s2c2_g336.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/wm1grid_m120n64k64s2c2_g336.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "d798704f3fee02d4a7677003a565204c1d592d401adb0ba70121f05a7c8b03a4",
+  "vendored_sha256": "b3b213c8ed27bfe0fd7ad8c7e3b7632653d17f3d2cb86712033ba2dc698277ba",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/wm1inplace_m120n64k64s2c2g2.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/wm1inplace_m120n64k64s2c2g2.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "c24a02d995519fe5e5e6e67b333dca6005f340b7e21c7db3ee0a222cf074c86b",
+  "vendored_sha256": "fa5c3f53d17504ece01e269370e392f740ef04311641480e674642b805095d5b",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/wm1relax_m120n64k64s2c1g1.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/wm1relax_m120n64k64s2c1g1.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "905af0a0e7dd458cfa4c33fbf74acf590ddb2b17839ea776c3ef0107159c716a",
+  "vendored_sha256": "76d80f9710dce5e251c4b559f67b952418a8dc70b5bd2193300598b6dad08d80",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/kbench/problems/gemm_c12w_prefill/wm1remainlow_m88n64k64s2_g320.py": {
+  "modified": true,
+  "source_path": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/wm1remainlow_m88n64k64s2_g320.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "54ebb79ccdd3590ab6d9c392392bfe9c8ff1e366aa081a7c5dbe7ed565f39391",
+  "vendored_sha256": "75712a0e4d546abb9c9ad2f5155317d582e810ad7174164ab8f03f87ad3d3773",
+  "why": "Header prepended only."
+ },
+ "kernels/c12w/v10/unpack_island.py": {
+  "modified": true,
+  "source_path": "agents/task11/unpack_island.py",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "eaf04fc5f440515087ba822ab264693ab6cb45e812ed5a74f41db60e3820cfe4",
+  "vendored_sha256": "44da69fdbd889605134f0d654555ab197a052eb8519da8c6c7ed84ec2cc36394",
+  "why": "Import path; vendor tree is rooted at kernels/c12w/v10."
+ },
+ "plans/c12w/kv12d_base.json": {
+  "modified": false,
+  "source_path": "agents/scripts/t16/kv12d_base.json",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "a5fc06b14b2c7005942b842bcec45a205cd86689f3230598538f874fd30af21b",
+  "vendored_sha256": "a5fc06b14b2c7005942b842bcec45a205cd86689f3230598538f874fd30af21b",
+  "why": "Apertus-v1.5-8B-specific dense KV calibration (kv12 t16)."
+ },
+ "plans/c12w/unpack-island-cpu.json": {
+  "modified": false,
+  "source_path": "agents/task11/unpack-island-cpu.json",
+  "source_ref": "origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+  "source_sha256": "08dc7c2738e25601d45be21d4af01bdb0df5f403b443dc8dafa232a1cc4d8564",
+  "vendored_sha256": "08dc7c2738e25601d45be21d4af01bdb0df5f403b443dc8dafa232a1cc4d8564",
+  "why": "Byte-identical."
+ }
+}

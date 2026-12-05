@@ -1,0 +1,26 @@
+# Engine config of the measured v9 dual16 arm (ApertusBench configs/stack_v8.yaml
+# plus engine.kv_cache_max_tokens=9216 from agents/task10/release.py).
+# Use with TRTLLM_APERTUS_OPT=c12w_dual16 (includes v8mixed) and
+# TRTLLM_APERTUS_C12W_ARCHIVE=<archive>. Keys are LLM API arguments, usable as
+# `trtllm-serve <model> --config dual16.yaml` or LLM(model, **yaml).
+#
+# Why max_tokens: dual16 keeps the BF16 weights AND the 11.5 GB packed copy
+# resident (29.4 GB steady vs 18.2 GB for v8), leaving room for only ~9.7k KV
+# tokens on a 32 GB RTX 5090. The measured arm capped the pool at 9216 tokens;
+# max_seq_len 9216 therefore admits one full-length sequence at a time.
+#
+# The margin is thin: with a desktop session on the same 32 GB GPU (~1.4 GiB),
+# engine creation ran out of memory in the 8192-token warmup; max_num_tokens 4096
+# fits (KV capacity unchanged at 9696 tokens).
+max_batch_size: 128
+max_num_tokens: 8192
+max_seq_len: 9216
+attn_backend: TRTLLM
+disable_overlap_scheduler: false
+cuda_graph_config:
+  enable_padding: true
+  max_batch_size: 128
+kv_cache_config:
+  free_gpu_memory_fraction: 0.90
+  enable_block_reuse: false
+  max_tokens: 9216

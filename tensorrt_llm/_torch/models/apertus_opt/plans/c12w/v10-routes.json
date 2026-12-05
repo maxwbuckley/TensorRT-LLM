@@ -1,0 +1,1743 @@
+{
+ "candidate": "r15z",
+ "schema": "apertus-opt-c12w-v10-routes-v1",
+ "scope": "Final (phase, key) -> kernel rows that the R15z runtime chain (runtime_r15z ... runtime_r2 -> routes.Routes) built at runtime, regenerated from its plan files (routes.json, context-confirm-plan, context-more-confirm-plan + admitted keys, owner-parity, hole-cost-plan, route-updates). Equal to agents/task11/routes-r15z.json for all 133 c12w keys (the export omits splits=1 on three midpipe/head120 rows whose selected.py wrappers override split anyway). Unlisted keys: exact scratch reconstruction + original V7 callback; lm_head without a row: bounded native head.",
+ "source_ref": "ApertusBench origin/agent/codex-fusion@2109d09010cdd59bb2f8bcc09f308a34bf7c7899",
+ "phases": {
+  "pure_decode": 25,
+  "graph_decode": 70,
+  "eager_context": 38
+ },
+ "activated_up256": true,
+ "rows": [
+  {
+   "phase": "eager_context",
+   "key": [
+    1,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    2,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    4,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    8,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    16,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    24,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m2k32s3c1.py",
+   "splits": null,
+   "sha256": "69e8d92acf7cd76b939549e656b3215007b2d5280c9f48ff17a9873fb0ca7862",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m2k32s3c1.py",
+   "original_sha256": "7b550489a7fd6aa3e43211b4cc9abf1640e463c07abc2a23e0d6c2bc39ebad13"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    32,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "splits": null,
+   "sha256": "bc4e49ab53d496bd86ef1fcb28905c04a6f3c8deea29da41b67e4a33eab34125",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "original_sha256": "2ae824df413657bc616358f956aa4ee483e2031b3109cd7e6db049cbd7b38f1a"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    40,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "splits": null,
+   "sha256": "bc4e49ab53d496bd86ef1fcb28905c04a6f3c8deea29da41b67e4a33eab34125",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "original_sha256": "2ae824df413657bc616358f956aa4ee483e2031b3109cd7e6db049cbd7b38f1a"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    48,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "splits": null,
+   "sha256": "bc4e49ab53d496bd86ef1fcb28905c04a6f3c8deea29da41b67e4a33eab34125",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "original_sha256": "2ae824df413657bc616358f956aa4ee483e2031b3109cd7e6db049cbd7b38f1a"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    56,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "splits": null,
+   "sha256": "7745ce0abddde656a483eb03a372c4173618d534d0ab38eabfefcad4c383b000",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "original_sha256": "a1be9405271d3ce36cd511fb831bea97467877f6896f1c0d40b2b99f53c8db2a"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    64,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    72,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "splits": null,
+   "sha256": "4341396f8e8f5ca836e85ea091cce60a706e31d18b43a10273e716ebd5df4b65",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "original_sha256": "796394e66cb6556397e1f01cc41d90c98d818389fc7d85a0efc8b4581cd1f66f"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    80,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "splits": null,
+   "sha256": "4341396f8e8f5ca836e85ea091cce60a706e31d18b43a10273e716ebd5df4b65",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "original_sha256": "796394e66cb6556397e1f01cc41d90c98d818389fc7d85a0efc8b4581cd1f66f"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    88,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    96,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "splits": null,
+   "sha256": "7745ce0abddde656a483eb03a372c4173618d534d0ab38eabfefcad4c383b000",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "original_sha256": "a1be9405271d3ce36cd511fb831bea97467877f6896f1c0d40b2b99f53c8db2a"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    104,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "splits": null,
+   "sha256": "4341396f8e8f5ca836e85ea091cce60a706e31d18b43a10273e716ebd5df4b65",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "original_sha256": "796394e66cb6556397e1f01cc41d90c98d818389fc7d85a0efc8b4581cd1f66f"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    112,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "splits": null,
+   "sha256": "7745ce0abddde656a483eb03a372c4173618d534d0ab38eabfefcad4c383b000",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "original_sha256": "a1be9405271d3ce36cd511fb831bea97467877f6896f1c0d40b2b99f53c8db2a"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    120,
+    131072,
+    4096
+   ],
+   "source": "v10/agents/task5/head120_selected.py",
+   "splits": 1,
+   "sha256": "63db19ca94966e85b80195b641a46c9845fbcc08bfaffe09fa04f5e17fc10e50",
+   "original_source": "agents/task11/vendor/agents/task5/head120_selected.py",
+   "original_sha256": "8998c46a516f08cacac2d135318e7309839d942fb2b7def75e8ab14bfcb476c5"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    128,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/globalheader_ahead_warpcurve_m128r192p64g336.py",
+   "splits": null,
+   "sha256": "43b83dfd2f71393c47474e635543a0ab495fd735aa826c7c386f3c025f42d7f1",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/globalheader_ahead_warpcurve_m128r192p64g336.py",
+   "original_sha256": "3661cec164c36df86b9f5f3fbf796fb89c3619662dce554ea8cdf15b7e3586b5"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    128,
+    4096,
+    21504
+   ],
+   "source": "v10/agents/task5/midpipe_selected.py",
+   "splits": 1,
+   "sha256": "ef4020a352615127beaaf212d6f1ba4aec4bf67a7555a9c001ba7de3583313f1",
+   "original_source": "agents/task11/vendor/agents/task5/midpipe_selected.py",
+   "original_sha256": "f163d29e381b657cd283e357ade77043e86deef7e21d27d51d130a5d77be25a9"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    128,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    128,
+    131072,
+    4096
+   ],
+   "source": "v10/agents/task5/midpipe_selected.py",
+   "splits": 1,
+   "sha256": "ef4020a352615127beaaf212d6f1ba4aec4bf67a7555a9c001ba7de3583313f1",
+   "original_source": "agents/task11/vendor/agents/task5/midpipe_selected.py",
+   "original_sha256": "f163d29e381b657cd283e357ade77043e86deef7e21d27d51d130a5d77be25a9"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    129,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "splits": null,
+   "sha256": "45e22fb980c273c59db8443964dd48c830181a7bc94f1d99b6b290814fb518c7",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "original_sha256": "1c3ec6dc182546fde126ddea8063952442cc63ebcd211f9d2820090885c48459"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    129,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "splits": null,
+   "sha256": "45e22fb980c273c59db8443964dd48c830181a7bc94f1d99b6b290814fb518c7",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "original_sha256": "1c3ec6dc182546fde126ddea8063952442cc63ebcd211f9d2820090885c48459"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    129,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "splits": null,
+   "sha256": "45e22fb980c273c59db8443964dd48c830181a7bc94f1d99b6b290814fb518c7",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "original_sha256": "1c3ec6dc182546fde126ddea8063952442cc63ebcd211f9d2820090885c48459"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    129,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "splits": null,
+   "sha256": "45e22fb980c273c59db8443964dd48c830181a7bc94f1d99b6b290814fb518c7",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "original_sha256": "1c3ec6dc182546fde126ddea8063952442cc63ebcd211f9d2820090885c48459"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    255,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns65536.py",
+   "splits": null,
+   "sha256": "3bd5a751f4b1a79e349ad7c28caf268b4b3939e175d38fb222b0565d73fa0012",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns65536.py",
+   "original_sha256": "ec7365d93e631fc3d727672a895909450f7eacfbcc372f8b6c5c16aa25fec4b6"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    256,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s2ns1024.py",
+   "splits": null,
+   "sha256": "99bec9d03c2d8d7cda8ccc819e012baa24fb9abefd4f3c38684899390fb746f2",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s2ns1024.py",
+   "original_sha256": "f8f39db97bc054497ca7b8011312d1fb29c466c36c6bb9147d88dd2e2ad4206b"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    256,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns65536.py",
+   "splits": null,
+   "sha256": "3bd5a751f4b1a79e349ad7c28caf268b4b3939e175d38fb222b0565d73fa0012",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns65536.py",
+   "original_sha256": "ec7365d93e631fc3d727672a895909450f7eacfbcc372f8b6c5c16aa25fec4b6"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    256,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/pairlut_m256n128s2r232p40h1.py",
+   "splits": null,
+   "sha256": "2566b43979b09db9b7f728b9d14b7b7b1e69d723eacdeb9f841a51c905929020",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/pairlut_m256n128s2r232p40h1.py",
+   "original_sha256": "b49e5db47c70a23e94c22910ca04ff86a9637b2aa2d498fb3f43cce5e2abc467"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    385,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "splits": null,
+   "sha256": "45e22fb980c273c59db8443964dd48c830181a7bc94f1d99b6b290814fb518c7",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "original_sha256": "1c3ec6dc182546fde126ddea8063952442cc63ebcd211f9d2820090885c48459"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    385,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "splits": null,
+   "sha256": "45e22fb980c273c59db8443964dd48c830181a7bc94f1d99b6b290814fb518c7",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "original_sha256": "1c3ec6dc182546fde126ddea8063952442cc63ebcd211f9d2820090885c48459"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    385,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "splits": null,
+   "sha256": "45e22fb980c273c59db8443964dd48c830181a7bc94f1d99b6b290814fb518c7",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m144n128k64s2_a.py",
+   "original_sha256": "1c3ec6dc182546fde126ddea8063952442cc63ebcd211f9d2820090885c48459"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    512,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns1024.py",
+   "splits": null,
+   "sha256": "67930e68750ef82c9a5a2bacab3ce54567085f31b4bd71163fb6cc280adc4f18",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns1024.py",
+   "original_sha256": "b3a74ddf3d9de361e9876ea9e133f061df2d312403947ee136120a18dadfd8d2"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    512,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s2ns1024.py",
+   "splits": null,
+   "sha256": "99bec9d03c2d8d7cda8ccc819e012baa24fb9abefd4f3c38684899390fb746f2",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s2ns1024.py",
+   "original_sha256": "f8f39db97bc054497ca7b8011312d1fb29c466c36c6bb9147d88dd2e2ad4206b"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    512,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns65536.py",
+   "splits": null,
+   "sha256": "3bd5a751f4b1a79e349ad7c28caf268b4b3939e175d38fb222b0565d73fa0012",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/waithint_m256n128s3ns65536.py",
+   "original_sha256": "ec7365d93e631fc3d727672a895909450f7eacfbcc372f8b6c5c16aa25fec4b6"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    512,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/pairlut_m256n128s2r232p40h1.py",
+   "splits": null,
+   "sha256": "2566b43979b09db9b7f728b9d14b7b7b1e69d723eacdeb9f841a51c905929020",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/pairlut_m256n128s2r232p40h1.py",
+   "original_sha256": "b49e5db47c70a23e94c22910ca04ff86a9637b2aa2d498fb3f43cce5e2abc467"
+  },
+  {
+   "phase": "eager_context",
+   "key": [
+    897,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/raggedtile_m192n128k32s3_a.py",
+   "splits": null,
+   "sha256": "4b1a6c7990a4fec00aa5008a6c294d5550aa9a161e8c843f0411afae33f01312",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/raggedtile_m192n128k32s3_a.py",
+   "original_sha256": "ab5e9026eae31b64fa0781312a5c276b2e55a1569320c73763320aba51034a42"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    24,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    24,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    24,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    24,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    24,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m2k32s3c1.py",
+   "splits": null,
+   "sha256": "69e8d92acf7cd76b939549e656b3215007b2d5280c9f48ff17a9873fb0ca7862",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m2k32s3c1.py",
+   "original_sha256": "7b550489a7fd6aa3e43211b4cc9abf1640e463c07abc2a23e0d6c2bc39ebad13"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    32,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    32,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    32,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    32,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    32,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "splits": null,
+   "sha256": "bc4e49ab53d496bd86ef1fcb28905c04a6f3c8deea29da41b67e4a33eab34125",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "original_sha256": "2ae824df413657bc616358f956aa4ee483e2031b3109cd7e6db049cbd7b38f1a"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    40,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    40,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    40,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    40,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    40,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "splits": null,
+   "sha256": "bc4e49ab53d496bd86ef1fcb28905c04a6f3c8deea29da41b67e4a33eab34125",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "original_sha256": "2ae824df413657bc616358f956aa4ee483e2031b3109cd7e6db049cbd7b38f1a"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    48,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    48,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    48,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    48,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    48,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "splits": null,
+   "sha256": "bc4e49ab53d496bd86ef1fcb28905c04a6f3c8deea29da41b67e4a33eab34125",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s3c1.py",
+   "original_sha256": "2ae824df413657bc616358f956aa4ee483e2031b3109cd7e6db049cbd7b38f1a"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    56,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    56,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    56,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    56,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    56,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "splits": null,
+   "sha256": "7745ce0abddde656a483eb03a372c4173618d534d0ab38eabfefcad4c383b000",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "original_sha256": "a1be9405271d3ce36cd511fb831bea97467877f6896f1c0d40b2b99f53c8db2a"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    64,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "c3aa0b3d757c3c0ef704a54e9247776d84a556d298a9273c29071e56457d1e4f",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "a502bc531c3515bf15e7a9b4b9f82e61a3814eabf23635b38278b8287e3856b0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    64,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    64,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    64,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    64,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    72,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    72,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    72,
+    6144,
+    4096
+   ],
+   "source": "v10/agents/task5/wm1curve_selected.py",
+   "splits": 1,
+   "sha256": "577f351494e217f71f958b590188e5e8ab194857e99bb9664610a395e341e6f5",
+   "original_source": "agents/task11/vendor/agents/task5/wm1curve_selected.py",
+   "original_sha256": "30f604b78d2422d618685ab69848d9d52770df20e5cbd6e94244184306589ce2"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    72,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    72,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "splits": null,
+   "sha256": "4341396f8e8f5ca836e85ea091cce60a706e31d18b43a10273e716ebd5df4b65",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "original_sha256": "796394e66cb6556397e1f01cc41d90c98d818389fc7d85a0efc8b4581cd1f66f"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    80,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    80,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    80,
+    6144,
+    4096
+   ],
+   "source": "v10/agents/task5/inplacesmall_selected.py",
+   "splits": 1,
+   "sha256": "367e7d8e257d7292fe39e093cf23b4dcfb59da129c2c0ba0ca51ab51e9ac1bae",
+   "original_source": "agents/task11/vendor/agents/task5/inplacesmall_selected.py",
+   "original_sha256": "20b6941519bc5c14593d661c77a8f17f4269700bf7c323afdf954c92a09df152"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    80,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    80,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "splits": null,
+   "sha256": "4341396f8e8f5ca836e85ea091cce60a706e31d18b43a10273e716ebd5df4b65",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "original_sha256": "796394e66cb6556397e1f01cc41d90c98d818389fc7d85a0efc8b4581cd1f66f"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    88,
+    4096,
+    4096
+   ],
+   "source": "v10/agents/task5/wm1remain_selected.py",
+   "splits": 1,
+   "sha256": "9ca3d9ff635d34016a226cb7c2dc82b1ddb4456ffcdc180a5f575e704da779b2",
+   "original_source": "agents/task11/vendor/agents/task5/wm1remain_selected.py",
+   "original_sha256": "56447c3898687e22dfb9912e3dad763f8b35fec4b08b037fc453629ef6ae8835"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    88,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    88,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    88,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    88,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "splits": null,
+   "sha256": "815f445141f952421067b2bbcba5caba7d59e8975bd475f268ec7b39926e6814",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_ceil.py",
+   "original_sha256": "033e150041b1ba202905aa5116840dc7af3b000e2646297cb1c7b44345acf31b"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    96,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/c12w_tilesplit_w4m1k64s2c2t32.py",
+   "splits": null,
+   "sha256": "e40df30a9d2f90cc784d2557a4f4b914c77ff97888339793dd6c4cfa73120064",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/c12w_tilesplit_w4m1k64s2c2t32.py",
+   "original_sha256": "13bc2fa88a871003b700a72c3b1adc32943c704b7cb1061d60383134efe03ce2"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    96,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    96,
+    6144,
+    4096
+   ],
+   "source": "v10/agents/task5/gapgrid_selected.py",
+   "splits": 1,
+   "sha256": "9281f944aa5364a7566a03c0b074cba69040067f9e211a074dc40ef9d485b6a2",
+   "original_source": "agents/task11/vendor/agents/task5/gapgrid_selected.py",
+   "original_sha256": "52e3431332dd93c9912968d89e7d41a5ffc9509010eb1dd39e6716333907db62"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    96,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    96,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "splits": null,
+   "sha256": "7745ce0abddde656a483eb03a372c4173618d534d0ab38eabfefcad4c383b000",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "original_sha256": "a1be9405271d3ce36cd511fb831bea97467877f6896f1c0d40b2b99f53c8db2a"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    104,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    104,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    104,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    104,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    104,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "splits": null,
+   "sha256": "4341396f8e8f5ca836e85ea091cce60a706e31d18b43a10273e716ebd5df4b65",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_split_c12w_split_w4m1k64s2c2_floor.py",
+   "original_sha256": "796394e66cb6556397e1f01cc41d90c98d818389fc7d85a0efc8b4581cd1f66f"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    112,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    112,
+    4096,
+    21504
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "splits": 5,
+   "sha256": "68766d090a01d801d669751b19b4b9be15bb44a35c85e226c08c5a78af1fad41",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_newdecode_16c455eb26e6/selected.py",
+   "original_sha256": "392052f91655376d25337f0327b3dd675ccc1891e1370bd52defc23de41fbaa0"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    112,
+    6144,
+    4096
+   ],
+   "source": "v10/agents/task5/wm1curve_selected.py",
+   "splits": 1,
+   "sha256": "577f351494e217f71f958b590188e5e8ab194857e99bb9664610a395e341e6f5",
+   "original_source": "agents/task11/vendor/agents/task5/wm1curve_selected.py",
+   "original_sha256": "30f604b78d2422d618685ab69848d9d52770df20e5cbd6e94244184306589ce2"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    112,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    112,
+    131072,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "splits": null,
+   "sha256": "7745ce0abddde656a483eb03a372c4173618d534d0ab38eabfefcad4c383b000",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w4m1k64s2c2.py",
+   "original_sha256": "a1be9405271d3ce36cd511fb831bea97467877f6896f1c0d40b2b99f53c8db2a"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    120,
+    4096,
+    4096
+   ],
+   "source": "v10/agents/task5/wm1relax_selected.py",
+   "splits": 1,
+   "sha256": "4e8e5c1531022f9707e7a4deaeb991f4a60ca2ed6d77899edd1395739ed9db5e",
+   "original_source": "agents/task11/vendor/agents/task5/wm1relax_selected.py",
+   "original_sha256": "f4ce551e6882c28074b4ddfdabe29f6a8045b66f1234190d39a17c61bef7b033"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    120,
+    4096,
+    21504
+   ],
+   "source": "v10/agents/task5/wm1inplace_selected.py",
+   "splits": 1,
+   "sha256": "5169236b9e285e1d7107a480af558bd128026c105762891e19c2da32ea322df0",
+   "original_source": "agents/task11/vendor/agents/task5/wm1inplace_selected.py",
+   "original_sha256": "c061564ae541af88d067471eced8145bba4953d4483d652b1626d8f3c153b3ed"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    120,
+    6144,
+    4096
+   ],
+   "source": "v10/agents/task5/wm1grid_selected.py",
+   "splits": 1,
+   "sha256": "a1c3c59aaa8f3552ef184e7814793cd213f74d65c0c5b0f896f7ea1360bf6a1f",
+   "original_source": "agents/task11/vendor/agents/task5/wm1grid_selected.py",
+   "original_sha256": "7b0afd384e07b062e897c6526e9e549b7f289a731caff7f0b925d0410763d124"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    120,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    120,
+    131072,
+    4096
+   ],
+   "source": "v10/agents/task5/head120_selected.py",
+   "splits": 1,
+   "sha256": "63db19ca94966e85b80195b641a46c9845fbcc08bfaffe09fa04f5e17fc10e50",
+   "original_source": "agents/task11/vendor/agents/task5/head120_selected.py",
+   "original_sha256": "8998c46a516f08cacac2d135318e7309839d942fb2b7def75e8ab14bfcb476c5"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    128,
+    4096,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/globalheader_ahead_warpcurve_m128r192p64g336.py",
+   "splits": null,
+   "sha256": "43b83dfd2f71393c47474e635543a0ab495fd735aa826c7c386f3c025f42d7f1",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/globalheader_ahead_warpcurve_m128r192p64g336.py",
+   "original_sha256": "3661cec164c36df86b9f5f3fbf796fb89c3619662dce554ea8cdf15b7e3586b5"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    128,
+    4096,
+    21504
+   ],
+   "source": "v10/agents/task5/midpipe_selected.py",
+   "splits": 1,
+   "sha256": "ef4020a352615127beaaf212d6f1ba4aec4bf67a7555a9c001ba7de3583313f1",
+   "original_source": "agents/task11/vendor/agents/task5/midpipe_selected.py",
+   "original_sha256": "f163d29e381b657cd283e357ade77043e86deef7e21d27d51d130a5d77be25a9"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    128,
+    6144,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w_prefill/globalheader_ahead_warpcurve_m128r192p64g336.py",
+   "splits": null,
+   "sha256": "43b83dfd2f71393c47474e635543a0ab495fd735aa826c7c386f3c025f42d7f1",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w_prefill/globalheader_ahead_warpcurve_m128r192p64g336.py",
+   "original_sha256": "3661cec164c36df86b9f5f3fbf796fb89c3619662dce554ea8cdf15b7e3586b5"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    128,
+    21504,
+    4096
+   ],
+   "source": "v10/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "splits": null,
+   "sha256": "92e6d4e671b59be26de5c52f976d0cb4cecac7c8df76b7129b8f754b4f55ab85",
+   "original_source": "agents/task11/vendor/kbench/problems/gemm_c12w/strict_single_c12w_w8m1k64s2c1.py",
+   "original_sha256": "17d305c1918e5d92c8881fdc36775f0a37c99d9493de6aff2940cf6d6dc1453c"
+  },
+  {
+   "phase": "graph_decode",
+   "key": [
+    128,
+    131072,
+    4096
+   ],
+   "source": "v10/agents/task5/midpipe_selected.py",
+   "splits": 1,
+   "sha256": "ef4020a352615127beaaf212d6f1ba4aec4bf67a7555a9c001ba7de3583313f1",
+   "original_source": "agents/task11/vendor/agents/task5/midpipe_selected.py",
+   "original_sha256": "f163d29e381b657cd283e357ade77043e86deef7e21d27d51d130a5d77be25a9"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    1,
+    4096,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    1,
+    4096,
+    21504
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    1,
+    6144,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    1,
+    21504,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    1,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    2,
+    4096,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    2,
+    4096,
+    21504
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    2,
+    6144,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    2,
+    21504,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    2,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    4,
+    4096,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    4,
+    4096,
+    21504
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    4,
+    6144,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    4,
+    21504,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    4,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    8,
+    4096,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    8,
+    4096,
+    21504
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    8,
+    6144,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    8,
+    21504,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    8,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    16,
+    4096,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    16,
+    4096,
+    21504
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    16,
+    6144,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    16,
+    21504,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  },
+  {
+   "phase": "pure_decode",
+   "key": [
+    16,
+    131072,
+    4096
+   ],
+   "source": "decode_c12w_mma/r30.py",
+   "splits": null,
+   "sha256": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+   "original_source": "agents/task10/r30.py",
+   "original_sha256": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "passed": true,
+  "cuda_initialized": false,
+  "original_source_sha256": "d7ca56a64f8ba8f59f59d6fe6ec80fc06c047e6747c7a8a39c05ebb5c77bcca7",
+  "integer_body_sha256": "882e63c456584dc8532fc91854e5de0adc18c7a1b7bec4a3c8c3379288733786",
+  "source_sha256": "6e28274406a15c6b6e6a0a2b6b8e8bcbbc60e6b9497d680b00328d15edb42e4b",
+  "exact_decode_body_copies": 2,
+  "chunk": 16384,
+  "dynamic_shared_bytes": 98304,
+  "threads": [
+    128,
+    512,
+    1024
+  ],
+  "attributes_configured_before_capture": true,
+  "compiled_island_resources": {
+    "128": {
+      "registers": 38,
+      "stack": 0,
+      "shared": 1040,
+      "local": 0
+    },
+    "512": {
+      "registers": 38,
+      "stack": 0,
+      "shared": 1040,
+      "local": 0
+    },
+    "1024": {
+      "registers": 38,
+      "stack": 0,
+      "shared": 1040,
+      "local": 0
+    }
+  },
+  "compiled_wait_resources": {
+    "registers": 6,
+    "stack": 0,
+    "shared": 1024,
+    "local": 0
+  },
+  "scope": "CPU compile and verbatim integer-body proof only. SM census, all-zero-mask tail, actual129 weights/original operators, graph replay/progress and costs remain worker gates. No engine, BF16 GEMM math or serving admission."
+}

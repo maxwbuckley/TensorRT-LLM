@@ -1,0 +1,24 @@
+{
+  "operator_job": "20261102-120652-codex-sweep-7dbf",
+  "operator_result_sha256": "6a10fe4c0f24ebc1981625186e78a563834cd0b856a2c71677b6967406cd1c81",
+  "original_source_sha256": {
+    "agents/task10/r30.py": "de064a0798dcfc92b6b4eb06c917e479d731ff067d4668a90599766a2fcf39bc",
+    "agents/task10/arena.py": "0fd6c58491a989100095db28b52419566d8b282be19affc6f195595560038a1c",
+    "agents/c12w/archive.py": "63fe962a4c7e0327e2106ece4296279e9374d1468d99c73ba0f2e721907931fb",
+    "agents/c12w/replacement.py": "fcebdf4aab6e074610a36b205b499dde37d3a338732d5ba8553faf8151cfea01",
+    "agents/c12w/cuda_backend.py": "76f4c5628a0887d625e1dbffd6b6a04e0c43d8a297768c7b0fb969ec65d03834",
+    "agents/c12w/prefill.py": "b39a02349b294614997b094d25e4e6308ff14eeb2ea2d1788387a33ddcc63f23",
+    "kbench/problems/decode_c12w_mma/decode_linear.py": "1db205f2c6b745041320635551caa863877b9d34714d51c2a7a93b7e75409786"
+  },
+  "source_sha256": {
+    "kernels/c12w/decode_c12w_mma/r30.py": "335324cfbc634b4eaaf512d668f1ef140d292dc0478e9302ea42c874450c0550",
+    "c12w/arena.py": "d6ddf0ca3a6e6a0cdb44dd6b5c0d4edaca599d1a1dcaa8cf79a1ac1b456fb5bd",
+    "c12w/archive.py": "806dfacfd0bf1f8d111a937a106385d63e9a552fbbc283b02f873e00c49bb917",
+    "c12w/replacement.py": "8ad9f1a680ac4f273b47f45b70c00d504e1a97b3abff6f96a72b16baa2b2c6eb",
+    "c12w/cuda_backend.py": "820e761e26dc845bb6bb42c692f1476ce3241014084dd9efc662899da1feea11",
+    "c12w/prefill.py": "c944631087caec8d9c9b416b16af76c8a9f595adf571da649b59c321851fd426",
+    "kernels/c12w/decode_c12w_mma/decode_linear.py": "c160f702b4a01f4950802d94d0e965037ebd326da31eb7e39ad01882673eb23e"
+  },
+  "scope": "R30 decision of kbench job 7dbf: bit-exact vs F.linear on 25 shapes + 20 tests, speedup 1.283 [1.2817,1.2849] vs native. Pins are of the vendored bytes (header added).",
+  "model_quality_accepted": false
+}
