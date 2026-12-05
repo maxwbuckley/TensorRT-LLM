@@ -40,6 +40,11 @@ fix = true
 force-exclude = true
 exclude = [
     "**3rdparty/**",
+    # Vendored Apertus experiment code: files are sha256-pinned, so never reformat.
+    "tensorrt_llm/_torch/models/apertus_opt/kernels/**",
+    "tensorrt_llm/_torch/models/apertus_opt/plans/**",
+    "tensorrt_llm/_torch/models/apertus_opt/inject/**",
+    "tensorrt_llm/_torch/models/apertus_opt/c12w/**",
     "tensorrt_llm/_torch/attention/backends/prims_ts/**",
     "tensorrt_llm/_torch/visual_gen/cute_dsl_kernels/blackwell/sol_attn/**",
     "triton_kernels/**",

@@ -85,6 +85,13 @@ def load(
     verbose: bool = False,
 ):
     """Build (or reuse) and import an extension."""
+    return _build(prefix, cuda_src, cpp_src, functions, extra_cuda_cflags, verbose)
+
+
+def _build(prefix, cuda_src, cpp_src, functions, extra_cuda_cflags, verbose):
+    # Vendored loaders temporarily rebind ``cuda.load`` to ``load_cached``;
+    # ``load_cached`` builds through this function, not the module attribute,
+    # so a cache miss cannot recurse.
     from torch.utils.cpp_extension import load_inline
 
     cuda_flags = BASE_CUDA_FLAGS + list(extra_cuda_cflags or [])
@@ -141,7 +148,7 @@ def load_cached(
                 "`python -m tensorrt_llm._torch.models.apertus_opt prebuild` or set "
                 "TRTLLM_APERTUS_JIT_BUILD=1"
             )
-        return load(prefix, cuda_src, cpp_src, functions, extra_cuda_cflags, verbose)
+        return _build(prefix, cuda_src, cpp_src, functions, extra_cuda_cflags, verbose)
     spec = importlib.util.spec_from_file_location(name, path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
