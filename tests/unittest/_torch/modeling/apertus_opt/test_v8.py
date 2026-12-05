@@ -87,11 +87,21 @@ def test_qk_pack_bit_exact():
         for shape in cases:
             inputs = problem.make_inputs(shape, seed, state)
             snapshot = {k: v.clone() for k, v in inputs.items() if isinstance(v, torch.Tensor)}
-            out = ext.packed(inputs["qkv"], inputs["qw"], inputs["kw"], inputs["qw"], inputs["qw"],
-                             inputs["eps"], False, 4)
+            out = ext.packed(
+                inputs["qkv"],
+                inputs["qw"],
+                inputs["kw"],
+                inputs["qw"],
+                inputs["qw"],
+                inputs["eps"],
+                False,
+                4,
+            )
             ok, message = problem.check(out, problem.reference(inputs, state), inputs, state)
-            unchanged = all(torch.equal(inputs[k].view(torch.int16), v.view(torch.int16))
-                            for k, v in snapshot.items())
+            unchanged = all(
+                torch.equal(inputs[k].view(torch.int16), v.view(torch.int16))
+                for k, v in snapshot.items()
+            )
             if not ok or not unchanged:
                 failures.append((shape["name"], seed, message, unchanged))
     assert not failures, failures
@@ -139,7 +149,9 @@ def _gemm_inputs(key, seed):
     m, n, k = key
     g = torch.Generator(device="cuda").manual_seed(seed)
     x = torch.randn(m, k, device="cuda", dtype=torch.bfloat16, generator=g)
-    w = (0.02 * torch.randn(n, k, device="cuda", dtype=torch.float32, generator=g)).to(torch.bfloat16)
+    w = (0.02 * torch.randn(n, k, device="cuda", dtype=torch.float32, generator=g)).to(
+        torch.bfloat16
+    )
     return x, w
 
 
@@ -191,8 +203,9 @@ def test_gemm_v5_table_routes():
 
     table = gemm_stack_v5.load_table()
     runtime = gemm_table.Runtime(table)
-    failures, checked = _spot(_by_route(table._ROUTES),
-                              lambda route, key, x, w: runtime.execute(x, w, key, route))
+    failures, checked = _spot(
+        _by_route(table._ROUTES), lambda route, key, x, w: runtime.execute(x, w, key, route)
+    )
     assert {route for route, _ in checked} == set(table._ROUTES.values())
     assert not failures, failures
 
@@ -203,8 +216,10 @@ def test_gemm_lm_head_graph_routes():
 
     table = lm_head_graph.load_table()
     runtime = lm_head_graph.Runtime(table)
-    failures, _ = _spot(_by_route(table._ROUTES, per_route=2),
-                        lambda route, key, x, w: runtime.execute(x, w, key, route))
+    failures, _ = _spot(
+        _by_route(table._ROUTES, per_route=2),
+        lambda route, key, x, w: runtime.execute(x, w, key, route),
+    )
     assert not failures, failures
 
 
@@ -215,7 +230,9 @@ def _v6_keys(choice):
     return sorted(tuple(r["key"]) for r in plan["rows"] if r["choice"] == choice)
 
 
-@pytest.mark.parametrize("entry,choice", [("gemm_dsk", "dsk_frozen1"), ("gemm_dsk_mid", "dsk_mid2")])
+@pytest.mark.parametrize(
+    "entry,choice", [("gemm_dsk", "dsk_frozen1"), ("gemm_dsk_mid", "dsk_mid2")]
+)
 def test_gemm_v6_dsk_routes(entry, choice):
     _opt()
     import importlib
@@ -237,8 +254,10 @@ def test_gemm_v6_ws_frozen_routes():
     from tensorrt_llm._torch.models.apertus_opt.inject._v8_common import load_cached
 
     src, cpp, flags, _ = gemm_prefill_ws._kernel_source()
-    exts = [load_cached("gemm_prefill_ws", src, cpp, gemm_prefill_ws.FUNCTIONS, extra_cuda_cflags=f)
-            for f in flags]
+    exts = [
+        load_cached("gemm_prefill_ws", src, cpp, gemm_prefill_ws.FUNCTIONS, extra_cuda_cflags=f)
+        for f in flags
+    ]
     runtime = gemm_prefill_ws._Runtime(exts)
     keys = _v6_keys("ws_frozen")
     keys = [k for k in keys if k[0] <= 2048] + [k for k in keys if k[0] == 8192][:1]
@@ -256,8 +275,15 @@ def test_gemm_v7_selected_routes():
     keys = [k for k in sorted(routes) if k in runtime.entries]
     assert runtime.skipped or len(keys) == len(routes)
     failures, checked = _spot({"v7": keys}, lambda _, key, x, w: runtime.run(x, w, key))
-    print(json.dumps({"checked": len(checked), "skipped": {str(k): v for k, v in runtime.skipped.items()},
-                      "kinds": sorted({runtime.entries[k][0] for k in keys})}))
+    print(
+        json.dumps(
+            {
+                "checked": len(checked),
+                "skipped": {str(k): v for k, v in runtime.skipped.items()},
+                "kinds": sorted({runtime.entries[k][0] for k in keys}),
+            }
+        )
+    )
     assert not failures, failures
 
 
@@ -267,7 +293,7 @@ PROMPTS = [
     "The capital of Switzerland is",
     "Write a short poem about the Alps in spring.",
     "Explain in two sentences why the sky is blue.",
-    "def fibonacci(n):\n    \"\"\"Return the n-th Fibonacci number.\"\"\"\n",
+    'def fibonacci(n):\n    """Return the n-th Fibonacci number."""\n',
 ]
 
 
@@ -337,7 +363,9 @@ def _compare(stock_path, arm_path):
         for i, (a, b) in enumerate(zip(stock[group], arm[group])):
             first = next((j for j, (x, y) in enumerate(zip(a, b)) if x != y), None)
             same = sum(x == y for x, y in zip(a, b))
-            rows.append({"group": group, "prompt": i, "match": f"{same}/{len(a)}", "first_diff": first})
+            rows.append(
+                {"group": group, "prompt": i, "match": f"{same}/{len(a)}", "first_diff": first}
+            )
     print(json.dumps(rows, indent=1))
     total = sum(int(r["match"].split("/")[0]) for r in rows)
     count = sum(int(r["match"].split("/")[1]) for r in rows)
@@ -350,8 +378,9 @@ def _composition(out):
     on the same input and compare q, K and V bit for bit; plus the bounded block-table check."""
     import random
 
-    os.environ.update(TRTLLM_APERTUS_OPT="v8mixed", APERTUS_BLKOFF_CHECK="1",
-                      TLLM_WORKER_USE_SINGLE_PROCESS="1")
+    os.environ.update(
+        TRTLLM_APERTUS_OPT="v8mixed", APERTUS_BLKOFF_CHECK="1", TLLM_WORKER_USE_SINGLE_PROCESS="1"
+    )
     import tensorrt_llm._torch.models.modeling_apertus  # noqa: F401  (installs the patches)
     from tensorrt_llm import SamplingParams
     from tensorrt_llm._torch.attention.backends.fmha.utils import get_bmm1_scale
@@ -368,8 +397,12 @@ def _composition(out):
         def __getattr__(self, name):
             return getattr(real, name)
 
-        def fused_into(self, qkv, q_out, qw, kw, eps, table, seq_lens, pt_ptr, max_pages, pool_ptr, pdl, warps):
-            real.fused_into(qkv, q_out, qw, kw, eps, table, seq_lens, pt_ptr, max_pages, pool_ptr, pdl, warps)
+        def fused_into(
+            self, qkv, q_out, qw, kw, eps, table, seq_lens, pt_ptr, max_pages, pool_ptr, pdl, warps
+        ):
+            real.fused_into(
+                qkv, q_out, qw, kw, eps, table, seq_lens, pt_ptr, max_pages, pool_ptr, pdl, warps
+            )
             p, fmha = cur["params"], cur["self"]
             attn, meta, fwd = p.attn, p.meta, p.fwd
             B = p.batch_size
@@ -378,33 +411,89 @@ def _composition(out):
 
             def args(inp):
                 return (
-                    inp, p.workspace, p.sequence_lengths, None, None,
-                    meta.kv_cache_block_offsets, meta.host_kv_cache_pool_pointers, meta.host_kv_cache_pool_mapping,
-                    fwd.kv_scale_orig_quant, fwd.kv_scale_quant_orig, fwd.out_scale,
-                    attn.rotary_inv_freq, attn.rotary_cos_sin, fwd.mrope_position_deltas,
-                    attn.local_layer_idx, p.seq_offset, attn.num_heads, attn.num_kv_heads, attn.head_dim,
-                    p.tokens_per_block, attn.quant_mode, p.max_attention_window_size,
-                    p.cyclic_attention_window_size, p.num_tokens, B, 1, p.max_past_kv_length,
-                    rope.dim, rope.theta, int(rope.scale_type), rope.scale, rope.max_positions,
-                    attn.position_embedding_type, get_bmm1_scale(attn), 1.0, False, 1, 0, fmha._mp_count or 170,
-                    p.total_num_blocks, p.kv_factor, True, False)
+                    inp,
+                    p.workspace,
+                    p.sequence_lengths,
+                    None,
+                    None,
+                    meta.kv_cache_block_offsets,
+                    meta.host_kv_cache_pool_pointers,
+                    meta.host_kv_cache_pool_mapping,
+                    fwd.kv_scale_orig_quant,
+                    fwd.kv_scale_quant_orig,
+                    fwd.out_scale,
+                    attn.rotary_inv_freq,
+                    attn.rotary_cos_sin,
+                    fwd.mrope_position_deltas,
+                    attn.local_layer_idx,
+                    p.seq_offset,
+                    attn.num_heads,
+                    attn.num_kv_heads,
+                    attn.head_dim,
+                    p.tokens_per_block,
+                    attn.quant_mode,
+                    p.max_attention_window_size,
+                    p.cyclic_attention_window_size,
+                    p.num_tokens,
+                    B,
+                    1,
+                    p.max_past_kv_length,
+                    rope.dim,
+                    rope.theta,
+                    int(rope.scale_type),
+                    rope.scale,
+                    rope.max_positions,
+                    attn.position_embedding_type,
+                    get_bmm1_scale(attn),
+                    1.0,
+                    False,
+                    1,
+                    0,
+                    fmha._mp_count or 170,
+                    p.total_num_blocks,
+                    p.kv_factor,
+                    True,
+                    False,
+                )
 
             pool_view = cur.get(("pool", attn.local_layer_idx))
             pos = (p.sequence_lengths[:B] - 1).long()
-            if pool_view is None:  # first (eager) call per layer: TRT-LLM's pool tensor from a dry preprocess
+            if (
+                pool_view is None
+            ):  # first (eager) call per layer: TRT-LLM's pool tensor from a dry preprocess
                 res = thop.trtllm_gen_generation_preprocess(*args(normed), skip_fmha_workspace=True)
                 if res[1].data_ptr() != pool_ptr:
                     raise RuntimeError("TRT-LLM pool base != fused pool_ptr")
 
                 class _Raw:  # page p of this layer at pool_ptr + p * 64 KB, as XQA / KVBlockArray address it
-                    __cuda_array_interface__ = {"shape": (1 << 20, 8, 32, 128), "typestr": "<i2",
-                                                "data": (pool_ptr, False), "version": 3, "strides": None}
+                    __cuda_array_interface__ = {
+                        "shape": (1 << 20, 8, 32, 128),
+                        "typestr": "<i2",
+                        "data": (pool_ptr, False),
+                        "version": 3,
+                        "strides": None,
+                    }
 
                 pool_view = torch.as_tensor(_Raw(), device=qkv.device).view(torch.bfloat16)
                 cur[("pool", attn.local_layer_idx)] = pool_view
                 # the dry run rewrote the slots with stock values: redo the fused kernel
-                real.fused_into(qkv, q_out, qw, kw, eps, table, seq_lens, pt_ptr, max_pages, pool_ptr, pdl, warps)
-            bt = meta.kv_cache_block_offsets[cur["pool_idx"](meta, attn.local_layer_idx)].narrow(0, p.seq_offset, B)
+                real.fused_into(
+                    qkv,
+                    q_out,
+                    qw,
+                    kw,
+                    eps,
+                    table,
+                    seq_lens,
+                    pt_ptr,
+                    max_pages,
+                    pool_ptr,
+                    pdl,
+                    warps,
+                )
+            bt = meta.kv_cache_block_offsets[cur["pool_idx"](meta, attn.local_layer_idx)].narrow(
+                0, p.seq_offset, B
+            )
             ar = torch.arange(B, device=qkv.device)
             kp = (bt[ar, 0, pos // 32] & 0x7FFFFFFF).long()
             vp = (bt[ar, 1, pos // 32] & 0x7FFFFFFF).long()
@@ -417,7 +506,9 @@ def _composition(out):
             ref_v = pool_view[vp, :, slot, :]
             s = stats.setdefault(B, torch.zeros(4, device="cuda", dtype=torch.float64))
             s[0] += 1
-            s[1] += (q_out.reshape(B, -1).view(torch.int16) != ref_q.view(torch.int16)).sum().double()
+            s[1] += (
+                (q_out.reshape(B, -1).view(torch.int16) != ref_q.view(torch.int16)).sum().double()
+            )
             s[2] += (mine_k.view(torch.int16) != ref_k.view(torch.int16)).sum().double()
             s[3] += (mine_v.view(torch.int16) != ref_v.view(torch.int16)).sum().double()
             # stock rewrote the cache with its values; put ours back
@@ -455,8 +546,12 @@ def _composition(out):
         apertus_opt.assert_ready(require_hits=True)
         status = apertus_opt.status()
         block = status["blkoff_bounded"]["check_mismatch_compared"]
-        receipt = dict(passed=bool(bad == 0 and rows and block and block[0] == 0 and block[1] > 0),
-                       qkv_rows=rows, bounded_mismatch_compared=block, status=status)
+        receipt = dict(
+            passed=bool(bad == 0 and rows and block and block[0] == 0 and block[1] > 0),
+            qkv_rows=rows,
+            bounded_mismatch_compared=block,
+            status=status,
+        )
     finally:
         llm.shutdown()
     Path(out).write_text(json.dumps(receipt, indent=1, default=str) + "\n")

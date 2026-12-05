@@ -31,8 +31,15 @@ SCHED_GUARD = "attn_sched_guard"
 
 # Every kv12 / spec stack starts with attn_exclusive: it refuses other stacks' entries before anything is patched.
 # t18/t19 arm kv12dh / kv12dhc: MID without fa2_prefill, then kv12 and blkoff_bounded (sched_guard default-on).
-KV12_ENTRIES = ("attn_exclusive", *_GEMM_HEAD, *_GEMM_TAIL, "attn_kv12_checkpoint", "attn_kv12", "attn_blkoff_bounded",
-                SCHED_GUARD)
+KV12_ENTRIES = (
+    "attn_exclusive",
+    *_GEMM_HEAD,
+    *_GEMM_TAIL,
+    "attn_kv12_checkpoint",
+    "attn_kv12",
+    "attn_blkoff_bounded",
+    SCHED_GUARD,
+)
 KV12_ENV = {
     "APERTUS_KV12_LAYOUT": "dense",
     "APERTUS_KV12_HOST_TIER": "1",
@@ -42,8 +49,16 @@ KV12_ENV = {
 }
 
 # t20 arm adapt: MID (with the t19 fa2_prefill fork), fds_qkr (t20), blkoff_bounded (t19 fork), sa_draft_fix.
-SPEC_ENTRIES = ("attn_exclusive", *_GEMM_HEAD, "attn_fa2_prefill", *_GEMM_TAIL, "attn_fds_qkr", "attn_blkoff_bounded",
-                "attn_sa_draft_fix", SCHED_GUARD)
+SPEC_ENTRIES = (
+    "attn_exclusive",
+    *_GEMM_HEAD,
+    "attn_fa2_prefill",
+    *_GEMM_TAIL,
+    "attn_fds_qkr",
+    "attn_blkoff_bounded",
+    "attn_sa_draft_fix",
+    SCHED_GUARD,
+)
 SPEC_ENV = {
     "APERTUS_SPEC_STACK": "1",
     "APERTUS_SPEC_MAX_TOKENS": "64",

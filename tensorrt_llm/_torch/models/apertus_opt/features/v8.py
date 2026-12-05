@@ -18,7 +18,7 @@ from __future__ import annotations
 
 import importlib
 
-from .. import _ENTRY_PACKAGE, _active, Feature, register
+from .. import _ENTRY_PACKAGE, Feature, _active, register
 
 # Install order of the measured recipe (ApertusBench task9 acceptance.json); each later
 # entry wraps the earlier ones, so the order fixes the dispatch order.

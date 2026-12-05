@@ -22,7 +22,7 @@ import argparse
 import importlib
 import os
 
-from . import FEATURES, _ENTRY_PACKAGE, _jit, _load_features
+from . import _ENTRY_PACKAGE, FEATURES, _jit, _load_features
 
 
 def _entries(names):

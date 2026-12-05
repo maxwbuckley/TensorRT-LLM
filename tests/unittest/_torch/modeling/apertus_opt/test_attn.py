@@ -52,7 +52,9 @@ import pytest
 HERE = Path(__file__).resolve().parent
 DATA = HERE / "attn_testdata"
 REPO = HERE.parents[4]
-MODEL = Path(os.path.expanduser(os.environ.get("APERTUS_MODEL", "~/models/swiss-ai/Apertus-v1.5-8B")))
+MODEL = Path(
+    os.path.expanduser(os.environ.get("APERTUS_MODEL", "~/models/swiss-ai/Apertus-v1.5-8B"))
+)
 
 
 def _sm120():
@@ -64,8 +66,10 @@ def _sm120():
 
 
 SM120 = pytest.mark.skipif(not _sm120(), reason="attn kernels are SM120-only")
-ENGINE = pytest.mark.skipif(not (_sm120() and (MODEL / "config.json").exists()),
-                            reason="needs SM120 and the Apertus-v1.5-8B checkpoint")
+ENGINE = pytest.mark.skipif(
+    not (_sm120() and (MODEL / "config.json").exists()),
+    reason="needs SM120 and the Apertus-v1.5-8B checkpoint",
+)
 
 
 def _out_dir(tmp_path):
@@ -78,10 +82,18 @@ def _run(args, tmp_path, name, env=None, timeout=None):
     """Run one harness in its own process; return its stdout lines (also logged)."""
     out = _out_dir(tmp_path)
     full_env = dict(os.environ, ATTN_TEST_OUT=str(out), **(env or {}))
-    full_env["PYTHONPATH"] = os.pathsep.join(p for p in (str(REPO), full_env.get("PYTHONPATH", "")) if p)
+    full_env["PYTHONPATH"] = os.pathsep.join(
+        p for p in (str(REPO), full_env.get("PYTHONPATH", "")) if p
+    )
     timeout = timeout or int(os.environ.get("ATTN_TEST_TIMEOUT", 3600))
-    proc = subprocess.run([sys.executable, *map(str, args)], cwd=DATA, env=full_env, capture_output=True, text=True,
-                          timeout=timeout)
+    proc = subprocess.run(
+        [sys.executable, *map(str, args)],
+        cwd=DATA,
+        env=full_env,
+        capture_output=True,
+        text=True,
+        timeout=timeout,
+    )
     (out / f"{name}.log").write_text(proc.stdout + "\n--- stderr ---\n" + proc.stderr)
     assert proc.returncode == 0, f"{name} exited {proc.returncode}: {proc.stderr[-3000:]}"
     return proc.stdout.splitlines()
@@ -136,8 +148,10 @@ def test_provenance_hashes():
             assert key in meta, (rel, key)
 
 
-@pytest.mark.parametrize("name", ["kv12_chunked.yaml", "kv12_unchunked.yaml", "spec_adaptive.yaml",
-                                  "spec_static_sa4.yaml"])
+@pytest.mark.parametrize(
+    "name",
+    ["kv12_chunked.yaml", "kv12_unchunked.yaml", "spec_adaptive.yaml", "spec_static_sa4.yaml"],
+)
 def test_shipped_configs_parse(name):
     import yaml
 
@@ -159,24 +173,43 @@ def test_shipped_configs_parse(name):
             assert args.speculative_config.draft_len_schedule == {1: 6, 16: 3, 32: 1}
 
 
-@pytest.mark.parametrize("env", [{"TRTLLM_APERTUS_OPT": "kv12,v8mixed"}, {"TRTLLM_APERTUS_OPT": "spec,v8"},
-                                 {"TRTLLM_APERTUS_INJECT": "attn_exclusive,fa2_prefill,attn_kv12"}],
-                         ids=["kv12+v8mixed", "spec+v8", "inject-foreign"])
+@pytest.mark.parametrize(
+    "env",
+    [
+        {"TRTLLM_APERTUS_OPT": "kv12,v8mixed"},
+        {"TRTLLM_APERTUS_OPT": "spec,v8"},
+        {"TRTLLM_APERTUS_INJECT": "attn_exclusive,fa2_prefill,attn_kv12"},
+    ],
+    ids=["kv12+v8mixed", "spec+v8", "inject-foreign"],
+)
 def test_refuses_other_stacks(env):
     """Combining with another Apertus stack fails at install, before any entry patches anything."""
-    full = {k: v for k, v in os.environ.items() if not k.startswith(("TRTLLM_APERTUS_", "APERTUS_"))}
+    full = {
+        k: v for k, v in os.environ.items() if not k.startswith(("TRTLLM_APERTUS_", "APERTUS_"))
+    }
     full.update(env, CUDA_VISIBLE_DEVICES="")
     full["PYTHONPATH"] = os.pathsep.join(p for p in (str(REPO), full.get("PYTHONPATH", "")) if p)
-    code = ("from tensorrt_llm._torch.models import apertus_opt\n"
-            "try:\n    apertus_opt.install_from_env()\nexcept (ValueError, RuntimeError) as e:\n"
-            "    print('REFUSED', type(e).__name__, apertus_opt.active_entries())\n")
-    proc = subprocess.run([sys.executable, "-c", code], env=full, capture_output=True, text=True, timeout=600)
-    assert "REFUSED" in proc.stdout and proc.stdout.rstrip().endswith("()"), proc.stdout + proc.stderr[-2000:]
+    code = (
+        "from tensorrt_llm._torch.models import apertus_opt\n"
+        "try:\n    apertus_opt.install_from_env()\nexcept (ValueError, RuntimeError) as e:\n"
+        "    print('REFUSED', type(e).__name__, apertus_opt.active_entries())\n"
+    )
+    proc = subprocess.run(
+        [sys.executable, "-c", code], env=full, capture_output=True, text=True, timeout=600
+    )
+    assert "REFUSED" in proc.stdout and proc.stdout.rstrip().endswith("()"), (
+        proc.stdout + proc.stderr[-2000:]
+    )
 
 
 def test_sched_guard_unit(tmp_path):
-    lines = _run([DATA / "sched_guard_unit.py"], tmp_path, "sched_guard_unit", env={"CUDA_VISIBLE_DEVICES": ""},
-                 timeout=600)
+    lines = _run(
+        [DATA / "sched_guard_unit.py"],
+        tmp_path,
+        "sched_guard_unit",
+        env={"CUDA_VISIBLE_DEVICES": ""},
+        timeout=600,
+    )
     assert "VERDICT PASS" in lines, lines
 
 
@@ -192,25 +225,36 @@ KERNEL_CASES = [
 
 
 @SM120
-@pytest.mark.parametrize("problem,kernel", KERNEL_CASES, ids=[f"{p}-{k[:-3]}" for p, k in KERNEL_CASES])
+@pytest.mark.parametrize(
+    "problem,kernel", KERNEL_CASES, ids=[f"{p}-{k[:-3]}" for p, k in KERNEL_CASES]
+)
 def test_kernel_problem(problem, kernel, tmp_path):
-    lines = _run([DATA / "run_problem.py", problem, kernel], tmp_path, f"problem_{problem}_{kernel[:-3]}")
+    lines = _run(
+        [DATA / "run_problem.py", problem, kernel], tmp_path, f"problem_{problem}_{kernel[:-3]}"
+    )
     assert "VERDICT PASS" in lines, lines[-20:]
 
 
 @SM120
 @pytest.mark.parametrize("reader", ["fds12d_t512.py", "fds12d.py"])
 def test_kv12d_exact(reader, tmp_path):
-    lines = _run([DATA / "kv12d_exact.py"], tmp_path, f"kv12d_exact_{reader[:-3]}", env={"KV12D_READER": reader})
+    lines = _run(
+        [DATA / "kv12d_exact.py"],
+        tmp_path,
+        f"kv12d_exact_{reader[:-3]}",
+        env={"KV12D_READER": reader},
+    )
     assert "VERDICT BIT-EXACT" in lines, lines[-20:]
 
 
 @SM120
 def test_sa_draft_stride_repro(tmp_path):
     """Documents https://github.com/NVIDIA/TensorRT-LLM/issues/21820 (fixed upstream by #21821)."""
-    lines = _run([DATA / "repro_sa_draft_stride.py"], tmp_path, "repro_sa_draft_stride", timeout=900)
+    lines = _run(
+        [DATA / "repro_sa_draft_stride.py"], tmp_path, "repro_sa_draft_stride", timeout=900
+    )
     text = "\n".join(lines)
-    result = json.loads(text[text.index("{"):text.rindex("}") + 1])
+    result = json.loads(text[text.index("{") : text.rindex("}") + 1])
     control = result.get("extend:A_control_width4", {})
     assert control.get("ok") is True, result
     # Either the bug is present in this TensorRT-LLM (then sa_draft_fix is needed) or it has been fixed.
@@ -234,7 +278,9 @@ def test_kv12_fail_closed(case, tmp_path):
 @ENGINE
 @pytest.mark.parametrize("mode", ["eager", "graph"])
 def test_kv12_inengine_mirror(mode, tmp_path):
-    rows = _json_lines(_run([DATA / "inengine_kv12d.py", mode], tmp_path, f"inengine_{mode}"), "verdict")
+    rows = _json_lines(
+        _run([DATA / "inengine_kv12d.py", mode], tmp_path, f"inengine_{mode}"), "verdict"
+    )
     assert rows and rows[-1]["verdict"] == "BIT-EXACT", rows[-1:] or "no verdict"
 
 
@@ -247,7 +293,9 @@ CHUNK_CASES = {
 @ENGINE
 @pytest.mark.parametrize("case", list(CHUNK_CASES))
 def test_kv12_chunked_mirror(case, tmp_path):
-    rows = _json_lines(_run([DATA / "chunk19.py", *CHUNK_CASES[case]], tmp_path, f"chunk19_{case}"), "t19chunk")
+    rows = _json_lines(
+        _run([DATA / "chunk19.py", *CHUNK_CASES[case]], tmp_path, f"chunk19_{case}"), "t19chunk"
+    )
     assert rows and rows[-1]["t19chunk"]["verdict"] == "BIT-EXACT", rows[-1:] or "no result"
 
 
@@ -255,8 +303,12 @@ def test_kv12_chunked_mirror(case, tmp_path):
 def test_kv12_host_tier_digest_verify_small(tmp_path):
     """Small version: chunk19's 12,288-token-pool case with digests checked on every suspend / resume."""
     opts = "isl=3000,nreq=12,osl=256,mnt=2048,maxtok=12288,host,tag=verify"
-    lines = _run([DATA / "chunk19.py", "graph", "dense", opts],
-                 tmp_path, "chunk19_host_verify", env={"APERTUS_KV12_TIER_VERIFY": "1"})
+    lines = _run(
+        [DATA / "chunk19.py", "graph", "dense", opts],
+        tmp_path,
+        "chunk19_host_verify",
+        env={"APERTUS_KV12_TIER_VERIFY": "1"},
+    )
     result = _json_lines(lines, "t19chunk")[-1]["t19chunk"]
     assert result["verdict"] == "BIT-EXACT", result
     tier = result["host_tier"]
@@ -264,14 +316,19 @@ def test_kv12_host_tier_digest_verify_small(tmp_path):
 
 
 @ENGINE
-@pytest.mark.skipif(os.environ.get("ATTN_LONG_TESTS") != "1",
-                    reason="over an hour on an RTX 5090 (48 x 4k tokens, suspension only); set ATTN_LONG_TESTS=1")
+@pytest.mark.skipif(
+    os.environ.get("ATTN_LONG_TESTS") != "1",
+    reason="over an hour on an RTX 5090 (48 x 4k tokens, suspension only); set ATTN_LONG_TESTS=1",
+)
 def test_kv12_host_tier_digest_verify(tmp_path):
     """Round trips through the host tier keep every page byte (64-bit digests, suspend vs resume)."""
     # ApertusBench job cf68's case: recompute-pause off, so KV pressure is resolved by suspension to the host tier;
     # a digest mismatch raises inside the engine and shows up as request errors.
-    lines = _run([DATA / "diag17.py", "kv12d", "2000", "48", "48", "norecompute,host,verify", "2048"], tmp_path,
-                 "diag17_host_verify")
+    lines = _run(
+        [DATA / "diag17.py", "kv12d", "2000", "48", "48", "norecompute,host,verify", "2048"],
+        tmp_path,
+        "diag17_host_verify",
+    )
     summary = _json_lines(lines, "summary")[-1]["summary"]
     assert summary["errors"] == 0, summary
     tier = summary.get("host_tier") or {}
@@ -283,7 +340,9 @@ def test_kv12_host_tier_digest_verify(tmp_path):
 def test_repro18(guard, tmp_path):
     """Stock TensorRT-LLM deadlocks (https://github.com/NVIDIA/TensorRT-LLM/issues/21826); the guard completes."""
     args = [DATA / "repro18.py", "--model", MODEL] + (["--guard"] if guard else [])
-    repro = _json_lines(_run(args, tmp_path, f"repro18_{'guard' if guard else 'stock'}"), "repro")[-1]["repro"]
+    repro = _json_lines(_run(args, tmp_path, f"repro18_{'guard' if guard else 'stock'}"), "repro")[
+        -1
+    ]["repro"]
     if guard:
         assert repro["errors"] == 0 and repro["completed"] == 12, repro
 
@@ -313,16 +372,36 @@ def test_smoke_vs_stock(feature, tmp_path):
     stock = _smoke("stock", SMOKES[feature], tmp_path)
     # Greedy decoding through different (exact-in-bf16 but differently rounded) kernels may diverge after a
     # near-tie; the first tokens must agree.
-    assert all(t[:4] == s[:4] for t, s in zip(result["tokens"], stock["tokens"])), (result["texts"], stock["texts"])
-    print(json.dumps({"feature": feature, "token_agreement_vs_stock": _agreement(result["tokens"], stock["tokens"])}))
+    assert all(t[:4] == s[:4] for t, s in zip(result["tokens"], stock["tokens"])), (
+        result["texts"],
+        stock["texts"],
+    )
+    print(
+        json.dumps(
+            {
+                "feature": feature,
+                "token_agreement_vs_stock": _agreement(result["tokens"], stock["tokens"]),
+            }
+        )
+    )
 
 
 def _compare_cli(a, b):
     ra, rb = json.loads(Path(a).read_text()), json.loads(Path(b).read_text())
-    per = [next((i for i, (x, y) in enumerate(zip(ta, tb)) if x != y), len(ta)) for ta, tb in
-           zip(ra["tokens"], rb["tokens"])]
-    print(json.dumps({"a": ra["feature"], "b": rb["feature"], "agreement": _agreement(ra["tokens"], rb["tokens"]),
-                      "first_divergence": per}))
+    per = [
+        next((i for i, (x, y) in enumerate(zip(ta, tb)) if x != y), len(ta))
+        for ta, tb in zip(ra["tokens"], rb["tokens"])
+    ]
+    print(
+        json.dumps(
+            {
+                "a": ra["feature"],
+                "b": rb["feature"],
+                "agreement": _agreement(ra["tokens"], rb["tokens"]),
+                "first_divergence": per,
+            }
+        )
+    )
 
 
 if __name__ == "__main__":
