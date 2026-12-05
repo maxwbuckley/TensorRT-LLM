@@ -268,3 +268,11 @@ def _alias_language_model_quant_names(model_config: ModelConfig) -> None:
         for key, value in updates.items():
             setattr(model_config, key, value)
         model_config._frozen = frozen
+
+
+# Experimental optimizations, all off unless TRTLLM_APERTUS_OPT or
+# TRTLLM_APERTUS_INJECT is set; see apertus_opt/README.md. This runs after every
+# class above is defined, so the patches can bind to them.
+from .apertus_opt import install_from_env as _install_apertus_opt  # noqa: E402
+
+_install_apertus_opt()

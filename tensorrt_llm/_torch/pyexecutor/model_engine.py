@@ -4,6 +4,7 @@
 import functools
 import math
 import os
+import sys
 from abc import ABC, abstractmethod
 from collections import defaultdict
 from contextlib import contextmanager
@@ -1013,6 +1014,11 @@ class PyTorchModelEngine(ModelEngine):
                resource_manager: Optional[ResourceManager] = None) -> None:
         """Run model warmup and record its total wall-clock duration."""
         self._warmup_impl(resource_manager)
+        # Experimental Apertus optimizations report whether their patches bound
+        # and were captured; the module is only loaded when an Apertus model is.
+        apertus_opt = sys.modules.get("tensorrt_llm._torch.models.apertus_opt")
+        if apertus_opt is not None:
+            apertus_opt.check_ready_after_warmup()
 
     def _warmup_impl(self,
                      resource_manager: Optional[ResourceManager] = None
