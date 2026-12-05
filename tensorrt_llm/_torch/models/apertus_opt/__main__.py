@@ -20,15 +20,23 @@ CPU, into the JIT cache, so engine startup only loads them.
 
 import argparse
 import importlib
+import os
 
 from . import FEATURES, _ENTRY_PACKAGE, _jit, _load_features
 
 
 def _entries(names):
+    """Entries to build, applying each named feature's env defaults first, as
+    ``install_from_env`` does, so kernels are built for the recipe's settings."""
     _load_features()
     entries = []
     for name in names:
-        group = FEATURES[name].entries if name in FEATURES else (name,)
+        if name in FEATURES:
+            for key, value in FEATURES[name].env_defaults.items():
+                os.environ.setdefault(key, value)
+            group = FEATURES[name].entries
+        else:
+            group = (name,)
         entries.extend(e for e in group if e not in entries)
     return entries
 
