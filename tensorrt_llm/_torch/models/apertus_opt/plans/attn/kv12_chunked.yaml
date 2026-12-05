@@ -1,0 +1,20 @@
+# kv12 (TRTLLM_APERTUS_OPT=kv12) as measured in claude-attn task 19, arm kv12dhc: dense layout, TRT-LLM's default
+# host KV tier, chunked prefill with a 2048-token step budget. Engine settings = agents/scripts/t19/t19_e2e.yaml.
+# Use with: LLM(model, **yaml.safe_load(...)) or trtllm-serve <model> --config kv12_chunked.yaml
+# Requirements kv12 checks at run time: KVCacheManagerV2, tokens_per_block 32, no block reuse, bf16 KV,
+# no KV connector, no beams, TP1/PP1, SM120. host_cache_size is left unset (TRT-LLM's default host tier;
+# APERTUS_KV12_HOST_TIER=1 is part of the feature's defaults).
+max_batch_size: 128
+max_num_tokens: 2048
+max_seq_len: 9216
+enable_chunked_prefill: true
+kv_cache_config:
+  free_gpu_memory_fraction: 0.9
+  enable_block_reuse: false
+  tokens_per_block: 32
+  use_kv_cache_manager_v2: true
+cuda_graph_config:
+  enable_padding: true
+  max_batch_size: 128
+disable_overlap_scheduler: false
+attn_backend: TRTLLM

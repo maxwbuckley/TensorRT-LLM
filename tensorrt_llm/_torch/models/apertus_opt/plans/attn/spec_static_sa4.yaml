@@ -1,0 +1,23 @@
+# Static SA speculation with 4 drafts, claude-attn task 19 arm stacksa (the measured E2E: TPOT -33% at c1 ... +38% at
+# c72 vs no speculation). That arm ran the spec stack WITHOUT attn_gemm_dsk / attn_gemm_dsk_mid (no routes for the
+# verify-step M; they fall back per call but fail static-k readiness) and without attn_sa_draft_fix, so reproduce it with
+#   TRTLLM_APERTUS_INJECT=attn_gemm_stack_v4,attn_qk_norm_packed,attn_up_xielu_lut,attn_fa2_prefill,attn_gemm_prefill_ws,attn_fds_qkr,attn_blkoff_bounded,attn_sched_guard
+#   APERTUS_SPEC_STACK=1 APERTUS_FDS_KERNEL=kbench/problems/attn_decode_split/fds_final.py APERTUS_QKR_ALL=1
+# (APERTUS_SPEC_MAX_TOKENS was left at its default, 40, in t19.)
+max_batch_size: 128
+max_num_tokens: 8192
+max_seq_len: 9216
+kv_cache_config:
+  free_gpu_memory_fraction: 0.9
+  enable_block_reuse: false
+  tokens_per_block: 32
+  use_kv_cache_manager_v2: true
+cuda_graph_config:
+  enable_padding: true
+  max_batch_size: 128
+disable_overlap_scheduler: false
+attn_backend: TRTLLM
+speculative_config:
+  decoding_type: SA
+  max_draft_len: 4
+  max_matching_ngram_size: 3

@@ -1,0 +1,610 @@
+{
+ "tensorrt_llm/_torch/models/apertus_opt/inject/_attn_fusion_source.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/fusion_source.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "775ba2e97a55c72e1d0fcc52e07e7676d860735dbcc181765a0cf5cb2c1e1842",
+  "vendored_sha256": "9c66d5a2573645407965ba93315a6aa6fae93c765d583eed9bf63ed552d668d0",
+  "why": "header + kernel directory; trtllm-build checkout check -> version check; kernel pins"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/_attn_guard17.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t17/guard17.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "ff198e0ee0d4e176bbaeb08d6e65881cc3b3dede9330970b6b676c4d340ecf3c",
+  "vendored_sha256": "5ae281002b54f6596d9fcabd689768a79ebc2047db2c8a34ddc8dd91be3ca420",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_blkoff_bounded.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t19/blkoff_bounded.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "cfffc4218b459e575d5e46b38d75a82f783e4147200e3eb6744e20a97147db6c",
+  "vendored_sha256": "403a5b17952a88709b8951f0528ebfe257183fa469c49a686b139f3ef4dbb7ac",
+  "why": "header + kernel path; pin"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_fa2_prefill.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t19/fa2_prefill.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "396c9a61db9fb91462ff0569c7ab765d82e48853807350ff2e3f9f44d8f6c249",
+  "vendored_sha256": "4d0d2b96e38a461b673e8f667fbe01550fc4e6c7408590cfab31d0358715ffc2",
+  "why": "header + kernel paths; pins"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_fds_qkr.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t20/fds_qkr.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "673e8df285f78f3cbabee81b950e4dc9e6ff44569a589408c88ab1a6b481be46",
+  "vendored_sha256": "b05a8e05a13b959f75536b392a3f66e4fba5388922308449b34a532f1a473466",
+  "why": "header + kernel paths; pins (fds_final.py pinned, default fds_final.py); registry lookup; attn_ module names"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_gemm_dsk.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_dsk.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "c07292162452a76c1685a2d3c8ab323063e99da1f792192f0dbf749d2e337e0f",
+  "vendored_sha256": "70f3f30c47433fddf332dfa06be1a8436271a2f99c8cbebe58cc1337fc858d21",
+  "why": "header + kernel path; pin"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_gemm_dsk_mid.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t11/gemm_dsk_mid.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "a7b0646f2d73eff7312c4e5dc7696bdba7d6c5bdb22061aae44b14eb2118ef71",
+  "vendored_sha256": "e6cb4443c1480db26014b29271fbb127788081724135d2fb96d5326c9884c77c",
+  "why": "header + kernel path; pin"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_gemm_prefill_ws.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_prefill_ws.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "9880dbcc92267b6cfa091e48dcf0d9baed37f07aff2a228dfc619bc221d413f7",
+  "vendored_sha256": "b74d72cec7e881f6ca50c3edb2b4acab3503a940b97c5d78931212ab9b548e63",
+  "why": "header + kernel path; pin"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_gemm_stack_v4.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_stack_v4.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "8aeea1494c78e1fc642be9710a756d5521f523fff3d96438e6e2b809defcea50",
+  "vendored_sha256": "994a2664ff5324f2b591bfbce744732e12306e6ca140cc50e3fb5f38228db874",
+  "why": "header + attn_ module names; table pin"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_gemm_table.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/gemm_table.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "0586225a482709b596e3bd74fe39e687f776063f190764852d524c6dfc0e0ff9",
+  "vendored_sha256": "f219c083e9796fa40857d98e747ab0b2618769dd3fb171a9581a8ccca48421fb",
+  "why": "header + table directory -> kernels/attn"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_kv12.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t15/kv12.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "0d8e8afe9ebe6af7f5a5dba5e857d4769de68d7eec43bc4fd9b83ab6b3fb5f07",
+  "vendored_sha256": "70757321b3e9fd109e29708a8ce6e35e7b6d4f9abf76bd04e0bc313ccf3cf868",
+  "why": "header + kernel/plan paths; pins; registry lookups; attn_ module names"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_lm_head_graph.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/lm_head_graph.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "bb4dd94db25826495cbdb0e363473592a8164d5ad371d98a0d4ff5ca98c7efea",
+  "vendored_sha256": "78f22d2c5c78f301b09562cee0c5f060ecfe233f0b96959bdab43e471aa91ca0",
+  "why": "header + table directory -> kernels/attn; table pin"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_qk_norm_packed.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/qk_norm_packed.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "aab8438aa7edc62b6bfd0e8bcedf0c23e96d1b488e3271756d5991b892489b55",
+  "vendored_sha256": "3e253b0582adc9100b976b3c5ac65aad2b0edacb42ed6cbc25c9c3ba470669b2",
+  "why": "header + attn_ module names"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_sa_draft_fix.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t20/sa_draft_fix.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "71cfa985f70614e4d6cee7a26761ffd99b2f32c011cd1ddd305478972e8aa520",
+  "vendored_sha256": "960cfbd61bbd3e3328162c5d981daa14010e613b993db10cd43a25cb3d83892a",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_sched_guard.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t17/sched_guard.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "8fb6940a88c1c68d11836dd2daea104177f726d7964e5beae47725e267fd4050",
+  "vendored_sha256": "ec8d273ffb0727ec67c5bc2a84b84ce03adb38526443cf668eafa3d6dd30c50f",
+  "why": "header + attn_ module names"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/inject/attn_up_xielu_lut.py": {
+  "modified": true,
+  "source_path": "apertus_bench/inject/up_xielu_lut.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "41b990bacfb1f62fb2941089e6bc9b7993a10ad42aa7056f75c26bbfc11c0451",
+  "vendored_sha256": "b50d8ad1e141bdb9c2b1c5e5a53066e3767c251c626321c9da3de8118cccfde0",
+  "why": "header + attn_ module names"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/attn_decode_kv12/fds12r.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12/fds12r.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "273797596e2f3280aeeb8fdb0c4ee8216c5de172ad8051fd1772af3adb8536dc",
+  "vendored_sha256": "fba5e882b4f3944dabc0d60b65680bbe423ba0b5f424ff8e8f744885ae9c5dba",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/attn_decode_kv12/fds12rs.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12/fds12rs.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "6d4dc1e83855095a07d5a42d7e7b05ee510e53ab175829d3c1279baa1497f8fb",
+  "vendored_sha256": "6b9bc0f49ae64fe4d43ea9dab0619133dab49025534925cf09238fb163f9dc55",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/attn_decode_kv12/fds12rt.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12/fds12rt.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "37673b8c1660cc9e536a9a71314b334abb836196ee1486ab8dd47e492099e6c4",
+  "vendored_sha256": "4fc78d93d8872d753e0713d335293677614c7d904d06875ec773a6c225369a1c",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/attn_decode_kv12d/fds12d.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12d/fds12d.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "ce8855fb6abffb108c39aff23c1e857e70a31b7c2c52ab174bbb85493bb94c72",
+  "vendored_sha256": "87f429b5b3bd7950735f75acfdba755dc285d938a28b64e81ef6dd1cd73fb8e7",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/attn_decode_kv12d/fds12d_t512.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12d/fds12d_t512.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "df7f1f43d54e3f9130efa482df49bd65f051692d2230d17011d1775d6c8f5a52",
+  "vendored_sha256": "6d359283990888ff7da3814073d38559cd9831a1593d87f19c9f8a5251c459f1",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/attn_decode_small/xqa_pdl.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_small/xqa_pdl.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "8bc21931d6126a18b6ab0f3563cc00427239ce5457f8a02f2d09b045787ff753",
+  "vendored_sha256": "11eefb8bf96419def7dae6c3c36d2a9cd8c40390bcdc8cca98c48c49ae829ba4",
+  "why": "header + TRT-LLM XQA source path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/attn_decode_split/fds_final.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_split/fds_final.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "2ecdbc729afecf308438a9ded5782ad9e5ca23baec5965ad72316404a68668e8",
+  "vendored_sha256": "5f9844c09fa56190822f430ea6c8e97a607f980ba429fb41dfc41dc103a2c833",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/attn_prefill/var/ws_m128_n64_s2_b1_qs_inj.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_prefill/var/ws_m128_n64_s2_b1_qs_inj.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "7c4dc7d20e4e48c42e9a43020da6dd5567faa94de6dcc2ae0610f85fb091fb95",
+  "vendored_sha256": "d9a9e77a1f0ccef4135bc0c6e46be965d4b3159441665db7049a86dc9e738793",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/block_offsets/bounded.py": {
+  "modified": true,
+  "source_path": "kbench/problems/block_offsets/bounded.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "0b4847717e906c8d1f99040722f4a3915a00ad4180fbcadbadd65af90300e491",
+  "vendored_sha256": "e5ed8f831a632cd4cc22a594136f9a8ea0e3971fe51b907694ce0b789209b3aa",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/cutlass_table.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/cutlass_table.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "717cc6743fda57587134e33f9507642c19e02547ad93b4c8a026990196aa22eb",
+  "vendored_sha256": "41ef80fe1b76219453755131d39e81608c2d41c89f6905d59b307293ad30a166",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/cutlass_up128.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/cutlass_up128.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "0182b1794aa64742e0d8971c070e6133631ad3e2a09269a6088fa08c72554b7a",
+  "vendored_sha256": "173b31b295f6f4b3a63786fdb5cc0c1ecc90c67453ee9a6dd190c683dff23d30",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/graph_decode_rank1_helper.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/graph_decode_rank1_helper.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "1d00a474b8767846c0babac11d2d78ed148a963d33935283c96923bb2e95905c",
+  "vendored_sha256": "9bd792cb5cb5097004495c218a10d62ecc4e248aab5568ed067fcdb08dee40a3",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/graph_decode_rank2_helper.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/graph_decode_rank2_helper.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "3f6364883aaade8ef0195c313bd5d0061519e4639d7be93df10a0f4bab90b077",
+  "vendored_sha256": "bd94944507094dc0c961556fd28d5cb3328e1a078d2f9c2a463a137d96aeb7b3",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/lt_table.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/lt_table.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "b0d46ab1bddca60426a1396442a89f70daf11217650806d408da2328f1ba41e2",
+  "vendored_sha256": "af2e2a7aff66d814ebfdfcf602227216f60128ada261c7f5bdf9213fe1a6dc90",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/stack_v4_table.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_mid/stack_v4_table.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "50effab030356b35f807905bf68f00fbcf4f89f6a937d8c1575cc384ce0c22a7",
+  "vendored_sha256": "6ec86b2bfbb31fe9f3e9989f2c09fd8b993e2a7375ce14250608fa83a201f15b",
+  "why": "header + helper pins"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/stream_mma8.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_mid/stream_mma8.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "4c0edd375bca387b08fc44a6b27c5eec3f4408682ef3a667abff071954fa68b1",
+  "vendored_sha256": "286b66676e7b57ac70c66f913b4f54e23220a98387494d52dde765235f81e0a7",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/stream_table.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/stream_table.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "741f6c68d7a57d25e97129e2b86a74b228d13d28eece1c070c1a36ff48696fed",
+  "vendored_sha256": "ef03cc2b8402a2ebd7ea75206e607add0dbf258a89613f66115d16d784415996",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/sweep_winners_helper0.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/sweep_winners_helper0.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "54c2f15b032bde69b2bdef0112cc2ef8f7f7c76223beb6ade8ad4b80f414ea31",
+  "vendored_sha256": "b611ce4fa30ba6adc2845fb3de1f27fab918d7f58e79bbd8dedd40537a8848a3",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/sweep_winners_helper1.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/sweep_winners_helper1.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "774f0f7e62c2e04b124d92aefe1960cda6811a9a6475198fd9bab389028678fb",
+  "vendored_sha256": "d32ff7a2108ebe1fcca6807482f71c9d16238d1cbf7fa460f6643dafe9547565",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/sweep_winners_helper2.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/sweep_winners_helper2.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "6dc737a30605fc0a394e1e67f24d71700ee679121ee993043eff2a31d44b1a82",
+  "vendored_sha256": "aef8dfd81b014df284d76371b29eaa0f4c5f6cc8296c75ee30947522a50cea66",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/sweep_winners_helper3.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/sweep_winners_helper3.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "468e5121a13c48bcbdebc2404bbae4400d73eabd52bf60d22ce279df39e2d8de",
+  "vendored_sha256": "09316173b53dedf088e18059255c81184d68bdc5902617898a67c8cc2a3b52d9",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/sweep_winners_helper4.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/sweep_winners_helper4.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "4965953fae669b8dc9dd1dd5f06f1603a4c5e877a29d8c69e06ea2e9be06767b",
+  "vendored_sha256": "bfb0d7a72e19361249fc15bd9ca03684e5f855a32724f82c50915b01e6854862",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode/task3_gemm_prefill_helper0.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/task3_gemm_prefill_helper0.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "0a2bff11f0a352a1ce9ab26614039d2809ae6cc2ec67ccdd3daaa1ee05a7c93c",
+  "vendored_sha256": "6ebf6373a48e74e39347dd6d55ab88fa227b94976dacceb34c64e0c45c729ca9",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode_big/dsk_frozen1.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_big/dsk_frozen1.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "665162884beb2d2194302deef7b3b6ce78987c888822a27bf49fd00c6035c0f8",
+  "vendored_sha256": "1593c3e322e7c2c33d1cf3e38ef994879822f045157eefc1d34df9e3cea379cd",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_decode_mid/dsk_mid2.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_decode_mid/dsk_mid2.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "fb6cc71fa5813a758cc6948e93cfad6bee2fa573ac24241f672f2fd969057b19",
+  "vendored_sha256": "f415244bb0755f131ddd08d45baf15d2c73ce8d5a737c22f580d628c564c0259",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/gemm_prefill_ws/ws_frozen.py": {
+  "modified": true,
+  "source_path": "kbench/problems/gemm_prefill_ws/ws_frozen.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "f4ae5699049177b9a63493eadb8ee7000902dd79bcd02432a841dfc9563763c7",
+  "vendored_sha256": "ae4d74af986806df38554299034fe42f057cac0674df10a858ce4305c50bec21",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/kv12_chunk/chunk12.py": {
+  "modified": true,
+  "source_path": "kbench/problems/kv12_chunk/chunk12.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "f69de3551f445c391f51cc94edf9a6cf336fd84e33e45f326608a3266e0bcf57",
+  "vendored_sha256": "76c2a332f8cc7763d7e09f5c7c25ffee392d0fcf390d3fe9fcbe8be07ce5736f",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/kv12_spec/spec12.py": {
+  "modified": true,
+  "source_path": "kbench/problems/kv12_spec/spec12.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "3135a93bd5855dd12bd87043ca317849f5f2f50b5885e94f661c46743a46409d",
+  "vendored_sha256": "f78c87fe52a79a1ffc40627cd938df2effaaf64778150863675745926c599a8a",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/lm_head/graph_lm_rank1_helper.py": {
+  "modified": true,
+  "source_path": "kbench/problems/lm_head/graph_lm_rank1_helper.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "4201b540d50be02d0ee1913bcd7904b58c58bcd7821161ec68ecb0e1f8135c8a",
+  "vendored_sha256": "0d48aba7d0da766d1a78df64fd1f3cf485adf210837c1d876adece6d00ff3549",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/lm_head/graph_lm_rank2_helper.py": {
+  "modified": true,
+  "source_path": "kbench/problems/lm_head/graph_lm_rank2_helper.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "92a9f48e152cc3c4253d5b1eadf0af3b2ed9243e370a4622e9ec5e64dfdc9043",
+  "vendored_sha256": "f6984ac542b7a47bae30eab98bc00626176e4f5de54c7212fa675c71b25d9343",
+  "why": "header + FlashInfer CUTLASS include path"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/lm_head/task4_graph_heads12_table.py": {
+  "modified": true,
+  "source_path": "kbench/problems/lm_head/task4_graph_heads12_table.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "a159e0b6154e805dc3d08def4777a724808f69ea0e610a2f110a626983c67b94",
+  "vendored_sha256": "e3002e3d0b1217169a6b4a48617ad25ab3617aeafe23245cb1590bc54fd18ac1",
+  "why": "header + helper pins"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/qk_pack/packed_best.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_pack/packed_best.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "7369afe93f95fa320602dc44afe56408dbca1d316c19df39e2645bf3455e8d73",
+  "vendored_sha256": "81571d45b02a30c96ce289b201c50b4de11c7b4a64cfaefd9cead8b1c0e9342e",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/qk_rope_kv/fused.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv/fused.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "60b2ad62e4958ccdfaac58e3bc8c8e20a6187cccbe703f6ca624244c24c9a89e",
+  "vendored_sha256": "665fa11fe079e04f361bbbc0b99c8b3d53bb721bcea7bf45e50572f55243776c",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/qk_rope_kv12/fused12.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv12/fused12.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "fb6edefb6cdfb70f40444c5861ec6572c27a0ca4f1497457f263fdfa03324340",
+  "vendored_sha256": "a31f5c81c62f91ccdf83cb77a29df471c783ab8604a1a3161822e561a13391ca",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/qk_rope_kv12/fused12c.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv12/fused12c.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "fe4bb0b4ea907020c3ca25802361eeefc06898a6b16663ec65945583df611533",
+  "vendored_sha256": "b261ff697be15523e6450c4e7ff4a9ffd4d654f5c2f3b048e4acf374c11accc4",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/qk_rope_kv12d/fused12d.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv12d/fused12d.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "fa23f21e48755f9faef7b79adc177b48f88f5f52af24127fee3a463deb35505b",
+  "vendored_sha256": "c3f0c7082ec9221bca180c0f7b6f50ba9fc6b9c693e6d9146df6760b1f566e37",
+  "why": "header + verbatim"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/kernels/attn/up_xielu/lut_stage3.py": {
+  "modified": true,
+  "source_path": "kbench/problems/up_xielu/lut_stage3.py",
+  "source_ref": "origin/agent/codex-fusion",
+  "source_sha256": "0e80137704c0a33751694d1ed3a4d39286c7e6abbbf595981e050c0a21dd3eb9",
+  "vendored_sha256": "718092bfebbab8ee3c3cdc2f3bb35b0abd6345f5fdc670f2bb270c1a868eb315",
+  "why": "header + TRT-LLM cpp/ and CUTLASS include paths"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/plans/attn/kv12_base.json": {
+  "modified": false,
+  "source_path": "agents/scripts/t15/kv12_base.json",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "bfaab25db250ad81e5c22c1025e9006b937bfa504ab903754507f9385570f5f8",
+  "vendored_sha256": "bfaab25db250ad81e5c22c1025e9006b937bfa504ab903754507f9385570f5f8",
+  "why": "byte-identical"
+ },
+ "tensorrt_llm/_torch/models/apertus_opt/plans/attn/kv12d_base.json": {
+  "modified": false,
+  "source_path": "agents/scripts/t16/kv12d_base.json",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "a5fc06b14b2c7005942b842bcec45a205cd86689f3230598538f874fd30af21b",
+  "vendored_sha256": "a5fc06b14b2c7005942b842bcec45a205cd86689f3230598538f874fd30af21b",
+  "why": "byte-identical"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/attn_decode_kv12d/fds_bf16_rs.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12d/fds_bf16_rs.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "164a44b0783beb66413e5834308afab40c7de338a45c1e6bd35cdcb73e7c2064",
+  "vendored_sha256": "7b89c921cfa81233e9639183e7cb06a4d50cc983d8ce37c0fa77e49049c4ba8d",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/attn_decode_kv12d/kv12d.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12d/kv12d.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "7c7447bfb8a230c5e94bc71e52f31267374fceb3f7f5d3d3b795a5abbc5518ed",
+  "vendored_sha256": "cf6cc7abb50d50769bc5f8c9d8942eb46525134f234407b803cb4de67e2ba187",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/attn_decode_kv12d/kv12v1.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12d/kv12v1.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "2cafddddf0dcc211f2d2361012f0d34b9685f25dfb9c94a0b61056310272771a",
+  "vendored_sha256": "831fe33b14a85bc4df487ab52920ea8008d620e042d4e30143c03979e628d32c",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/attn_decode_kv12d/problem.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_kv12d/problem.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "0a3491783bb48747c389c5c73e18ee5b004c652793bbe6be552b287583bc70ac",
+  "vendored_sha256": "aa525119d2983d4e192cad304a70874c7257855ccdbb55930b81ce510b53820b",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/attn_decode_split/var/fds_final_rs.py": {
+  "modified": true,
+  "source_path": "kbench/problems/attn_decode_split/var/fds_final_rs.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "164a44b0783beb66413e5834308afab40c7de338a45c1e6bd35cdcb73e7c2064",
+  "vendored_sha256": "7539ed4ecafcaf76940a7454d803a4f1fb6aa4c1a972f64d2b2ea9eed99d0e96",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/chunk19.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t19/chunk19.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "77a995acb97b071b2fac36166aa9bdb2ab8dfc8742fea0989fcd9dc2e207c28d",
+  "vendored_sha256": "8c03f712f09f217f96db4469bb7afea6f5bbee9259cd9237cb82f280cd898ea0",
+  "why": "header + harness: attn_ entries (+ sched_guard, default-on in the t19 tree), local build_llm, output dir"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/diag17.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t17/diag17.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "95c72f966cbe71d32a11f49f876bd2fe184f43b9605a5475b3e07589f3c8d68b",
+  "vendored_sha256": "050fd3318160b77f5d924d7dc10736a885e993cc7d62d009fa99f567a56d4d4b",
+  "why": "header + harness: attn_ entries, vendored guard17, local build_llm"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/inengine_kv12d.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t16/inengine_kv12d.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "325810bc6700b39cb0841e5460b82915b426d6ff10d920e642dcb76a92a9bbd6",
+  "vendored_sha256": "2254f40ad5eca1edd4e5ac202252a875f41e972869bd2c4ef87619677d69c50f",
+  "why": "header + harness: attn_ entries via TRTLLM_APERTUS_INJECT, package/test paths, local build_llm"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/kv12_chunk/fa2ws_ref.py": {
+  "modified": true,
+  "source_path": "kbench/problems/kv12_chunk/fa2ws_ref.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "7c4dc7d20e4e48c42e9a43020da6dd5567faa94de6dcc2ae0610f85fb091fb95",
+  "vendored_sha256": "4f4819e5528edaf14bdba956b17c96a4accad94ef210d310553f32bbff83d197",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/kv12_chunk/kv12d.py": {
+  "modified": true,
+  "source_path": "kbench/problems/kv12_chunk/kv12d.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "7c7447bfb8a230c5e94bc71e52f31267374fceb3f7f5d3d3b795a5abbc5518ed",
+  "vendored_sha256": "ed6d36d974a1a537c5259279745bd773ffb6c13423dbc1dd170d8428997bd55c",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/kv12_chunk/problem.py": {
+  "modified": true,
+  "source_path": "kbench/problems/kv12_chunk/problem.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "eb0448c3a9d275f2a920786a507ddb504fe2f954e0c2bcfda0323144ca80e49d",
+  "vendored_sha256": "ade2c616fabd16d383ff3809f5ccc96c04a0008ba9e0bf37e67e510ba9aaa5a1",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/kv12_spec/kv12d.py": {
+  "modified": true,
+  "source_path": "kbench/problems/kv12_spec/kv12d.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "7c7447bfb8a230c5e94bc71e52f31267374fceb3f7f5d3d3b795a5abbc5518ed",
+  "vendored_sha256": "7cd5e3955323e81c7cab6d551ac91f9376777bd9d23a44bde727a24a59366ca1",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/kv12_spec/kv12v1w.py": {
+  "modified": true,
+  "source_path": "kbench/problems/kv12_spec/kv12v1w.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "8941e6c7e9000d20645eac6a9c8f06a87c452c83895320927063d801a12cfdd9",
+  "vendored_sha256": "fcc8fc5f10261a219950eef35e57afd9f4099f2c3788005ef524960ab4b12b9c",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/kv12_spec/problem.py": {
+  "modified": true,
+  "source_path": "kbench/problems/kv12_spec/problem.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "600664f09f946631e10544172adc7de2ae1228f4f7210f73285d95110e7899f3",
+  "vendored_sha256": "70cdf4a1bd87c7ac7c618da23ee29641eecf92813f1e6096461a5d71884dd440",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/kv12d_exact.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t16/kv12d_exact.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "a3ebd734d3efbb77bba706019df18e6e4e49d99886b6cd8a3f078c39d8e9c289",
+  "vendored_sha256": "198cad958dc8e5a3e54e9b5e75fa90df0dd02d4ad6f9595bc7dde1511cdd5024",
+  "why": "header + paths: references next to this file, kernels from the package; reader selectable (default fds12d_t512.py)"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/qk_rope_kv12d/fused.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv12d/fused.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "60b2ad62e4958ccdfaac58e3bc8c8e20a6187cccbe703f6ca624244c24c9a89e",
+  "vendored_sha256": "c2af88f71270699b3b345837bacdaf75ee017c0cfd8d7d44dd014970ef1eb26a",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/qk_rope_kv12d/kv12d.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv12d/kv12d.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "7c7447bfb8a230c5e94bc71e52f31267374fceb3f7f5d3d3b795a5abbc5518ed",
+  "vendored_sha256": "b4d2b27d0cf6e3de891bcc2c0c67b74a414690c392db383ca209f9e5b52f969d",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/qk_rope_kv12d/kv12v1w.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv12d/kv12v1w.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "8941e6c7e9000d20645eac6a9c8f06a87c452c83895320927063d801a12cfdd9",
+  "vendored_sha256": "5887db48c2305c0d9fc678c3dff151667eb15b749338f5a6e496c9cfe8901c4c",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/qk_rope_kv12d/problem.py": {
+  "modified": true,
+  "source_path": "kbench/problems/qk_rope_kv12d/problem.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "9c0145468f2217e08c2a939dac0064b20ed54c9903569dc3f1fdae57e05c299a",
+  "vendored_sha256": "918885d60816274633113ec81e206561c2d77bfc486dac3b3420c3781bebe2a5",
+  "why": "header + verbatim"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/repro18.py": {
+  "modified": true,
+  "source_path": "agents/scripts/t18/repro18.py",
+  "source_ref": "origin/agent/claude-attn",
+  "source_sha256": "40c2e6bffaad01e13ed7acde7d0f8234dd8426202ed3b71ef54c7e535cde3f37",
+  "vendored_sha256": "2f23199134760062b6d3f7e3de4405ff3ed4b4dec7e9b932b8634cfa3460bfb1",
+  "why": "header + harness: guard via TRTLLM_APERTUS_OPT=sched_guard"
+ },
+ "tests/unittest/_torch/modeling/apertus_opt/attn_testdata/repro_sa_draft_stride.py": {
+  "modified": true,
+  "source_path": "agents/patches/sa-draft-stride/repro_sa_draft_stride.py",
+  "source_ref": "origin/main",
+  "source_sha256": "0182f6a7360662186061e8c219e9acb22c7e889881046cf033d5bd6fe038fbd2",
+  "vendored_sha256": "728c2f31440c75e9e8c4da59dfa627959eb80b24016baf5cd613e674790fd00b",
+  "why": "header + verbatim"
+ }
+}

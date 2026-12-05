@@ -1,0 +1,48 @@
+# SPDX-FileCopyrightText: Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: Apache-2.0
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+# http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+# Vendored from ApertusBench origin/agent/claude-attn:kbench/problems/gemm_decode_mid/stream_mma8.py (sha256 4c0edd375bca).
+"""Full-K bf16 WMMA, fp32 accumulation, configurable warp count/shared padding."""
+import torch
+import torch.nn.functional as F
+from kbench.cuda import load
+
+def _linear(x,w):
+    old=(torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction,
+         torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction_split_k)
+    try:
+        torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction=(False,True)
+        return F.linear(x,w)
+    finally:
+        torch.backends.cuda.matmul.allow_bf16_reduced_precision_reduction=old
+TILES = [(16, 8, 64, 2, 1, 0), (16, 8, 64, 2, 1, 8), (16, 8, 64, 3, 1, 0), (16, 8, 64, 3, 1, 8), (16, 8, 64, 4, 1, 0), (16, 8, 64, 4, 1, 8), (16, 8, 128, 2, 1, 0), (16, 8, 128, 2, 1, 8), (16, 8, 128, 3, 1, 0), (16, 8, 128, 3, 1, 8), (16, 8, 128, 4, 1, 0), (16, 8, 128, 4, 1, 8), (16, 16, 64, 2, 2, 0), (16, 16, 64, 2, 2, 8), (16, 16, 64, 3, 2, 0), (16, 16, 64, 3, 2, 8), (16, 16, 64, 4, 2, 0), (16, 16, 64, 4, 2, 8), (16, 16, 128, 2, 2, 0), (16, 16, 128, 2, 2, 8), (16, 16, 128, 3, 2, 0), (16, 16, 128, 3, 2, 8), (16, 16, 128, 4, 2, 0), (16, 16, 128, 4, 2, 8), (16, 32, 64, 2, 4, 0), (16, 32, 64, 2, 4, 8), (16, 32, 64, 3, 4, 0), (16, 32, 64, 3, 4, 8), (16, 32, 64, 4, 4, 0), (16, 32, 64, 4, 4, 8), (16, 32, 128, 2, 4, 0), (16, 32, 128, 2, 4, 8), (16, 32, 128, 3, 4, 0), (16, 32, 128, 3, 4, 8), (16, 32, 128, 4, 4, 0), (16, 32, 128, 4, 4, 8)]
+CUDA = '\n#include <torch/extension.h>\n#include <ATen/cuda/CUDAContext.h>\n#include <cuda_bf16.h>\n#include <mma.h>\nnamespace {\nnamespace wm = nvcuda::wmma;\n__device__ inline void copy16(void* dst, const void* src, bool valid) {\n  unsigned address = __cvta_generic_to_shared(dst);\n  int bytes = valid ? 16 : 0;\n  asm volatile("cp.async.cg.shared.global [%0], [%1], 16, %2;" :: "r"(address), "l"(src), "r"(bytes));\n}\ntemplate<int TM,int TN,int TK,int S,int W,int PAD>\n__global__ void matmul(const __nv_bfloat16* x, const __nv_bfloat16* w,\n                       __nv_bfloat16* y, float* partial, int m, int n, int k, int split) {\n  constexpr int LD=TK+PAD;\n  extern __shared__ __align__(128) unsigned char shared[];\n  auto sx = reinterpret_cast<__nv_bfloat16*>(shared);\n  int tid=threadIdx.x, warp=tid/32;\n  int bm=blockIdx.y*TM, bn=blockIdx.x*TN;\n  int chunk0=(k/TK)*blockIdx.z/split, chunk1=(k/TK)*(blockIdx.z+1)/split;\n  auto prefetch = [&](int c) {\n    int slot=(c-chunk0)%S;\n    auto ax=sx+slot*(TM+TN)*LD;\n    auto bw=ax+TM*LD;\n    for(int i=tid*8; i<TM*TK; i+=(W*32)*8) {\n      int row=i/TK, col=i%TK;\n      bool valid=bm+row<m && c<chunk1;\n      copy16(ax+row*LD+col, x+(valid ? (bm+row)*k+c*TK+col : 0), valid);\n    }\n    for(int i=tid*8; i<TN*TK; i+=(W*32)*8) {\n      int row=i/TK, col=i%TK;\n      bool valid=bn+row<n && c<chunk1;\n      copy16(bw+row*LD+col, w+(valid ? (bn+row)*k+c*TK+col : 0), valid);\n    }\n    asm volatile("cp.async.commit_group;");\n  };\n  float acc[4]={0.f,0.f,0.f,0.f};\n  for(int j=0;j<S-1;j++) prefetch(chunk0+j);\n  for(int c=chunk0;c<chunk1;c++) {\n    prefetch(c+S-1);\n    asm volatile("cp.async.wait_group %0;" :: "n"(S-1));\n    __syncthreads();\n    int slot=(c-chunk0)%S;\n    auto ax=sx+slot*(TM+TN)*LD;\n    auto bw=ax+TM*LD;\n    #pragma unroll\n    for(int kk=0;kk<TK;kk+=16) {\n      int lane=tid%32;\n      unsigned a_addr=__cvta_generic_to_shared(ax+(lane%16)*LD+kk+(lane/16)*8);\n      unsigned b_addr=__cvta_generic_to_shared(bw+(warp*8+lane%8)*LD+kk+((lane%16)/8)*8);\n      unsigned a0,a1,a2,a3,b0,b1;\n      asm volatile("ldmatrix.sync.aligned.x4.m8n8.shared.b16 {%0,%1,%2,%3}, [%4];"\n                   : "=r"(a0),"=r"(a1),"=r"(a2),"=r"(a3): "r"(a_addr));\n      asm volatile("ldmatrix.sync.aligned.x2.m8n8.shared.b16 {%0,%1}, [%2];"\n                   : "=r"(b0),"=r"(b1): "r"(b_addr));\n      asm volatile("mma.sync.aligned.m16n8k16.row.col.f32.bf16.bf16.f32 "\n                   "{%0,%1,%2,%3}, {%4,%5,%6,%7}, {%8,%9}, {%0,%1,%2,%3};"\n                   : "+f"(acc[0]),"+f"(acc[1]),"+f"(acc[2]),"+f"(acc[3])\n                   : "r"(a0),"r"(a1),"r"(a2),"r"(a3),"r"(b0),"r"(b1));\n    }\n    __syncthreads();\n  }\n  asm volatile("cp.async.wait_group 0;");\n  __syncthreads();\n  int lane=tid%32, row=bm+lane/4, col=bn+warp*8+2*(lane%4);\n  if(row<m && col<n) y[row*n+col]=__float2bfloat16_rn(acc[0]);\n  if(row<m && col+1<n) y[row*n+col+1]=__float2bfloat16_rn(acc[1]);\n  if(row+8<m && col<n) y[(row+8)*n+col]=__float2bfloat16_rn(acc[2]);\n  if(row+8<m && col+1<n) y[(row+8)*n+col+1]=__float2bfloat16_rn(acc[3]);\n}\n\n__global__ void reduce(const float* partial,__nv_bfloat16* y,int count,int split) {\n  int i=blockIdx.x*256+threadIdx.x;\n  if(i<count) {float sum=0.f; for(int j=0;j<split;j++) sum+=partial[j*count+i]; y[i]=__float2bfloat16_rn(sum);}\n}\ntemplate<int TM,int TN,int TK,int S,int W,int PAD>\nvoid launch(torch::Tensor x,torch::Tensor w,torch::Tensor y,torch::Tensor workspace,int split) {\n  constexpr int smem=S*(TM+TN)*(TK+PAD)*2;\n  static bool ready=[] {auto err=cudaFuncSetAttribute(matmul<TM,TN,TK,S,W,PAD>,cudaFuncAttributeMaxDynamicSharedMemorySize,smem);\n                       TORCH_CHECK(err==cudaSuccess,"shared memory attribute ",cudaGetErrorString(err));return true;}();\n  int m=x.size(0),n=w.size(0),k=x.size(1);\n  auto stream=at::cuda::getCurrentCUDAStream();\n  matmul<TM,TN,TK,S,W,PAD><<<dim3((n+TN-1)/TN,(m+TM-1)/TM,split),W*32,smem,stream>>>(\n    (const __nv_bfloat16*)x.data_ptr(),(const __nv_bfloat16*)w.data_ptr(),(__nv_bfloat16*)y.data_ptr(),\n    (float*)workspace.data_ptr(),m,n,k,split);\n  if(split>1) reduce<<<(m*n+255)/256,256,0,stream>>>((const float*)workspace.data_ptr(),(__nv_bfloat16*)y.data_ptr(),m*n,split);\n}\n}\nvoid execute(torch::Tensor x, torch::Tensor w, torch::Tensor y, torch::Tensor workspace, int id, int split) {\n  TORCH_CHECK(split==1,"serial helper forbids split-K");\n  switch(id) {\ncase 0: launch<16,8,64,2,1,0>(x,w,y,workspace,split); break;\ncase 1: launch<16,8,64,2,1,8>(x,w,y,workspace,split); break;\ncase 2: launch<16,8,64,3,1,0>(x,w,y,workspace,split); break;\ncase 3: launch<16,8,64,3,1,8>(x,w,y,workspace,split); break;\ncase 4: launch<16,8,64,4,1,0>(x,w,y,workspace,split); break;\ncase 5: launch<16,8,64,4,1,8>(x,w,y,workspace,split); break;\ncase 6: launch<16,8,128,2,1,0>(x,w,y,workspace,split); break;\ncase 7: launch<16,8,128,2,1,8>(x,w,y,workspace,split); break;\ncase 8: launch<16,8,128,3,1,0>(x,w,y,workspace,split); break;\ncase 9: launch<16,8,128,3,1,8>(x,w,y,workspace,split); break;\ncase 10: launch<16,8,128,4,1,0>(x,w,y,workspace,split); break;\ncase 11: launch<16,8,128,4,1,8>(x,w,y,workspace,split); break;\ncase 12: launch<16,16,64,2,2,0>(x,w,y,workspace,split); break;\ncase 13: launch<16,16,64,2,2,8>(x,w,y,workspace,split); break;\ncase 14: launch<16,16,64,3,2,0>(x,w,y,workspace,split); break;\ncase 15: launch<16,16,64,3,2,8>(x,w,y,workspace,split); break;\ncase 16: launch<16,16,64,4,2,0>(x,w,y,workspace,split); break;\ncase 17: launch<16,16,64,4,2,8>(x,w,y,workspace,split); break;\ncase 18: launch<16,16,128,2,2,0>(x,w,y,workspace,split); break;\ncase 19: launch<16,16,128,2,2,8>(x,w,y,workspace,split); break;\ncase 20: launch<16,16,128,3,2,0>(x,w,y,workspace,split); break;\ncase 21: launch<16,16,128,3,2,8>(x,w,y,workspace,split); break;\ncase 22: launch<16,16,128,4,2,0>(x,w,y,workspace,split); break;\ncase 23: launch<16,16,128,4,2,8>(x,w,y,workspace,split); break;\ncase 24: launch<16,32,64,2,4,0>(x,w,y,workspace,split); break;\ncase 25: launch<16,32,64,2,4,8>(x,w,y,workspace,split); break;\ncase 26: launch<16,32,64,3,4,0>(x,w,y,workspace,split); break;\ncase 27: launch<16,32,64,3,4,8>(x,w,y,workspace,split); break;\ncase 28: launch<16,32,64,4,4,0>(x,w,y,workspace,split); break;\ncase 29: launch<16,32,64,4,4,8>(x,w,y,workspace,split); break;\ncase 30: launch<16,32,128,2,4,0>(x,w,y,workspace,split); break;\ncase 31: launch<16,32,128,2,4,8>(x,w,y,workspace,split); break;\ncase 32: launch<16,32,128,3,4,0>(x,w,y,workspace,split); break;\ncase 33: launch<16,32,128,3,4,8>(x,w,y,workspace,split); break;\ncase 34: launch<16,32,128,4,4,0>(x,w,y,workspace,split); break;\ncase 35: launch<16,32,128,4,4,8>(x,w,y,workspace,split); break;\n  default: TORCH_CHECK(false,"unknown tile");\n  }\n}\n'
+CPP = '\n#include <torch/extension.h>\nvoid execute(torch::Tensor x, torch::Tensor w, torch::Tensor y, torch::Tensor workspace, int id, int split);\n'
+_ext=load("gemm_mma8_down16",CUDA,CPP,["execute"])
+_WORKSPACE_BYTES=1
+_workspace=None
+_plans={(16,4096,21504):[0,1]}
+
+def prepare(state):
+    global _workspace
+    _workspace=torch.empty(_WORKSPACE_BYTES,device="cuda",dtype=torch.uint8)
+
+def kernel_fn(inputs):
+    x,w=inputs["x"],inputs["w"]
+    key=(x.shape[0],w.shape[0],x.shape[1])
+    if key not in _plans:
+        return _linear(x,w)
+    y=torch.empty((key[0],key[1]),device=x.device,dtype=x.dtype)
+    _ext.execute(x,w,y,_workspace,*_plans[key])
+    return y

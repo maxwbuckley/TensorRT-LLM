@@ -1,0 +1,26 @@
+# spec (TRTLLM_APERTUS_OPT=spec) as specified for claude-attn task 20, arm adapt: suffix-automaton (SA) speculation
+# with TRT-LLM's draft_len_schedule {1: 6, 16: 3, 32: 1} (6 drafts at 1-15 active requests, 3 at 16-31, 1 at
+# 32+; max_draft_len = the schedule's first value) and the verify path capped at 64 tokens per step
+# (APERTUS_SPEC_MAX_TOKENS=64, a feature default). This replaces the harness-only APERTUS_E2E_SPEC=sad:1=6,16=3,32=1.
+# Engine settings = agents/scripts/t20/t20_spec.yaml. The schedule needs the attn_sa_draft_fix entry (in the feature).
+max_batch_size: 128
+max_num_tokens: 8192
+max_seq_len: 9216
+kv_cache_config:
+  free_gpu_memory_fraction: 0.9
+  enable_block_reuse: false
+  tokens_per_block: 32
+  use_kv_cache_manager_v2: true
+cuda_graph_config:
+  enable_padding: true
+  max_batch_size: 128
+disable_overlap_scheduler: false
+attn_backend: TRTLLM
+speculative_config:
+  decoding_type: SA
+  max_draft_len: 6
+  max_matching_ngram_size: 3
+  draft_len_schedule:
+    1: 6
+    16: 3
+    32: 1
