@@ -54,4 +54,7 @@ def assert_ready(*, require_hits=False):
     # The original readiness rule: one model, load hook active, every packed
     # array uploaded, and all 25 R30 keys (M 1,2,4,8,16 x 5 projections)
     # captured in CUDA graphs (packed16: also every dense weight released).
-    _installed[0].assert_ready()
+    # Without require_hits, an eager engine is ready once installed and loaded.
+    from ..c12w import assert_v9_ready
+
+    assert_v9_ready(_installed[0], require_hits=require_hits)

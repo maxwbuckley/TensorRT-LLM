@@ -345,6 +345,9 @@ def test_repro18(guard, tmp_path):
     ]["repro"]
     if guard:
         assert repro["errors"] == 0 and repro["completed"] == 12, repro
+    else:
+        # The reproducer is only meaningful while stock still deadlocks; if this fails, the upstream fix has landed.
+        assert repro["errors"] > 0 and repro["completed"] < 12, repro
 
 
 SMOKES = {"kv12": "kv12_chunked.yaml", "spec": "spec_adaptive.yaml"}

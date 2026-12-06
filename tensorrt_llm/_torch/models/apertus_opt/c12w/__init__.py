@@ -117,3 +117,29 @@ def install_v8mixed_guard() -> None:
     from ..features.v8 import install_mixed_guard
 
     install_mixed_guard()
+
+
+def assert_v9_ready(stack, *, require_hits: bool) -> None:
+    """Readiness for the v9 stack (``c12w_dual16`` / ``c12w_packed16``).
+
+    With ``require_hits`` this is the measured rule (``v9_stack.assert_ready``): every
+    R30 key captured in a CUDA graph. Without it, an engine that captured no graphs
+    (eager mode) passes once the stack is installed and loaded; one that captured any
+    must have captured them all.
+    """
+    if require_hits or stack._state.get("captures"):
+        stack.assert_ready()
+        return
+    from tensorrt_llm._torch.pyexecutor.model_loader import ModelLoader
+
+    from ..inject import patch_is_active
+
+    models = stack._models
+    if len(models) != 1 or not patch_is_active(ModelLoader.load, stack._state["load"]):
+        raise RuntimeError(f"c12w: expected one model loaded through the c12w hook, got {len(models)}")
+    if not models[0]["backend"].arena.status()["all_arrays_uploaded"]:
+        raise RuntimeError("c12w: packed weights not all uploaded")
+    if stack._state["base_mode"] in ("packed", "pipe") and not models[0]["runtime"].status()[
+        "all_dense_parameters_released"
+    ]:
+        raise RuntimeError("c12w: dense weights not released")

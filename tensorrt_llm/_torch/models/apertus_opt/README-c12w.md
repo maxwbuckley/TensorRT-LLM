@@ -134,7 +134,9 @@ or a corrupted archive fails at load instead of producing wrong output.
   for `MLP.forward`).
 
 `assert_ready(require_hits=True)` (on the `c12w_dual16` / `c12w_packed16` entry modules) requires all
-25 direct keys (5 projections x 5 batch sizes) to have been captured.
+25 direct keys (5 projections x 5 batch sizes) to have been captured. Without `require_hits` (the
+post-warmup check), an engine that captured CUDA graphs must still have captured all 25, and an eager
+engine passes once the stack is installed, loaded and its packed arrays uploaded.
 
 ### v10 R15z (`c12w_v10`)
 
@@ -157,6 +159,14 @@ The original is a chain of 14 runtime revisions, each wrapping the previous one 
 (mask 4096 B, state 32 x 4108 B, no pending work, 51 reserved SMs, SM0 excluded), that only QKV897 is
 eager, and with `require_hits=True` that every decode route was captured. `status()` reports
 `decode_routes` expected / captured / missing.
+
+Under `c12w_v10` the c12w routes serve every decode GEMM, so `gemm_stack_v7` serves prefill only
+through its v6 base routes and records no v7 hits: `assert_ready(require_hits=True)` on the
+`gemm_stack_v7` entry fails by design there. Check `c12w_v10`'s own `decode_routes` instead. The
+post-warmup check (`require_hits=False`, also under `TRTLLM_APERTUS_OPT_STRICT=1`) is unaffected.
+
+The kv12 copy `c12w_v10` runs on has no host tier. Without `kv_cache_config.host_cache_size: 0`
+(set in `plans/c12w/v10.yaml`) the engine loads, then the first decode step raises.
 
 ## Numerical contracts
 
